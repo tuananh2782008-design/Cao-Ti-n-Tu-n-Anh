@@ -1,0 +1,13 @@
+{
+  "category": "full_meal",
+  "maxPriceVnd": 30000,
+  "maxDistanceM": 500,
+  "maxMinutes": 20,
+  "landmarkId": "demo-campus",
+  "intendedAt": "2026-11-25T12:00:00+07:00",
+  "serviceMode": "any",
+  "tastePreferences": [],
+  "excludedIngredients": [],
+  "allergyRelated": false,
+  "vegetarianRequired": false
+}

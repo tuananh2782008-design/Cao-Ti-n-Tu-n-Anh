@@ -1,0 +1,52 @@
+﻿HỆ THỐNG TIÊU CHÍ & BỘ LỌC QUÁN ĂN 
+
+
+I. TIÊU CHÍ TIÊN QUYẾT (BỘ LỌC CƠ BẢN) (Áp dụng mặc định)
+* Vệ sinh: Đảm bảo an toàn thực phẩm, khu vực chế biến và chỗ ngồi sạch sẽ.
+* Thương hiệu: Quán địa phương, quán gia đình, quán vỉa hè/hẻm 
+II. BỘ LỌC NHANH (QUICK FILTERS) 
+* [ ] Ngon / Must-try (Quán có món tủ được đánh giá cao)
+* [ ] Dễ tiếp cận (Quán nằm mặt tiền đường lớn, dễ tìm, không hẻm sâu)
+* [ ] Có chỗ đỗ xe (Bãi giữ xe rộng rãi, thuận tiện đi nhóm)
+* [ ] Giá siêu rẻ (Dưới 35.000đ/phần)
+III. BỘ LỌC THEO LOẠI ĐỒ ĂN (DANH MỤC 2 CẤP)
+1. Cơm
+   * Cơm phần 
+   * Cơm tấm
+   * Cơm gà
+2. Bún, Phở & Món nước
+   * Phở
+   * Bún 
+   * Hủ tiếu / Mì
+3. Chay
+   * Cơm chay 
+   * Món nước chay 
+   * Lẩu chay  
+   * Bánh mì chay
+4. Lẩu & Nướng
+   * Lẩu 
+   * Nướng 
+5. Đồ ăn vặt
+   * Đồ chiên
+   * Đồ lạnh 
+   * Ăn vặt khác 
+6. Nước uống
+   * Cà phê & Trà sữa
+   * Nước ép, Sinh tố & Nước giải khát bình dân
+IV. BỘ LỌC CHI TIẾT & SẮP XẾP (SORT & DEEP FILTERS)
+1. Sắp xếp theo:
+   * Giá: Thấp đến Cao
+   * Vị trí: Gần khu vực trung tâm / Mặt tiền
+2. Phân khúc giá:
+   * Dưới 30.000đ 
+   * 30.000đ – 50.000đ 
+   * 50.000đ – 100.000đ 
+   * Trên 100.000đ [a][b]
+3. Tiện ích & Khẩu vị:
+   * Vị trí quán: Mặt tiền / Trong hẻm
+   * Chỗ đỗ xe: Rộng / Hẹp / Không có
+   * Khẩu vị đặc trưng: Hài hòa / Thiên ngọt / Thiên mặn [c][d]
+[a]bộ lọc 1 của mình đã là món r, thì bộ lọc 2 là giá thui
+[b]okay tui sửa nha
+[c]có chó, mèo, thú cưng thì saooo
+[d]tui thấy không cần thiết á. với tâm thế muốn đem thú cưng đi chơi thì lựa mấy quán nó kiểu brand, quán cà phê check-in có pet này kia chứ ko ai lựa quán theo tiêu chí của project mình hết á. tui nghĩ chúng ta nên giới hạn lại và nên lấy sinh viên một đối tượng để đối chiếu, ko nên lấy ra quá rộng kiểu đó, để dự án mình khả thi hơn

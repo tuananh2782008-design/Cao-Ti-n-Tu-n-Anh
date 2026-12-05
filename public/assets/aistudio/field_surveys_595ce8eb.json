@@ -1,0 +1,172 @@
+[
+  {
+    "id": "sv01",
+    "vendor_id": "v01",
+    "survey_at": "2026-11-24T12:00:00+07:00",
+    "reviewer_id": "demo-reviewer",
+    "legal_review_status": "demo_only",
+    "observations": {
+      "note": "Mock fixture, not food safety verification"
+    },
+    "source_by_field": {
+      "menu": "demo",
+      "price": "demo",
+      "schedule": "demo",
+      "photo": "synthetic"
+    },
+    "is_demo": true
+  },
+  {
+    "id": "sv02",
+    "vendor_id": "v02",
+    "survey_at": "2026-11-24T12:00:00+07:00",
+    "reviewer_id": "demo-reviewer",
+    "legal_review_status": "demo_only",
+    "observations": {
+      "note": "Mock fixture, not food safety verification"
+    },
+    "source_by_field": {
+      "menu": "demo",
+      "price": "demo",
+      "schedule": "demo",
+      "photo": "synthetic"
+    },
+    "is_demo": true
+  },
+  {
+    "id": "sv03",
+    "vendor_id": "v03",
+    "survey_at": "2026-11-24T12:00:00+07:00",
+    "reviewer_id": "demo-reviewer",
+    "legal_review_status": "demo_only",
+    "observations": {
+      "note": "Mock fixture, not food safety verification"
+    },
+    "source_by_field": {
+      "menu": "demo",
+      "price": "demo",
+      "schedule": "demo",
+      "photo": "synthetic"
+    },
+    "is_demo": true
+  },
+  {
+    "id": "sv04",
+    "vendor_id": "v04",
+    "survey_at": "2026-11-24T12:00:00+07:00",
+    "reviewer_id": "demo-reviewer",
+    "legal_review_status": "demo_only",
+    "observations": {
+      "note": "Mock fixture, not food safety verification"
+    },
+    "source_by_field": {
+      "menu": "demo",
+      "price": "demo",
+      "schedule": "demo",
+      "photo": "synthetic"
+    },
+    "is_demo": true
+  },
+  {
+    "id": "sv05",
+    "vendor_id": "v05",
+    "survey_at": "2026-11-24T12:00:00+07:00",
+    "reviewer_id": "demo-reviewer",
+    "legal_review_status": "demo_only",
+    "observations": {
+      "note": "Mock fixture, not food safety verification"
+    },
+    "source_by_field": {
+      "menu": "demo",
+      "price": "demo",
+      "schedule": "demo",
+      "photo": "synthetic"
+    },
+    "is_demo": true
+  },
+  {
+    "id": "sv06",
+    "vendor_id": "v06",
+    "survey_at": "2026-11-24T12:00:00+07:00",
+    "reviewer_id": "demo-reviewer",
+    "legal_review_status": "demo_only",
+    "observations": {
+      "note": "Mock fixture, not food safety verification"
+    },
+    "source_by_field": {
+      "menu": "demo",
+      "price": "demo",
+      "schedule": "demo",
+      "photo": "synthetic"
+    },
+    "is_demo": true
+  },
+  {
+    "id": "sv07",
+    "vendor_id": "v07",
+    "survey_at": "2026-11-24T12:00:00+07:00",
+    "reviewer_id": "demo-reviewer",
+    "legal_review_status": "demo_only",
+    "observations": {
+      "note": "Mock fixture, not food safety verification"
+    },
+    "source_by_field": {
+      "menu": "demo",
+      "price": "demo",
+      "schedule": "demo",
+      "photo": "synthetic"
+    },
+    "is_demo": true
+  },
+  {
+    "id": "sv08",
+    "vendor_id": "v08",
+    "survey_at": "2026-11-24T12:00:00+07:00",
+    "reviewer_id": "demo-reviewer",
+    "legal_review_status": "demo_only",
+    "observations": {
+      "note": "Mock fixture, not food safety verification"
+    },
+    "source_by_field": {
+      "menu": "demo",
+      "price": "demo",
+      "schedule": "demo",
+      "photo": "synthetic"
+    },
+    "is_demo": true
+  },
+  {
+    "id": "sv09",
+    "vendor_id": "v09",
+    "survey_at": "2026-11-24T12:00:00+07:00",
+    "reviewer_id": "demo-reviewer",
+    "legal_review_status": "demo_only",
+    "observations": {
+      "note": "Mock fixture, not food safety verification"
+    },
+    "source_by_field": {
+      "menu": "demo",
+      "price": "demo",
+      "schedule": "demo",
+      "photo": "synthetic"
+    },
+    "is_demo": true
+  },
+  {
+    "id": "sv10",
+    "vendor_id": "v10",
+    "survey_at": "2026-11-24T12:00:00+07:00",
+    "reviewer_id": "demo-reviewer",
+    "legal_review_status": "demo_only",
+    "observations": {
+      "note": "Mock fixture, not food safety verification"
+    },
+    "source_by_field": {
+      "menu": "demo",
+      "price": "demo",
+      "schedule": "demo",
+      "photo": "synthetic"
+    },
+    "is_demo": true
+  }
+]

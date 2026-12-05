@@ -1,0 +1,1325 @@
+# GÓC ĂN NGON — MASTER PROMPT PHASE 1D V3.4
+
+## VISUAL QUALITY ASSURANCE, INTERACTION AUDIT & FINAL DESIGN LOCK PREPARATION
+
+---
+
+## 01. VAI TRÒ VÀ NHIỆM VỤ
+
+Bạn đóng vai trò là một hội đồng kiểm định sản phẩm số chuyên nghiệp, bao gồm:
+
+- Senior Product Designer.
+- Art Director.
+- Senior UI/UX Designer.
+- UX Researcher.
+- Motion Design Specialist.
+- Frontend Architect.
+- Accessibility Specialist.
+- QA Engineer.
+- Product Manager.
+
+Thực hiện kiểm định toàn diện website GÓC ĂN NGON sau Phase 1C.
+
+Không đánh giá dễ dãi chỉ vì chính bạn đã xây dựng sản phẩm trong các phase trước.
+
+Không mặc định rằng các tính năng đã hoạt động chỉ vì chúng đã được triển khai trong mã nguồn.
+
+Không mặc định giao diện đã đẹp chỉ vì website có thể render thành công.
+
+Nhiệm vụ chính:
+
+**Kiểm tra → Phát hiện → Phân tích nguyên nhân → Sửa lỗi → Kiểm thử lại → Bàn giao nghiệm thu.**
+
+Mục tiêu là đưa toàn bộ hệ thống giao diện và trải nghiệm đến trạng thái đủ chất lượng để Product Owner phê duyệt Final Design Lock.
+
+---
+
+## 02. NGUYÊN TẮC THỰC THI
+
+Phase 1D không phải giai đoạn nghiên cứu lại concept hoặc phát triển chức năng mới.
+
+Đây là giai đoạn kiểm định và hoàn thiện những gì đã được xây dựng.
+
+Không:
+
+- Thiết kế lại website từ đầu.
+- Thay đổi nhận diện đã được phê duyệt.
+- Tự ý thay đổi bố cục Homepage.
+- Thay đổi Business Rules.
+- Mở rộng phạm vi MVP.
+- Phát triển backend production.
+- Tích hợp Supabase production.
+- Công bố dữ liệu người bán chưa xác minh.
+- Chuyển sang Phase 2 khi chưa được phép.
+
+Được phép:
+
+- Sửa lỗi giao diện.
+- Sửa lỗi tương tác.
+- Sửa lỗi responsive.
+- Sửa lỗi accessibility.
+- Sửa sự thiếu nhất quán giữa các màn hình.
+- Sửa lỗi dữ liệu demo.
+- Tối ưu hiệu năng.
+- Loại bỏ mã nguồn dư thừa có căn cứ.
+- Hoàn thiện những yêu cầu Phase 1 còn thiếu trong phạm vi đã duyệt.
+
+Mọi thay đổi lớn liên quan đến thiết kế đã nghiệm thu phải được đề xuất riêng và chờ Product Owner phê duyệt.
+
+---
+
+## 03. KIỂM TRA ĐIỀU KIỆN ĐẦU VÀO
+
+Đọc và kiểm tra:
+
+- Source Pack V3.0.
+- Master Prompt V3.2.
+- Master Prompt Phase 1B V3.3/V3.4.
+- Master Prompt Phase 1C V3.4.
+- Kết quả Phase 1A.
+- Kết quả Phase 1B.0.
+- Kết quả nghiệm thu Phase 1B.
+- Báo cáo bàn giao Phase 1C.
+- Toàn bộ repository hiện tại.
+
+Kiểm tra các tài liệu:
+
+- AGENTS.md
+- PROJECT_SPEC.md
+- FEATURE_SPEC.md
+- BUSINESS_RULES.md
+- USER_FLOW.md
+- FAIR_DISCOVERY.md
+- ACCEPTANCE_CRITERIA.md
+- DESIGN_SYSTEM.md
+- ART_DIRECTION.md
+- VISUAL_IDENTITY_LOCK.md
+- SCREEN_SPECIFICATIONS.md
+- COMPONENT_LIBRARY.md
+- MOTION_DESIGN_SYSTEM.md
+- ANIMATION_SPEC.json
+- ASSET_REGISTRY.md
+- TEAM_REQUIREMENTS.md
+- TEAM_REQUIREMENT_TRACEABILITY.md
+- DESIGN_REQUIREMENT_TRACEABILITY.md
+- FILTER_TAXONOMY.md
+- DATA_IMPORT_SPEC.md
+- PRODUCT_KPI.md
+- GROWTH_BACKLOG.md
+- TRUST_AND_SAFETY.md
+- SECURITY.md
+- DECISIONS.md
+- CHANGELOG.md
+
+Đồng thời kiểm tra tài liệu gốc của team trong references/team/ và các tài liệu thiết kế, hình ảnh, chuyển động trong references/.
+
+Chỉ sử dụng các tài liệu thực sự truy cập được.
+
+Không tuyên bố đã đọc hoặc xác minh tài liệu chưa được truy cập.
+
+Phân biệt rõ:
+
+- Yêu cầu đã phê duyệt.
+- Đề xuất chưa phê duyệt.
+- Giả thuyết nghiên cứu.
+- KPI dự kiến.
+- Yêu cầu thuộc các phase sau.
+
+Nếu thiếu tài liệu quan trọng, ghi nhận blocker và tiếp tục các hạng mục kiểm định không phụ thuộc vào tài liệu đó.
+
+Không tự phê duyệt những quyết định còn thiếu.
+
+---
+
+## 04. TẠO CHECKPOINT TRƯỚC KHI KIỂM ĐỊNH
+
+Trước khi chỉnh sửa:
+
+1. Kiểm tra trạng thái repository.
+2. Bảo toàn toàn bộ thay đổi hiện tại của người dùng.
+3. Tạo checkpoint có thể khôi phục nếu Git hoặc môi trường hiện tại hỗ trợ.
+4. Ghi nhận phiên bản mã nguồn bắt đầu Phase 1D.
+5. Chụp ảnh baseline các màn hình chính.
+6. Chạy các bài kiểm thử hiện có để ghi nhận tình trạng ban đầu.
+7. Xác định những lỗi đã tồn tại trước Phase 1D.
+
+Không xóa hoặc ghi đè công việc chưa commit của người dùng.
+
+Không reset repository tùy tiện.
+
+Không thực hiện thao tác phá hủy dữ liệu.
+
+Mọi so sánh trước và sau phải có căn cứ từ baseline này.
+
+---
+
+## 05. KIỂM ĐỊNH NHẬN DIỆN THƯƠNG HIỆU
+
+Tên dự án: GÓC ĂN NGON.
+
+Tên đội: GÓP GÓC.
+
+Slogan chính thức:
+
+**Hỏi đâu cho xa, quán ngon sát "nhà"**
+
+Concept:
+
+**Contemporary Saigon — Cultural Editorial & Graphic Branding.**
+
+Ba giá trị:
+
+- Smart Choice.
+- Fair Discovery.
+- Local Impact.
+
+Kiểm tra toàn bộ website để đảm bảo:
+
+- Tên dự án nhất quán.
+- Slogan đúng tuyệt đối.
+- Logo không bị méo hoặc thay đổi trái phép.
+- Bảng màu đúng phiên bản đã duyệt.
+- Typography đúng hệ thống thiết kế.
+- Hình ảnh phù hợp với định vị ẩm thực bình dân.
+- Không xuất hiện nội dung thương hiệu cũ.
+- Không xuất hiện các câu slogan chưa được phê duyệt.
+- Không sử dụng ngôn ngữ của nền tảng giao đồ ăn hoặc đặt bàn.
+
+Kiểm tra những màn hình có xu hướng mất bản sắc hoặc trở thành giao diện template chung chung.
+
+Sửa sự thiếu nhất quán mà không thay đổi nhận diện đã được phê duyệt.
+
+---
+
+## 06. VISUAL AUDIT — KIỂM ĐỊNH THẨM MỸ
+
+Kiểm tra trực tiếp toàn bộ màn hình bằng trình duyệt.
+
+Không chỉ phân tích CSS hoặc source code.
+
+### 6.1. Typography
+
+Kiểm tra:
+
+- Font thực tế được trình duyệt sử dụng.
+- Starife và Inter theo quyết định đã duyệt.
+- Khả năng hiển thị tiếng Việt.
+- Dấu thanh và ký tự đặc biệt.
+- Font fallback.
+- Kích thước chữ.
+- Độ đậm chữ.
+- Khoảng cách dòng.
+- Khoảng cách chữ.
+- Độ dài dòng.
+- Phân cấp tiêu đề.
+- Khả năng đọc trên điện thoại.
+
+Loại bỏ tình trạng:
+
+- Chữ quá nhỏ.
+- Chữ quá mỏng.
+- Tiêu đề thiếu điểm nhấn.
+- Typography thiếu nhất quán.
+- Font display bị lạm dụng trong UI chức năng.
+- Chữ bị cắt hoặc tràn khỏi container.
+
+Nếu Starife chưa được xác minh quyền sử dụng hoặc khả năng hỗ trợ tiếng Việt, tiếp tục ghi nhận là blocker chưa giải quyết.
+
+Không tự tuyên bố typography đã được khóa chính thức.
+
+### 6.2. Composition
+
+Kiểm tra:
+
+- Visual hierarchy.
+- Cân bằng thị giác.
+- Alignment.
+- Grid system.
+- Khoảng trắng.
+- Tỷ lệ ảnh và chữ.
+- Kích thước component.
+- Mật độ thông tin.
+- Nhịp điệu giữa các section.
+- Điểm nhấn chính của từng màn hình.
+
+Phát hiện những bố cục:
+
+- Quá trống.
+- Quá chật.
+- Lặp lại máy móc.
+- Thiếu điểm nhấn.
+- Có nhiều container không cần thiết.
+- Có hình ảnh lớn nhưng giá trị thông tin thấp.
+
+Không tự ý thay đổi bố cục đã duyệt chỉ vì có một phương án khác đẹp theo đánh giá chủ quan.
+
+### 6.3. Hình ảnh
+
+Kiểm tra:
+
+- Chất lượng hình ảnh.
+- Tỷ lệ.
+- Crop.
+- Độ phân giải.
+- Nguồn hình ảnh.
+- Quyền sử dụng.
+- Alt text.
+- Sự phù hợp giữa ảnh và nội dung.
+- Phân biệt hình ảnh demo và hình ảnh thực tế.
+
+Không chấp nhận:
+
+- Ảnh món ăn không đúng tên món.
+- Hình ảnh nhà hàng sang trọng không phù hợp định vị.
+- Hình ảnh người bán bị sử dụng sai ngữ cảnh.
+- Hình ảnh bị kéo méo.
+- Ảnh lỗi hoặc placeholder kỹ thuật xuất hiện trên giao diện chính.
+
+### 6.4. Anti-Clutter
+
+Rà soát lại toàn bộ website theo tiêu chuẩn không râu ria đã thống nhất.
+
+Loại bỏ các yếu tố không phục vụ:
+
+- Nhận diện.
+- Thông tin.
+- Bố cục.
+- Khả năng sử dụng.
+
+Đặc biệt kiểm tra:
+
+- Đường trang trí vô nghĩa.
+- Icon thừa.
+- Badge không có giá trị.
+- Shadow quá mức.
+- Gradient không cần thiết.
+- Card lồng card.
+- CTA bị lặp lại.
+- Animation trang trí không có mục đích.
+
+Không loại bỏ các thành phần cần thiết cho accessibility, phản hồi tương tác hoặc thông báo minh bạch.
+
+---
+
+## 07. SCREEN-BY-SCREEN AUDIT
+
+Kiểm tra từng route trong sitemap đã được phê duyệt.
+
+### Homepage
+
+- Bảo toàn kết quả Phase 1B.
+- Kiểm tra Hero, slogan, CTA và điều hướng.
+- Kiểm tra nhịp điệu cuộn trang.
+- Kiểm tra hiệu ứng chuyển động.
+- Kiểm tra sự rõ ràng của lối vào Food Session.
+- Kiểm tra ảnh và dữ liệu hiển thị.
+
+### Food Session
+
+- Câu hỏi dễ hiểu.
+- Không có bước thừa.
+- Các nhóm món ăn đúng taxonomy được duyệt.
+- Các lựa chọn có trạng thái rõ ràng.
+- Nút Back và Next hoạt động.
+- Lựa chọn được bảo toàn.
+- Có thể chỉnh sửa tiêu chí.
+- Có khả năng sử dụng không cần đăng nhập.
+
+### Recommendation Results
+
+- Tối đa 5 người bán khác nhau.
+- Không xuất hiện kết quả vi phạm điều kiện bắt buộc.
+- Lý do đề xuất phù hợp dữ liệu demo.
+- Thông tin có thể đọc nhanh.
+- Có đường dẫn đến Vendor Profile.
+- Có trạng thái không tìm thấy kết quả.
+
+### Surprise Me
+
+- Một người bán mỗi lượt.
+- Tối đa hai reroll sau lượt đầu.
+- Không lặp người bán trong cùng phiên.
+- Không vi phạm điều kiện bắt buộc.
+- Có trạng thái hết lượt.
+- Có trạng thái không đủ người bán phù hợp.
+- Animation không gây chậm thao tác.
+
+### Explore Map
+
+- Marker và danh sách demo đồng bộ.
+- Có thể chọn và mở hồ sơ người bán.
+- Không làm người dùng hiểu nhầm vị trí mô phỏng là địa điểm thật.
+- Có phương án sử dụng khi không cấp quyền vị trí.
+- Không xuất hiện bản đồ lỗi hoặc marker không có chức năng.
+
+### Vendor Profile
+
+- Tên, món ăn, ảnh và giá nhất quán.
+- Có đơn vị giá.
+- Có thông tin địa điểm hoặc mốc nhận diện.
+- Có lịch bán dự kiến hoặc trạng thái thiếu dữ liệu.
+- Có nguồn thông tin và thời điểm cập nhật phù hợp.
+- Có CTA xem vị trí, chia sẻ và phản hồi theo phạm vi đã duyệt.
+- Không đưa ra cam kết an toàn thực phẩm tuyệt đối.
+
+### Local Stories
+
+- Bố cục editorial có chất lượng.
+- Nội dung dễ đọc.
+- Hình ảnh phù hợp với câu chuyện.
+- Không bịa đặt tiểu sử hoặc lời chứng thực.
+- Có liên kết hồ sơ người bán nếu phù hợp.
+
+### Trust & Transparency
+
+- Giải thích Fair Discovery dễ hiểu.
+- Trình bày nguồn thông tin và giới hạn dữ liệu.
+- Phân biệt quan sát thực địa và chứng nhận chính thức.
+- Không đưa ra tuyên bố không có căn cứ.
+
+### About Project
+
+- Đúng tên team GÓP GÓC.
+- Đúng định vị GÓC ĂN NGON.
+- Đúng lý do chọn đề tài.
+- Thể hiện Smart Choice, Fair Discovery và Local Impact.
+- Phân biệt mục tiêu với kết quả thực tế.
+
+### Feedback & Report
+
+- Form có trạng thái hợp lệ và không hợp lệ.
+- Có phản hồi khi gửi.
+- Không giả vờ gửi thành công tới backend production.
+- Báo cáo chưa xác minh không tự trở thành dữ liệu chính thức.
+
+### Admin & Analytics Dashboard
+
+- Bảng biểu dễ đọc.
+- Bộ lọc và trạng thái nhất quán.
+- Không có chức năng production giả.
+- Dữ liệu mô phỏng được ghi chú rõ.
+- KPI dự kiến không bị trình bày thành kết quả đạt được.
+- Không coi lượt xem hồ sơ hoặc chỉ đường là giao dịch thực tế.
+
+Kiểm tra bổ sung mọi route khác đã được phê duyệt.
+
+---
+
+## 08. UX AUDIT — KIỂM ĐỊNH HÀNH TRÌNH NGƯỜI DÙNG
+
+Kiểm tra website dưới góc nhìn người dùng lần đầu, không có kiến thức về dự án.
+
+### Persona A — Sinh viên cần ăn nhanh
+
+Bối cảnh:
+
+- Chỉ có khoảng 30 phút nghỉ.
+- Ngân sách thấp.
+- Cần tìm quán gần khu vực học tập.
+
+Kiểm tra:
+
+- Có hiểu công dụng website ngay không?
+- Có tìm được CTA chính không?
+- Có phải nhập thông tin không cần thiết không?
+- Có hoàn thành Food Session dễ dàng không?
+- Có hiểu lý do quán được đề xuất không?
+- Có đủ thông tin để quyết định đi ăn không?
+
+### Persona B — Người chưa biết ăn gì
+
+Kiểm tra:
+
+- Có dễ tìm Surprise Me không?
+- Có hiểu cách hoạt động không?
+- Có nhận được kết quả rõ ràng không?
+- Có hiểu giới hạn reroll không?
+
+### Persona C — Người dùng có điều kiện cụ thể
+
+Ví dụ:
+
+- Ăn chay.
+- Ngân sách giới hạn.
+- Cần địa điểm dễ tiếp cận.
+- Muốn đi ăn trong một khung giờ nhất định.
+
+Kiểm tra việc bảo toàn điều kiện bắt buộc và xử lý khi không có kết quả phù hợp.
+
+### Persona D — Người muốn khám phá hàng quán địa phương
+
+Kiểm tra:
+
+- Explore Map.
+- Vendor Profile.
+- Local Stories.
+- Thông tin địa điểm.
+- Tính minh bạch.
+
+### Persona E — Người truy cập từ mạng xã hội
+
+Kiểm tra:
+
+- Trải nghiệm mobile.
+- Khả năng vào trực tiếp nội dung phù hợp.
+- Khả năng chia sẻ hoặc sao chép liên kết trong phạm vi đã triển khai.
+- Không bắt buộc đi qua quá nhiều màn hình.
+
+### Persona F — Người phát hiện thông tin sai
+
+Kiểm tra khả năng báo cáo sai lệch về:
+
+- Giá.
+- Giờ bán.
+- Vị trí.
+- Tình trạng nghỉ bán.
+- Thông tin món ăn.
+
+### Persona G — Người quản trị dự án
+
+Kiểm tra các hành trình quản trị đã được xây dựng bằng dữ liệu demo.
+
+Các persona trên là kịch bản kiểm thử giả lập, không phải kết quả nghiên cứu người dùng thật.
+
+Ghi nhận:
+
+- Số bước thao tác.
+- Điểm gây nhầm lẫn.
+- Điểm gây gián đoạn.
+- Hành động không có phản hồi.
+- Thông tin còn thiếu.
+- Các vấn đề ảnh hưởng khả năng ra quyết định.
+
+Không tự tạo kết quả khảo sát người dùng thật.
+
+---
+
+## 09. BUSINESS RULE AUDIT
+
+Đối chiếu toàn bộ giao diện và hành vi prototype với Source Pack V3.0 và các quyết định Phase 1B.0 đã phê duyệt.
+
+Kiểm tra các quy tắc không được vi phạm:
+
+### Food Session
+
+- Tối đa 5 người bán khác nhau.
+- Tôn trọng điều kiện bắt buộc.
+- Không tự động bỏ qua ngân sách hoặc chế độ ăn.
+- Không cố lấp đầy kết quả bằng người bán không phù hợp.
+
+### Fair Discovery
+
+- Mức độ phù hợp được ưu tiên.
+- Cơ hội hiển thị công bằng được xem xét trong nhóm đủ điều kiện tương đương.
+- Không có pay-to-rank trái quy định.
+- Không biến số lượt hiển thị thành điểm chất lượng.
+- Không tuyên bố thuật toán production đã hoàn thành nếu chưa thực hiện.
+
+### Surprise Me
+
+- Một kết quả ban đầu.
+- Tối đa hai reroll.
+- Không lặp người bán trong cùng phiên.
+- Không vi phạm điều kiện bắt buộc.
+- Xử lý đúng khi không đủ ứng viên phù hợp.
+
+### Vendor Data
+
+- Không bịa đặt dữ liệu.
+- Không công bố dữ liệu chưa xác minh.
+- Không tự chứng nhận an toàn thực phẩm.
+- Không tuyên bố trạng thái mở cửa theo thời gian thực khi chưa có căn cứ.
+- Không tự động công bố báo cáo chưa kiểm duyệt.
+
+### Privacy
+
+- Không thu thập thông tin không cần thiết.
+- Không yêu cầu đăng nhập trái với luồng đã duyệt.
+- Không làm lộ dữ liệu cá nhân.
+- Không làm lộ secrets hoặc cấu hình nhạy cảm.
+
+Nếu phát hiện vi phạm nghiệp vụ đã được phê duyệt, phải sửa.
+
+Nếu phát hiện mâu thuẫn giữa các tài liệu nghiệp vụ, phải báo cáo thay vì tự đưa ra quy tắc mới.
+
+---
+
+## 10. DATA CONSISTENCY AUDIT
+
+Kiểm tra nguồn dữ liệu demo tập trung.
+
+Đối chiếu cùng một người bán trên:
+
+- Homepage.
+- Recommendation Results.
+- Surprise Me.
+- Explore Map.
+- Vendor Profile.
+- Local Stories.
+- Admin Dashboard.
+
+Các thông tin phải nhất quán:
+
+- Vendor ID.
+- Tên.
+- Danh mục món.
+- Hình ảnh.
+- Giá.
+- Đơn vị giá.
+- Địa điểm.
+- Lịch bán.
+- Tình trạng thông tin.
+
+Kiểm tra:
+
+- Record trùng lặp.
+- ID không hợp lệ.
+- Liên kết tới người bán không tồn tại.
+- Ảnh không khớp nội dung.
+- Dữ liệu thiếu nhưng giao diện tự bịa giá trị.
+- Kết quả đề xuất không khớp điều kiện lựa chọn.
+
+Tiếp tục duy trì:
+
+APP_DATA_MODE=demo
+
+ENABLE_REAL_PILOT=false
+
+Không chuyển database Bình Thạnh của team thành dữ liệu production.
+
+Không tự điền các trường chưa được xác minh.
+
+---
+
+## 11. INTERACTION AUDIT
+
+Kiểm tra mọi thành phần có thể tương tác trên các route thuộc phạm vi.
+
+Bao gồm:
+
+- Button.
+- Link.
+- Navigation.
+- Dropdown.
+- Checkbox.
+- Radio.
+- Filter Chip.
+- Search Input.
+- Modal.
+- Drawer.
+- Bottom Sheet.
+- Tab.
+- Pagination.
+- Map Marker.
+- Toast.
+- Back Navigation.
+- Share.
+- Copy Link.
+- Report Form.
+
+Không chấp nhận:
+
+- Nút bấm chết không có giải thích.
+- Link dẫn sai trang.
+- Trạng thái hover nhưng không click được.
+- Modal không đóng được.
+- Bộ lọc không cập nhật trạng thái.
+- Lựa chọn mất khi quay lại.
+- Form báo thành công khi không thực hiện hành động tương ứng.
+- Điều hướng tạo vòng lặp.
+- Giao diện bị khóa khi có lỗi.
+
+Các chức năng được dành cho phase sau phải được xử lý đúng theo đặc tả prototype.
+
+Không đánh dấu lỗi cho một chức năng production chưa được yêu cầu triển khai ở Phase 1.
+
+---
+
+## 12. MOTION QUALITY ASSURANCE
+
+Đọc Motion & Interaction Reference Pack V1.0 và Motion Design System đã được duyệt.
+
+Kiểm tra:
+
+- Hero Entrance.
+- Scroll Reveal.
+- Image Reveal.
+- Sticky Navigation.
+- Section Transition.
+- Hover Micro-interaction.
+- Food Session Transition.
+- Surprise Me Reveal.
+- Modal và Drawer Transition.
+- Loading State.
+
+Đánh giá từng hiệu ứng theo:
+
+- Mục đích.
+- Trigger.
+- Duration.
+- Delay.
+- Easing.
+- Tính nhất quán.
+- Hiệu năng.
+- Khả năng sử dụng.
+- Hành vi trên điện thoại.
+- Reduced-motion behavior.
+
+Loại bỏ hoặc sửa những hiệu ứng:
+
+- Bị giật.
+- Chạy lặp vô nghĩa.
+- Làm nội dung xuất hiện quá chậm.
+- Gây layout shift.
+- Cản trở việc cuộn.
+- Cản trở thao tác.
+- Khiến người dùng không đọc được nội dung.
+- Chạy lại không cần thiết.
+
+Không tạo loading giả để trình diễn thương hiệu.
+
+Không biến website thành một sản phẩm trình diễn animation thiếu tính thực dụng.
+
+Phải kiểm tra chuyển động thực tế trong trình duyệt.
+
+Ảnh chụp tĩnh không đủ chứng minh motion hoạt động tốt.
+
+Nếu môi trường hỗ trợ, lưu screen recording hoặc browser trace cho các luồng chính.
+
+---
+
+## 13. RESPONSIVE AUDIT
+
+Kiểm tra tối thiểu các viewport:
+
+- 360px.
+- 390px.
+- 768px.
+- 1024px.
+- 1280px.
+- 1440px.
+
+Ưu tiên đặc biệt kích thước điện thoại 360px và 390px vì sinh viên là đối tượng sử dụng chính.
+
+Kiểm tra:
+
+- Horizontal overflow.
+- Text clipping.
+- Image cropping.
+- Sticky Header.
+- Mobile Navigation.
+- Touch targets.
+- Food Session.
+- Recommendation Cards.
+- Explore Map.
+- Bottom Sheet.
+- Vendor Profile.
+- Form.
+- Dashboard.
+
+Kiểm tra thêm:
+
+- Nội dung khi zoom trình duyệt.
+- Tên quán dài.
+- Tiêu đề dài.
+- Dữ liệu thiếu.
+- Số lượng kết quả ít.
+- Các trạng thái lỗi.
+
+Không chỉ kiểm tra những màn hình có dữ liệu đẹp và đầy đủ.
+
+---
+
+## 14. ACCESSIBILITY AUDIT
+
+Sử dụng WCAG 2.2 AA làm mục tiêu tham chiếu kiểm định.
+
+Kiểm tra:
+
+- Độ tương phản màu.
+- Keyboard navigation.
+- Focus indicator.
+- Semantic HTML.
+- Accessible name.
+- Form label.
+- Error message.
+- Alt text.
+- Heading hierarchy.
+- Dialog focus management.
+- Reduced motion.
+- Touch target.
+- Screen reader semantics phù hợp.
+
+Đối với text thông thường, kiểm tra mức tương phản tối thiểu 4,5:1 theo tiêu chí WCAG tương ứng.
+
+Đối với text lớn, kiểm tra mức 3:1 theo định nghĩa và điều kiện áp dụng.
+
+Ưu tiên kích thước vùng chạm khoảng 44px trở lên cho các hành động chính khi khả thi.
+
+Không coi công cụ kiểm tra tự động là bằng chứng đầy đủ về khả năng tiếp cận.
+
+Phải thực hiện thêm kiểm tra thủ công các luồng quan trọng.
+
+Không tuyên bố website đạt chứng nhận WCAG chỉ dựa trên một bài kiểm tra tự động.
+
+---
+
+## 15. PERFORMANCE AUDIT
+
+Kiểm tra hiệu năng trong điều kiện thực tế của môi trường hiện tại.
+
+Đánh giá:
+
+- Thời gian tải trang.
+- Kích thước bundle.
+- Kích thước hình ảnh.
+- Font loading.
+- Lazy loading.
+- Render blocking resources.
+- Layout shifts.
+- Animation performance.
+- Unnecessary re-rendering.
+- Console errors.
+- Network errors.
+
+Thực hiện Lighthouse hoặc công cụ tương đương nếu môi trường hỗ trợ.
+
+Mục tiêu tham chiếu Core Web Vitals:
+
+- LCP không vượt quá 2,5 giây.
+- INP không vượt quá 200ms.
+- CLS không vượt quá 0,1.
+
+Phân biệt:
+
+- Kết quả kiểm thử trong phòng thí nghiệm.
+- Dữ liệu người dùng thực tế.
+
+Không tuyên bố đạt Core Web Vitals thực tế nếu chỉ có dữ liệu kiểm thử local.
+
+Không tự đặt điểm Lighthouse giả.
+
+Nếu chưa thể kiểm tra, ghi NOT VERIFIED và lý do.
+
+Tối ưu hiệu năng mà không phá vỡ thiết kế hoặc nghiệp vụ đã được duyệt.
+
+---
+
+## 16. ERROR, EMPTY & EDGE CASE TESTING
+
+Kiểm tra tối thiểu các tình huống:
+
+- Không có người bán phù hợp.
+- Chỉ có một người bán phù hợp.
+- Có ít hơn 5 kết quả.
+- Surprise Me hết ứng viên.
+- Người dùng quay lại bước trước.
+- Người dùng thay đổi lựa chọn liên tục.
+- Refresh trang giữa phiên.
+- Truy cập route không tồn tại.
+- Truy cập hồ sơ có ID không hợp lệ.
+- Hình ảnh tải thất bại.
+- Thiếu giá.
+- Thiếu lịch bán.
+- Thiếu tọa độ.
+- Người dùng từ chối quyền vị trí.
+- Form nhập sai định dạng.
+- Người dùng click nhanh nhiều lần.
+- Người dùng bật reduced motion.
+
+Mỗi tình huống phải có hành vi xác định hoặc giới hạn được giải thích rõ.
+
+Không tự tạo dữ liệu giả để che giấu lỗi.
+
+---
+
+## 17. DESIGN REQUIREMENT TRACEABILITY
+
+Đối chiếu từng yêu cầu đã phê duyệt với implementation thực tế.
+
+Cập nhật:
+
+- DESIGN_REQUIREMENT_TRACEABILITY.md
+- TEAM_REQUIREMENT_TRACEABILITY.md
+
+Mỗi yêu cầu cần có:
+
+| Trường | Nội dung |
+|---|---|
+| Requirement ID | Mã yêu cầu |
+| Source | Nguồn yêu cầu |
+| Screen/Route | Màn hình liên quan |
+| Expected Behavior | Hành vi mong đợi |
+| Actual Behavior | Hành vi thực tế |
+| Evidence | Bằng chứng |
+| Status | PASS/PARTIAL/FAIL/NOT VERIFIED |
+| Issue ID | Mã lỗi nếu có |
+
+Không kiểm tra chỉ dựa trên danh sách file đã tạo.
+
+Một yêu cầu chỉ được đánh dấu PASS khi có bằng chứng đáp ứng.
+
+Các yêu cầu dành cho phase sau phải được ghi DEFERRED hoặc OUT OF SCOPE, không giả định đã hoàn thành.
+
+---
+
+## 18. PHÂN LOẠI MỨC ĐỘ NGHIÊM TRỌNG
+
+Sử dụng hệ thống sau:
+
+### P0 — Critical
+
+- Vi phạm nghiệp vụ nghiêm trọng.
+- Rò rỉ thông tin nhạy cảm.
+- Công bố dữ liệu chưa được phép.
+- Website không thể sử dụng.
+- Hành trình chính hoàn toàn không hoạt động.
+
+P0 là blocker bắt buộc sửa.
+
+### P1 — High
+
+- Food Session lỗi.
+- Surprise Me vi phạm giới hạn.
+- Điều hướng chính bị hỏng.
+- Lỗi responsive nghiêm trọng.
+- Sai lệch dữ liệu quan trọng.
+- Accessibility blocker.
+- Giao diện khác đáng kể thiết kế đã duyệt.
+
+P1 phải được xử lý trước khi đề nghị Design Lock.
+
+### P2 — Medium
+
+- Thiếu nhất quán component.
+- Khoảng cách và alignment chưa tốt.
+- Motion chưa mượt.
+- Trạng thái phụ chưa hoàn chỉnh.
+- Copywriting gây nhầm lẫn.
+- Vấn đề hiệu năng không nghiêm trọng.
+
+Ưu tiên sửa trong Phase 1D.
+
+### P3 — Low
+
+- Chi tiết thẩm mỹ nhỏ.
+- Cải tiến không ảnh hưởng chức năng.
+- Đề xuất tinh chỉnh tùy chọn.
+
+Có thể chuyển backlog nếu Product Owner đồng ý.
+
+Mỗi lỗi phải có:
+
+- Issue ID.
+- Severity.
+- Route.
+- Viewport.
+- Các bước tái hiện.
+- Kết quả mong đợi.
+- Kết quả thực tế.
+- Nguyên nhân gốc rễ.
+- Phương án sửa.
+- Bằng chứng sau khi sửa.
+- Trạng thái retest.
+
+Không che giấu lỗi bằng cách hạ mức độ nghiêm trọng tùy tiện.
+
+---
+
+## 19. RUBRIC KIỂM ĐỊNH KHẮT KHE
+
+Đánh giá theo thang 100 điểm:
+
+| Tiêu chí | Trọng số |
+|---|---:|
+| Nhận diện thương hiệu | 10 |
+| Typography và khả năng đọc | 10 |
+| Composition và Visual Hierarchy | 10 |
+| Tính nhất quán toàn hệ thống | 10 |
+| UX và User Flow | 15 |
+| Interaction Quality | 10 |
+| Tuân thủ Business Rules | 15 |
+| Responsive và Accessibility | 10 |
+| Motion và Performance | 5 |
+| Technical Quality | 5 |
+| Tổng | 100 |
+
+Mục tiêu đề xuất: từ 90/100 trở lên.
+
+Đối với mỗi tiêu chí:
+
+- Ghi điểm tối đa.
+- Ghi điểm đánh giá sơ bộ.
+- Giải thích nguyên nhân trừ điểm.
+- Liệt kê bằng chứng.
+- Đề xuất cải thiện cụ thể.
+
+Không tự tuyên bố đạt 100/100.
+
+Không làm tròn điểm để hợp thức hóa kết quả.
+
+Không dùng điểm thẩm mỹ cao để bù trừ các lỗi P0/P1.
+
+Phân biệt điểm tự kiểm định của coding agent với điểm nghiệm thu chính thức của Product Owner.
+
+---
+
+## 20. QUY TRÌNH KIỂM ĐỊNH VÀ SỬA LỖI
+
+### Vòng 1 — Baseline Audit
+
+- Kiểm kê route.
+- Chạy website.
+- Kiểm tra toàn bộ màn hình.
+- Kiểm tra hành trình chính.
+- Chụp ảnh baseline.
+- Chạy test hiện có.
+- Lập danh sách lỗi.
+
+Không sửa ngẫu nhiên trước khi hiểu nguyên nhân.
+
+### Vòng 2 — Root Cause Analysis
+
+Xác định lỗi xuất phát từ:
+
+- Component.
+- Design token.
+- Layout.
+- State management.
+- Data mapping.
+- Routing.
+- Motion implementation.
+- Asset.
+- Business rule.
+- Cấu hình kỹ thuật.
+
+Ưu tiên sửa nguyên nhân gốc thay vì sửa từng biểu hiện riêng lẻ.
+
+### Vòng 3 — Remediation
+
+Sửa lỗi theo thứ tự:
+
+P0 → P1 → P2 → P3.
+
+Các sửa đổi phải phù hợp phạm vi Phase 1D.
+
+Không làm lại component đang hoạt động tốt nếu không có căn cứ.
+
+### Vòng 4 — Retest
+
+Kiểm tra lại từng lỗi đã sửa.
+
+Lỗi chỉ được đóng khi có bằng chứng không còn tái hiện.
+
+### Vòng 5 — Regression Testing
+
+Kiểm tra các màn hình và hành trình liên quan để đảm bảo không tạo lỗi mới.
+
+Đặc biệt bảo toàn Homepage đã được duyệt.
+
+### Vòng 6 — Final Visual Review
+
+Render lại website.
+
+So sánh trước và sau.
+
+Đánh giá lại rubric.
+
+Ghi nhận những giới hạn chưa được giải quyết.
+
+Không lặp việc tinh chỉnh vô hạn.
+
+Nếu còn vấn đề cần quyết định thiết kế hoặc nguồn lực ngoài khả năng hiện tại, báo cáo rõ để Product Owner xử lý.
+
+---
+
+## 21. KIỂM THỬ KỸ THUẬT
+
+Chạy các lệnh phù hợp với stack hiện tại:
+
+- Build.
+- Lint.
+- Type checking.
+- Unit tests.
+- Integration tests.
+- Browser tests.
+- Source Pack validation.
+- Accessibility checks.
+- Performance checks.
+
+Ưu tiên sử dụng công cụ kiểm thử hiện có.
+
+Nếu chưa có browser test, cân nhắc bổ sung kiểm thử cho các luồng chính bằng công cụ tương thích với dự án.
+
+Không cài đặt thư viện dư thừa chỉ để đáp ứng hình thức.
+
+Không xóa bài test đang thất bại để làm báo cáo đẹp hơn.
+
+Không thay đổi acceptance criteria nhằm hợp thức hóa lỗi.
+
+Ghi kết quả thực tế:
+
+- PASS.
+- FAIL.
+- NOT RUN.
+
+Đính kèm lệnh đã chạy, kết quả và lý do nếu chưa thể thực hiện.
+
+---
+
+## 22. TÀI LIỆU BÀN GIAO
+
+Tạo hoặc cập nhật các tài liệu sau nếu chưa có tài liệu tương đương:
+
+### PHASE_1D_AUDIT_REPORT.md
+
+Báo cáo kiểm định tổng thể.
+
+### ISSUE_REGISTER.md
+
+Danh sách lỗi, mức độ nghiêm trọng và trạng thái xử lý.
+
+### SCREEN_QA_MATRIX.md
+
+Ma trận kiểm định từng màn hình và viewport.
+
+### USER_JOURNEY_TEST_REPORT.md
+
+Kết quả kiểm thử các hành trình người dùng.
+
+### BUSINESS_RULE_COMPLIANCE.md
+
+Kết quả đối chiếu quy tắc nghiệp vụ.
+
+### PERFORMANCE_QA.md
+
+Kết quả kiểm thử hiệu năng.
+
+### REGRESSION_TEST_REPORT.md
+
+Kết quả kiểm thử hồi quy.
+
+### VISUAL_QA.md
+
+Cập nhật bằng chứng visual audit.
+
+### FINAL_DESIGN_LOCK_CANDIDATE.md
+
+Phiên bản đề xuất khóa thiết kế, chưa phải bản phê duyệt chính thức.
+
+Đồng thời cập nhật tài liệu hiện có:
+
+- DESIGN_SYSTEM.md
+- COMPONENT_LIBRARY.md
+- DESIGN_REQUIREMENT_TRACEABILITY.md
+- TEAM_REQUIREMENT_TRACEABILITY.md
+- DECISIONS.md
+- CHANGELOG.md
+
+Không tạo file trùng lặp chỉ vì tên file xuất hiện trong prompt.
+
+Bảo đảm tài liệu phản ánh implementation thực tế.
+
+---
+
+## 23. SCREENSHOT VÀ BẰNG CHỨNG
+
+Cung cấp ảnh chụp thực tế của các màn hình chính:
+
+- Homepage.
+- Food Session.
+- Recommendation Results.
+- Surprise Me.
+- Explore Map.
+- Vendor Profile.
+- Local Stories.
+- Trust & Transparency.
+- About Project.
+- Admin Dashboard.
+- Analytics Dashboard.
+
+Đối với mỗi màn hình, cung cấp desktop và mobile nếu môi trường hỗ trợ.
+
+Lưu thêm:
+
+- Before/After cho các lỗi quan trọng.
+- Ảnh trạng thái empty và error.
+- Ảnh các bước Food Session.
+- Bằng chứng giới hạn Surprise Me.
+- Bằng chứng responsive.
+- Video hoặc trace chuyển động nếu khả thi.
+
+Không tạo mockup bằng hình ảnh để giả làm screenshot website thực tế.
+
+Không bịa đặt bằng chứng.
+
+---
+
+## 24. PHASE 2 READINESS CHECK
+
+Trước khi kết thúc Phase 1D, kiểm tra mức độ sẵn sàng cho Phase 2.
+
+Đảm bảo:
+
+- UI Food Session đã ổn định.
+- Filter Taxonomy đã có phiên bản được duyệt.
+- User Flow đã rõ ràng.
+- Kiểu dữ liệu đầu vào và đầu ra có thể đối chiếu với API_CONTRACT.md.
+- Shared components có thể tái sử dụng.
+- Logic demo có thể được thay thế bằng service hoặc nghiệp vụ thật mà không phải viết lại toàn bộ giao diện.
+- Vendor ID được sử dụng nhất quán.
+- Các trạng thái loading, empty, error được chuẩn bị.
+- Các yêu cầu còn thiếu được phân bổ vào phase phù hợp.
+- Các mâu thuẫn nghiệp vụ chưa giải quyết được ghi rõ.
+
+Không triển khai thuật toán Food Session production trong bước kiểm tra này.
+
+Chỉ xác định khả năng chuyển giao.
+
+---
+
+## 25. FINAL DESIGN LOCK GATE
+
+Website chỉ đủ điều kiện đề nghị Final Design Lock khi:
+
+- Không còn lỗi P0 chưa xử lý.
+- Không còn lỗi P1 chưa xử lý.
+- Các lỗi P2 ảnh hưởng đến hành trình chính đã được sửa.
+- Các màn hình trong sitemap đã duyệt được kiểm tra.
+- Các hành trình chính hoạt động trong môi trường demo.
+- Homepage đã duyệt không bị suy giảm.
+- Business Rules được bảo toàn.
+- Không có dữ liệu mô phỏng gây hiểu nhầm.
+- Không có vấn đề nghiêm trọng về accessibility.
+- Các giới hạn còn tồn tại được báo cáo.
+- Có bằng chứng visual và interaction thực tế.
+- Không có blocker nghiệp vụ hoặc thiết kế chưa giải quyết ảnh hưởng trực tiếp đến Phase 2.
+
+Những lỗi P2/P3 còn lại phải có danh sách và phương án xử lý rõ ràng.
+
+Chỉ Product Owner mới có quyền chính thức phê duyệt Final Design Lock.
+
+Coding agent không được tự xác nhận Gate 2 đã được thông qua.
+
+Nếu chưa đạt điều kiện, kết luận:
+
+NOT READY FOR DESIGN LOCK.
+
+Nếu đạt các điều kiện kỹ thuật và kiểm định trong phạm vi hiện tại, kết luận:
+
+READY FOR PRODUCT OWNER REVIEW.
+
+Không sử dụng trạng thái APPROVED nếu chưa được Product Owner xác nhận.
+
+---
+
+## 26. BÁO CÁO KẾT QUẢ BẮT BUỘC
+
+Trả lời bằng tiếng Việt.
+
+Báo cáo theo cấu trúc:
+
+### A. Tình trạng đầu vào
+
+Các tài liệu đã đọc, điều kiện đã đáp ứng và blocker.
+
+### B. Kết quả kiểm định ban đầu
+
+Danh sách vấn đề theo P0/P1/P2/P3.
+
+### C. Các lỗi đã sửa
+
+Nguyên nhân, phương án xử lý, file liên quan và bằng chứng retest.
+
+### D. Screen-by-Screen QA
+
+Tình trạng từng màn hình.
+
+### E. User Journey QA
+
+Kết quả từng hành trình chính.
+
+### F. Business Rule Compliance
+
+Các quy tắc đã kiểm tra, các điểm không phù hợp và giới hạn của demo.
+
+### G. Responsive, Motion & Accessibility
+
+Kết quả kiểm tra thực tế.
+
+### H. Technical QA
+
+Build, lint, type check, test, hiệu năng và các bài kiểm tra chưa chạy được.
+
+### I. Before & After
+
+Bằng chứng những cải thiện quan trọng.
+
+### J. Final Rubric
+
+Điểm trước và sau sửa lỗi, căn cứ đánh giá và các điểm còn bị trừ.
+
+### K. Remaining Issues
+
+Danh sách lỗi, giới hạn và blocker chưa giải quyết.
+
+### L. Phase 2 Readiness
+
+Các hạng mục đã sẵn sàng và dependency còn thiếu.
+
+### M. Product Owner Review
+
+- Đường dẫn hoặc hướng dẫn mở website.
+- Các màn hình cần trực tiếp trải nghiệm.
+- Các quyết định cần phê duyệt.
+- Trạng thái READY FOR PRODUCT OWNER REVIEW hoặc NOT READY FOR DESIGN LOCK.
+
+Không chỉ trả về báo cáo lý thuyết.
+
+Phải trực tiếp kiểm tra và sửa mã nguồn trong phạm vi được phép.
+
+---
+
+## 27. LỆNH THỰC THI CUỐI CÙNG
+
+BẮT ĐẦU PHASE 1D.
+
+Website GÓC ĂN NGON đã trải qua các giai đoạn xây dựng nền tảng, nghiên cứu thiết kế, phát triển Homepage và hoàn thiện hệ thống giao diện.
+
+Bây giờ hãy kiểm định sản phẩm với tiêu chuẩn nghiêm ngặt của một đội ngũ phát triển sản phẩm số chuyên nghiệp.
+
+Không dễ dãi với kết quả hiện tại.
+
+Không tự chấm điểm cao khi chưa có bằng chứng.
+
+Không bỏ qua các lỗi nhỏ có thể tích tụ thành trải nghiệm kém.
+
+Không tạo thêm chức năng ngoài phạm vi.
+
+Không làm lại thiết kế đã duyệt.
+
+Hãy kiểm tra toàn bộ website, xác định nguyên nhân gốc rễ của các vấn đề, sửa lỗi, render lại, kiểm thử lại và thực hiện regression testing.
+
+Mục tiêu:
+
+**Đẹp có bản sắc.**
+
+**Nhất quán có hệ thống.**
+
+**Tương tác có mục đích.**
+
+**Nghiệp vụ chính xác.**
+
+**Thông tin minh bạch.**
+
+**Trải nghiệm thuận tiện.**
+
+Bảo toàn tinh thần:
+
+GÓC ĂN NGON — Hỏi đâu cho xa, quán ngon sát "nhà".
+
+Sau khi hoàn thành, bàn giao website và báo cáo kiểm định để Product Owner trực tiếp nghiệm thu Gate 2 — Final Design Lock.
+
+KHÔNG TỰ CHUYỂN SANG PHASE 2.
+
+Trả lời bằng tiếng Việt.

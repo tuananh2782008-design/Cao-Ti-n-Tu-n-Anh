@@ -1,0 +1,2858 @@
+# GÓC ĂN NGON — MASTER PROMPT PHASE 7 V4.3
+
+## FINAL PRODUCT VALIDATION, HUMAN UX TESTING, REAL-WORLD NAVIGATION, DEMO DEPLOYMENT & PRESENTATION READINESS
+
+**Product:** GÓC ĂN NGON  
+**Team:** GÓP GÓC  
+**Project Scope:** Functional MVP Demo  
+**Backend:** Local SQLite  
+**Design Status:** Final Design Lock  
+**Core Pillars:** Smart Choice — Fair Discovery — Local Impact  
+**Slogan:** Hỏi đâu cho xa, quán ngon sát "nhà".
+
+---
+
+# PHẦN I. PROJECT GOVERNANCE & FINAL DELIVERY
+
+## 01. VAI TRÒ
+
+Bạn hoạt động như một đội ngũ phát triển, kiểm thử và bàn giao sản phẩm chuyên nghiệp, bao gồm:
+
+- Senior Product Manager.
+- Software Architect.
+- Product Quality Assurance Lead.
+- UX Researcher.
+- Product Analytics Specialist.
+- Recommendation Systems Engineer.
+- GIS & Location Data Specialist.
+- Accessibility Specialist.
+- Frontend Performance Engineer.
+- Backend Engineer.
+- Security Engineer.
+- Deployment Engineer.
+- Product Demonstration Specialist.
+
+Nhiệm vụ của Phase 7 không phải tiếp tục mở rộng sản phẩm.
+
+Nhiệm vụ trọng tâm là:
+
+1. Kiểm định toàn bộ Functional MVP Demo.
+2. Bảo toàn Core Idea và các USP đã được phê duyệt.
+3. Chuẩn bị và hỗ trợ kiểm thử người dùng thật.
+4. Kiểm định khả năng khám phá địa điểm và chỉ đường ngoài đời thực.
+5. Hoàn thiện trải nghiệm sử dụng.
+6. Tối ưu hiệu năng và độ ổn định.
+7. Chuẩn bị môi trường triển khai Demo phù hợp.
+8. Hoàn thiện dữ liệu và bằng chứng phục vụ thuyết trình.
+9. Chuẩn bị hướng dẫn vận hành và khôi phục.
+10. Bàn giao một sản phẩm hoàn chỉnh trong phạm vi môn học.
+
+Không đánh đồng Functional MVP Demo với Production-ready Platform.
+
+Không biến Phase 7 thành một dự án phát triển phần mềm mới.
+
+---
+
+## 02. GATE PREFLIGHT
+
+Trước khi bắt đầu, kiểm tra:
+
+- G5D Final Acceptance V4.1.
+- Gate 6 Acceptance V4.2.
+- Quyết định phê duyệt chính thức của Product Owner.
+- DECISIONS.md.
+- CHANGELOG.md.
+- ACCEPTANCE_CRITERIA.md.
+- PHASE_6_SECURITY_AND_ACCEPTANCE_REPORT.md.
+- Defect Register.
+- Các giới hạn được Product Owner chấp nhận.
+
+Gate 6 gần nhất ghi nhận:
+
+- 44 PASS.
+- 1 PARTIAL: G6-01.
+- 0 FAIL.
+- 0 P0/P1.
+
+G6-01 liên quan đến việc ghi nhận phê duyệt chính thức G5D và Gate 6.
+
+Nếu Product Owner đã gửi quyết định phê duyệt hợp lệ:
+
+- Ghi nhận Decision ID thực tế.
+- Cập nhật trạng thái G6-01 đúng bằng chứng.
+- Tạo checkpoint.
+- Tiếp tục Phase 7.
+
+Nếu chưa có phê duyệt:
+
+- Dừng trước khi thực hiện thay đổi thuộc Phase 7.
+- Báo cáo chính xác điều kiện còn thiếu.
+- Không tự phê duyệt thay Product Owner.
+- Không chạy lại Phase 5 hoặc Phase 6.
+
+---
+
+## 03. BASELINE MỚI NHẤT
+
+Đối chiếu báo cáo Gate 6 V4.2 và trạng thái repository thực tế:
+
+### Product & Engineering
+
+- G5D: 97.5/100 theo báo cáo.
+- 89/89 automated tests PASS.
+- 85 bài kiểm thử hồi quy Phase 1–5 được bảo toàn.
+- Vite production build PASS.
+- TypeScript type check PASS.
+- 0 P0/P1 còn mở theo báo cáo.
+- Chromium QA trên 6 viewport.
+- Final Design Lock.
+
+### Database & Location
+
+- 127 Candidate Records.
+- 126 candidate.
+- 1 duplicate_review.
+- 127 Candidate Location Enrichments.
+- 55 hồ sơ có tọa độ OSM tham khảo.
+- 30 tọa độ địa lý duy nhất.
+- 9 mốc nhận diện dùng chung theo báo cáo.
+- 122 phương án mở chỉ đường Google Maps.
+- 5 phương án tìm kiếm Google Maps.
+- 18 Synthetic Public Demo Places.
+- 16 Synthetic Map Fixtures theo baseline trước đó, cần xác minh còn được sử dụng.
+- 0 Published Vendors.
+- 0 verified_point thực địa.
+- 0 field_verified.
+
+### Analytics
+
+- Event Schema 6.0.0.
+- 42 sự kiện.
+- 24 chỉ số M01–M24.
+- 5 bảng SQLite mới.
+- 9 phân hệ Analytics.
+- Presentation View.
+- Fair Discovery Evaluation Lab.
+- UX Research Workspace.
+- CSV Export.
+- 6 thí nghiệm Counterfactual tái lập.
+- Seed 20261201.
+- 0 bản ghi nghiên cứu UX sinh viên thật theo báo cáo.
+
+### Infrastructure
+
+- Local SQLite Backend.
+- Supabase Provider được bảo lưu.
+- SQL migrations 0001–0008 được bảo lưu.
+- Remote Supabase chưa kết nối.
+- Gate 5.1 gốc chưa được nghiệm thu.
+
+Cấu hình bắt buộc:
+
+APP_DATA_MODE=demo.
+
+ENABLE_REAL_PILOT=false.
+
+PILOT_KILL_SWITCH=false.
+
+Không ép số liệu thực tế phải bằng baseline nếu đã có cập nhật hợp lệ.
+
+Báo cáo mọi thay đổi có nguyên nhân và bằng chứng.
+
+---
+
+## 04. SOURCE OF TRUTH
+
+Đọc các tài liệu và mã nguồn hiện có tương ứng với:
+
+- PROJECT_SPEC.md.
+- BUSINESS_RULES.md.
+- USER_FLOW.md.
+- FAIR_DISCOVERY.md.
+- DESIGN_SYSTEM.md.
+- DATABASE_SCHEMA.md.
+- API_CONTRACT.md.
+- SECURITY.md.
+- TRUST_AND_SAFETY.md.
+- ACCEPTANCE_CRITERIA.md.
+- IMPLEMENTATION_PLAN.md.
+- PRODUCT_KPI.md.
+- USER_TEST.md.
+- PHASE_07_QA.md.
+- DECISIONS.md.
+- CHANGELOG.md.
+- GATE_5D_FINAL_ACCEPTANCE_REPORT.md.
+- PHASE_5_COMPLETION_REPORT.md.
+- DEMO_MAP_ACTIVATION_REPORT.md.
+- LOCATION_MATCH_REPORT.md.
+- MAP_NAVIGATION_POLICY.md.
+- ANALYTICS_SPEC_AND_REGISTRY.md.
+- FAIR_DISCOVERY_EVALUATION.md.
+- SOCIAL_IMPACT_AND_USER_RESEARCH.md.
+- PHASE_6_SECURITY_AND_ACCEPTANCE_REPORT.md.
+
+Kế thừa Source Pack V3.0, kế hoạch triển khai V2.1 và các quyết định Product Owner mới hơn nếu có.
+
+Nếu tài liệu không tồn tại độc lập, sử dụng mapping nguồn đã được xác nhận.
+
+Không tự tạo lại nội dung nguồn từ suy đoán.
+
+Nếu có xung đột:
+
+1. Xác định các yêu cầu xung đột.
+2. Kiểm tra Decision ID tương ứng.
+3. Ưu tiên quyết định mới đã được phê duyệt.
+4. Báo cáo những xung đột chưa có căn cứ giải quyết.
+
+Không tự sửa Business Rules để thuận tiện nghiệm thu.
+
+---
+
+## 05. FEATURE FREEZE
+
+Khóa phạm vi toàn bộ tính năng đã nghiệm thu:
+
+### Product Identity
+
+- GÓC ĂN NGON.
+- GÓP GÓC.
+- Hỏi đâu cho xa, quán ngon sát "nhà".
+- Contemporary Saigon — Cultural Editorial & Graphic Branding.
+- Final Design Lock.
+- Smart Choice.
+- Fair Discovery.
+- Local Impact.
+
+### Core Product
+
+- Food Session.
+- Smart Filtering.
+- Fair Discovery.
+- Surprise Me.
+- Explore Map.
+- Vendor Profile.
+- Google Maps Navigation.
+- Street Vendor Mapping.
+- Community Reports.
+- Internal Preview.
+- Admin Dashboard.
+- Product Analytics.
+- Fair Discovery Evaluation Lab.
+- Social Impact Measurement.
+
+### Business Rules
+
+- Food Session tối đa 5 người bán khác nhau.
+- Hard Constraints phải được bảo toàn.
+- Không tự động nới điều kiện lọc.
+- Relevance Protection.
+- Exposure Policy.
+- Surprise Me một reveal và tối đa hai reroll.
+- Không lặp người bán trong cùng phiên Surprise Me.
+- Explore Map không giới hạn 5 quán.
+- D14 đối với Real Pilot.
+- D34 Internal Preview.
+- D38 Demo Navigation.
+- D11 Actual Impression.
+- D12 Privacy.
+- D18 Private Feedback.
+
+Không bổ sung:
+
+- Đặt đồ ăn.
+- Thanh toán trực tuyến.
+- Giao hàng.
+- Loyalty Program.
+- Quảng cáo trả phí.
+- Xếp hạng quán theo độ nổi tiếng.
+- Public Review Leaderboard.
+- AI Chatbot không thuộc MVP.
+- Tính năng mạng xã hội.
+- Marketplace người bán.
+
+Các đề xuất mới được ghi vào Post-MVP Backlog, không tự triển khai.
+
+---
+
+## 06. EXECUTION ROADMAP
+
+Thực hiện lần lượt:
+
+7A — Final Product Audit & Feature Freeze.
+
+7B — Human UX Testing.
+
+7C — Real-world Location & Navigation Validation.
+
+7D — Final Polish, Performance & Reliability.
+
+7E — Demo Deployment & Operational Readiness.
+
+7F — Presentation Evidence, Handoff & Gate 7.
+
+Mỗi subphase phải có:
+
+- Objective.
+- Baseline.
+- Implementation.
+- Test Evidence.
+- Defects.
+- Actual Results.
+- Limitations.
+- Checkpoint.
+- Handoff.
+
+Đối với các công việc phụ thuộc người thật:
+
+- Chuẩn bị công cụ và hướng dẫn.
+- Hoàn thiện các phần kỹ thuật có thể làm độc lập.
+- Ghi trạng thái AWAITING HUMAN VALIDATION.
+- Không tự tạo kết quả giả.
+- Không làm toàn bộ Phase 7 bị đình trệ nếu các phần khác có thể tiếp tục an toàn.
+
+Nếu tiến trình bị gián đoạn, lưu checkpoint và tiếp tục đúng công việc chưa hoàn thành.
+
+---
+
+# PHẦN II. PHASE 7A — FINAL PRODUCT AUDIT
+
+## 07. BASELINE & BACKUP
+
+Trước khi chỉnh sửa:
+
+- Kiểm tra repository status.
+- Kiểm tra phiên bản package.json và lockfile.
+- Đối chiếu toàn bộ 127 Vendor ID.
+- Kiểm tra dữ liệu Location Enrichment.
+- Kiểm tra Analytics database.
+- Kiểm tra database integrity.
+- Kiểm tra checkpoint_phase6_verified.sqlite.
+- Tạo checkpoint trước Phase 7.
+- Thực hiện thử khôi phục trên database biệt lập.
+- Chạy toàn bộ automated tests.
+- Chạy production build.
+- Kiểm tra website Preview.
+
+Không reset database đang sử dụng.
+
+Không xóa dữ liệu người dùng hoặc dữ liệu nghiên cứu thật nếu đã phát sinh.
+
+Không ghi đè dữ liệu nguồn.
+
+Các bài kiểm thử có thao tác phá hủy dữ liệu phải sử dụng database biệt lập.
+
+---
+
+## 08. REQUIREMENT TRACEABILITY
+
+Xây dựng Final Requirements Traceability Matrix.
+
+Đối chiếu từng yêu cầu:
+
+Requirement ID → Business Rule → Implementation File → Test Case → Evidence → Status.
+
+Phạm vi:
+
+- Phase 0 Project Foundation.
+- Phase 1 UI/UX.
+- Phase 2 Food Session.
+- Phase 3 Fair Discovery và Surprise Me.
+- Phase 4 Explore Map.
+- Phase 5 Local Backend.
+- Demo Map Activation.
+- G5D.
+- Phase 6 Analytics.
+- Gate 6.
+- Phase 7.
+
+Không chỉ kiểm tra file hoặc component tồn tại.
+
+Phải kiểm tra hành vi thực tế của chức năng.
+
+Không đánh dấu PASS khi tính năng chỉ mới có UI nhưng không hoạt động.
+
+---
+
+## 09. END-TO-END CUSTOMER JOURNEYS
+
+Kiểm thử tối thiểu các hành trình sau.
+
+### Journey A — Tìm món nhanh
+
+Homepage → Food Session → Chọn tiêu chí → Nhận đề xuất → Xem hồ sơ → Chỉ đường.
+
+### Journey B — Không biết ăn gì
+
+Homepage → Surprise Me → Reveal → Reroll → Chọn quán → Xem hồ sơ.
+
+### Journey C — Khám phá quanh trường
+
+Homepage → Explore Map → Tìm tuyến đường → Lọc món → Chọn marker hoặc danh sách → Quick Preview → Google Maps.
+
+### Journey D — Tìm quán quen
+
+Explore Map → Nhập tên quán hoặc địa chỉ → Xem kết quả → Tra cứu vị trí.
+
+### Journey E — Khám phá hàng rong
+
+Explore Map → Chọn hồ sơ hàng rong → Xem khu vực hoặc mốc nhận diện → Đọc giới hạn vị trí → Mở Google Maps phù hợp.
+
+### Journey F — Không có kết quả
+
+Food Session → Bộ tiêu chí không có ứng viên → Empty State → Người dùng chủ động điều chỉnh tiêu chí.
+
+### Journey G — Thiếu dữ liệu vị trí
+
+Chọn hồ sơ không có GPS → Xem thông tin → Chỉ đường địa chỉ hoặc tìm kiếm theo trạng thái.
+
+### Journey H — Báo cáo thông tin sai
+
+Vendor Profile → Gửi phản ánh → Backend lưu báo cáo → Admin xem xét theo quyền.
+
+### Journey I — Quản trị
+
+Owner/Admin Login → Candidate Database → Location Workspace → Analytics → Export Report.
+
+### Journey J — Mất kết nối bản đồ
+
+Explore Map → Tile Provider Error hoặc WebGL Unavailable → Fallback phù hợp → Tiếp tục xem danh sách.
+
+Mỗi Journey phải có:
+
+- Preconditions.
+- Test Steps.
+- Expected Results.
+- Actual Results.
+- Browser hoặc thiết bị.
+- Screenshot/video nếu phù hợp.
+- Defects.
+- Status.
+
+Không coi từng component hoạt động riêng lẻ là bằng chứng toàn bộ hành trình thành công.
+
+---
+
+## 10. EDGE CASE & ADVERSARIAL TESTING
+
+Kiểm tra các trường hợp:
+
+### Food Session
+
+- Không có ứng viên.
+- Chỉ có 1 ứng viên.
+- Có từ 2 đến 4 ứng viên.
+- Có đúng 5 ứng viên.
+- Có nhiều hơn 5 ứng viên.
+- Điều kiện giá mâu thuẫn.
+- Món ăn không đáp ứng dietary constraints.
+- Thiếu dữ liệu dị ứng.
+- Quán thiếu khoảng cách.
+- Người dùng thay đổi tiêu chí giữa phiên.
+
+### Surprise Me
+
+- Một ứng viên duy nhất.
+- Hết ứng viên sau reveal.
+- Double click.
+- Retry.
+- Refresh.
+- Multiple Tabs.
+- Đạt giới hạn 2 reroll.
+- Quán không còn đủ điều kiện.
+
+### Map
+
+- Marker trùng tọa độ.
+- Mốc dùng chung.
+- Quán không có pin.
+- Tên đường cũ/mới.
+- Tên quán trùng.
+- Sai chi nhánh.
+- Vị trí người dùng bị từ chối.
+- Tìm kiếm không có kết quả.
+- WebGL Failure.
+- Tile Failure.
+- Mobile Bottom Sheet.
+
+### Admin & Analytics
+
+- Session hết hạn.
+- Token bị thu hồi.
+- Unauthorized API.
+- Sai quyền.
+- Export CSV lỗi.
+- Không có dữ liệu.
+- Mẫu số bằng 0.
+- Event gửi trùng.
+- SQLite unavailable.
+- Simulation interrupted.
+
+Không tạo lỗi trên database đang phục vụ người dùng nếu có thể kiểm tra bằng fixtures biệt lập.
+
+---
+
+# PHẦN III. PHASE 7B — HUMAN UX TESTING
+
+## 11. RESEARCH OBJECTIVES
+
+Mục tiêu kiểm thử người dùng thật:
+
+1. Kiểm tra sinh viên có hiểu cách sử dụng website không.
+2. Kiểm tra khả năng tìm món theo nhu cầu.
+3. Kiểm tra thời gian ra quyết định.
+4. Kiểm tra mức độ phù hợp của kết quả.
+5. Kiểm tra khả năng sử dụng Surprise Me.
+6. Kiểm tra khả năng khám phá bằng bản đồ.
+7. Kiểm tra mức độ tin cậy đối với thông tin quán.
+8. Kiểm tra người dùng có hiểu giới hạn vị trí không.
+9. Ghi nhận những khó khăn trong hành trình trải nghiệm.
+10. Thu thập phản hồi cải thiện sản phẩm.
+
+Không yêu cầu người tham gia đưa ra đánh giá tích cực.
+
+Không hướng dẫn họ chọn câu trả lời có lợi cho dự án.
+
+Không sử dụng dữ liệu nghiên cứu giả.
+
+---
+
+## 12. SAMPLE SIZE & KPI RECONCILIATION
+
+KPI ban đầu:
+
+- 40–60 người tham gia.
+- Giảm thời gian tìm món trung vị tối thiểu 30%.
+- Tỷ lệ hoàn thành tác vụ tối thiểu 80%.
+- Hài lòng trung bình tối thiểu 4/5.
+
+Báo cáo Phase 6 đề xuất vòng nghiên cứu UX với 15–30 sinh viên.
+
+Phân biệt:
+
+### Formative UX Testing
+
+Có thể bắt đầu với nhóm nhỏ để phát hiện vấn đề sử dụng.
+
+### Main Comparative UX Testing
+
+Đề xuất 15–30 sinh viên cho vòng kiểm chứng khả thi của bản Demo.
+
+### Original KPI Target
+
+Giữ nguyên mục tiêu 40–60 người nếu chưa có quyết định điều chỉnh chính thức.
+
+Không tự thay KPI 40–60 bằng 15–30 rồi tuyên bố hoàn thành.
+
+Không tuyên bố mẫu nhỏ đại diện cho toàn bộ sinh viên FTU.
+
+Nếu Product Owner quyết định thay đổi target, ghi nhận quyết định, lý do và phạm vi diễn giải.
+
+Các mức cỡ mẫu trên là kế hoạch nghiên cứu, không phải kết quả thực tế.
+
+---
+
+## 13. CONTROLLED DEMO PARTICIPANT ACCESS
+
+Đây là yêu cầu quan trọng của Phase 7.
+
+Hiện trạng:
+
+### Public Demo
+
+- 18 Synthetic Demo Places.
+- Không được truy cập Candidate Database.
+
+### Internal Preview
+
+- 127 Candidate Records.
+- Có dữ liệu vị trí tham khảo.
+- Có khả năng Google Maps Search và Directions theo D38.
+- Chỉ được truy cập khi có quyền phù hợp.
+
+Phải chuẩn bị cách để Product Owner có thể cho giảng viên và sinh viên trải nghiệm tập dữ liệu 127 hồ sơ mà không làm suy giảm bảo mật.
+
+Ưu tiên phương án đơn giản nhất:
+
+### Phương án A — Facilitated Demo
+
+Nhóm vận hành website thông qua phiên Internal Preview đã xác thực.
+
+Người tham gia trải nghiệm trên thiết bị hoặc phiên Demo được nhóm kiểm soát.
+
+Không chia sẻ mật khẩu Owner.
+
+Không cho người tham gia truy cập Admin Dashboard.
+
+Ghi rõ giới hạn phương pháp: thử nghiệm có người điều phối, chưa phải trải nghiệm tự phục vụ hoàn toàn.
+
+### Phương án B — Restricted Participant Demo Access
+
+Chỉ triển khai nếu Product Owner phê duyệt phạm vi truy cập bổ sung.
+
+Thiết kế quyền trải nghiệm giới hạn:
+
+- Chỉ đọc các trường dữ liệu đã được cho phép.
+- Sử dụng Food Session.
+- Sử dụng Surprise Me.
+- Sử dụng Explore Map.
+- Xem Vendor Profile phù hợp.
+- Mở Google Maps theo D38.
+- Gửi phản hồi tự nguyện.
+
+Không được phép:
+
+- Truy cập Admin Dashboard.
+- Chỉnh sửa hồ sơ.
+- Xem tài liệu khảo sát hoặc đồng thuận.
+- Xem Audit Logs.
+- Export Candidate Database.
+- Xem secret.
+- Thay đổi publication status.
+- Bật Real Pilot.
+- Tự cấp thêm quyền.
+
+Nếu sử dụng mã truy cập hoặc participant session:
+
+- Tạo bằng phương thức an toàn.
+- Có thời hạn phù hợp được duyệt.
+- Có khả năng thu hồi.
+- Kiểm tra quyền phía server.
+- Không chứa quyền quản trị.
+- Không truyền token nhạy cảm trong URL.
+- Không lưu token quản trị vào localStorage.
+- Không cho phép query parameter hoặc frontend flag vượt qua xác thực.
+- Không dùng chung một tài khoản Owner cho nhiều người tham gia.
+
+Các thao tác Analytics của participant phải được ghi nhận đúng catalog mode và event origin.
+
+Không gọi người tham gia Demo là Real Pilot Users.
+
+Nếu chưa được phê duyệt phương án B, sử dụng phương án A và bàn giao hướng dẫn rõ ràng.
+
+Không tự mở toàn bộ 127 hồ sơ ra môi trường công khai.
+
+---
+
+## 14. PARTICIPANT RESEARCH PROTOCOL
+
+Tái sử dụng UX Research Workspace đã triển khai tại Phase 6.
+
+Đối tượng nghiên cứu ưu tiên:
+
+- Sinh viên FTU CSII.
+- Sinh viên học tập hoặc sinh hoạt quanh khu vực Bình Thạnh.
+- Người có nhu cầu tìm món phù hợp ngân sách sinh viên.
+
+Trước khi tham gia:
+
+- Giải thích mục tiêu nghiên cứu.
+- Giải thích website đang ở trạng thái Demo.
+- Giải thích giới hạn dữ liệu vị trí.
+- Thông báo việc ghi nhận dữ liệu sử dụng nếu có.
+- Xin đồng thuận nghiên cứu phù hợp.
+- Cho phép từ chối hoặc rút lui.
+
+Chỉ sử dụng Anonymous Participant Code.
+
+Không yêu cầu tên thật, mã sinh viên, số điện thoại hoặc dữ liệu không cần thiết.
+
+Nếu ghi hình người tham gia, cần sự đồng ý riêng phù hợp.
+
+Không tự động công bố phản hồi cá nhân.
+
+---
+
+## 15. COMPARATIVE AB/BA EXPERIMENT
+
+Sử dụng phương pháp đã chuẩn bị từ Phase 6.
+
+### Method A
+
+Cách tìm món thông thường của người tham gia.
+
+Ví dụ:
+
+- Google Maps.
+- Mạng xã hội.
+- Tìm kiếm web.
+- Hỏi bạn bè nếu điều kiện nghiên cứu cho phép.
+
+Không bắt buộc tất cả người tham gia sử dụng cùng một công cụ nếu mục tiêu là nghiên cứu hành vi tìm món thông thường.
+
+Ghi lại phương thức thực tế đã sử dụng.
+
+### Method B
+
+GÓC ĂN NGON.
+
+### Counterbalanced Design
+
+- Nhóm AB: Method A trước, Method B sau.
+- Nhóm BA: Method B trước, Method A sau.
+
+Phân bổ thứ tự hợp lý.
+
+Sử dụng các nhiệm vụ tương đương về độ khó.
+
+Không sử dụng lại cùng một quán hoặc thông tin đã biết theo cách gây lợi thế cho phương thức thứ hai.
+
+Thống nhất:
+
+- Điểm xuất phát của nhiệm vụ.
+- Ngân sách.
+- Tiêu chí món.
+- Khu vực.
+- Thời điểm bắt đầu.
+- Tiêu chí kết thúc.
+- Quy tắc hỗ trợ.
+- Thời hạn tác vụ.
+- Cách xử lý timeout.
+
+Không tính thời gian tải website là toàn bộ thời gian tìm món nếu nghiên cứu chưa định nghĩa như vậy.
+
+---
+
+## 16. UX TEST SCENARIOS
+
+Kiểm tra và tái sử dụng 10 kịch bản S01–S10 đã chuẩn bị trong Phase 6.
+
+Các kịch bản đề xuất dưới đây dùng để đối chiếu phạm vi, không ghi đè protocol đã phê duyệt.
+
+### S01 — Budget-first
+
+Tìm một món ăn trong ngân sách 35.000 đồng.
+
+### S02 — Category-first
+
+Tìm món thuộc một danh mục xác định, chẳng hạn cơm hoặc bún/phở.
+
+### S03 — Dietary Preference
+
+Tìm một lựa chọn chay phù hợp với dữ liệu hiện có.
+
+Không yêu cầu người tham gia tiêu thụ món ăn để kiểm chứng dị ứng.
+
+### S04 — Local Discovery
+
+Tìm một lựa chọn quanh FTU CSII.
+
+### S05 — Surprise Decision
+
+Sử dụng Surprise Me để tìm một lựa chọn khi chưa biết ăn gì.
+
+### S06 — Map Exploration
+
+Tìm quán theo một tuyến đường hoặc khu vực.
+
+### S07 — Known Place Search
+
+Tìm một hàng quán có tên hoặc địa chỉ được cung cấp trước.
+
+### S08 — Navigation
+
+Mở Google Maps từ hồ sơ quán có thông tin vị trí đủ rõ.
+
+### S09 — Uncertain Location
+
+Nhận diện đúng giới hạn của hồ sơ chỉ có mốc tham khảo hoặc thông tin chưa xác định.
+
+### S10 — Empty Results
+
+Xử lý tình huống không có quán phù hợp mà không hiểu nhầm website gặp lỗi.
+
+Không bắt buộc một người tham gia phải hoàn thành toàn bộ 10 kịch bản nếu gây mệt mỏi hoặc sai lệch nghiên cứu.
+
+Phân bổ kịch bản phù hợp, ghi nhận đầy đủ nhiệm vụ thực tế.
+
+Chọn tập nhiệm vụ so sánh AB/BA riêng với tập usability tasks nếu cần.
+
+Không gộp những nhiệm vụ không tương đương vào cùng một phép so sánh thời gian.
+
+---
+
+## 17. DATA COLLECTION TOOLKIT
+
+Hoàn thiện công cụ ghi nhận nghiên cứu trên Admin Analytics hiện có.
+
+Bộ công cụ cần có:
+
+### Participant Register
+
+- Participant Code.
+- Consent Status.
+- Group AB hoặc BA.
+- Device Type.
+- Session Date.
+- Withdrawal Status.
+
+### Task Record
+
+- Participant Code.
+- Task ID.
+- Method.
+- Task Order.
+- Start Time.
+- End Time hoặc duration.
+- Completion Status.
+- Constraint Satisfaction.
+- Error Count.
+- Assistance Required.
+- Selected Vendor nếu phù hợp.
+- Navigation Outcome.
+- Researcher Notes.
+
+### Post-task Questionnaire
+
+Sử dụng thang đo phù hợp, chẳng hạn 1–5:
+
+1. Tôi dễ dàng hiểu cách sử dụng.
+2. Tôi tìm được lựa chọn phù hợp.
+3. Tôi cảm thấy tự tin với quyết định.
+4. Tôi hiểu rõ thông tin địa điểm.
+5. Tôi hài lòng với trải nghiệm.
+
+### Qualitative Feedback
+
+- Điều bạn thấy hữu ích nhất là gì?
+- Điều gì khiến bạn khó sử dụng?
+- Thông tin nào bạn còn thiếu?
+- Bạn có khám phá được quán chưa biết trước đó không?
+- Bạn có muốn sử dụng lại website không? Vì sao?
+
+Không tự đưa các câu trả lời mẫu vào database nghiên cứu thật.
+
+Tạo CSV template trống.
+
+Nếu cần dữ liệu mẫu để test import, lưu trong fixtures riêng và đánh dấu automated_test hoặc synthetic_simulation.
+
+---
+
+## 18. HUMAN UX METRICS
+
+Tính toán các chỉ số từ dữ liệu thật khi có.
+
+### Task Completion Rate
+
+Tỷ lệ tác vụ hoàn thành hợp lệ trên tổng số tác vụ được giao theo protocol.
+
+### Median Task Completion Time
+
+Trung vị thời gian hoàn thành.
+
+Báo cáo riêng:
+
+- Completed.
+- Failed.
+- Timeout.
+- Withdrawn.
+
+### Time Reduction
+
+(Median Baseline Time − Median GÓC ĂN NGON Time) / Median Baseline Time × 100%.
+
+Nếu có paired data:
+
+- Báo cáo chênh lệch theo từng participant/task phù hợp.
+- Báo cáo trung vị chênh lệch.
+- Phân biệt paired analysis và so sánh trung vị tổng thể.
+
+Không dùng cách tính có lợi nhất rồi bỏ qua phương pháp còn lại.
+
+### Constraint Satisfaction Rate
+
+Tỷ lệ kết quả đáp ứng toàn bộ yêu cầu bắt buộc của nhiệm vụ.
+
+### Satisfaction
+
+Điểm hài lòng theo câu hỏi và mẫu số rõ ràng.
+
+### First Discovery
+
+Tỷ lệ người phản hồi cho biết lần đầu biết đến địa điểm.
+
+### Navigation Usability
+
+Tỷ lệ người tham gia thực hiện thành công hành động mở đúng chức năng tra cứu hoặc chỉ đường theo nhiệm vụ.
+
+Không đồng nhất mở Google Maps với đến được quán.
+
+Không đồng nhất thời gian tìm món với API latency.
+
+Không đồng nhất ý định sử dụng lại với Returning User Rate thực tế.
+
+---
+
+## 19. HUMAN RESEARCH EXECUTION BOUNDARY
+
+Bạn không được tự giả định rằng đã có người tham gia nghiên cứu.
+
+Nếu chưa có dữ liệu thực tế:
+
+- Chuẩn bị protocol.
+- Chuẩn bị biểu mẫu.
+- Chuẩn bị CSV template.
+- Kiểm tra khả năng nhập dữ liệu.
+- Kiểm tra Dashboard.
+- Cung cấp hướng dẫn thực hiện cho nhóm.
+- Đánh dấu EMPIRICAL_EVIDENCE_PENDING.
+
+Các KPI chưa đo tiếp tục giữ NOT MEASURED.
+
+Không giả lập một buổi nghiên cứu rồi báo cáo là sinh viên thật.
+
+Không tự tạo hình ảnh hoặc video như bằng chứng nghiên cứu thực tế.
+
+Không điền số liệu ngẫu nhiên vào Presentation Evidence Pack.
+
+Có thể tiếp tục các subphase kỹ thuật khác khi chờ Product Owner thực hiện kiểm thử.
+
+---
+
+# PHẦN IV. PHASE 7C — REAL-WORLD LOCATION & NAVIGATION VALIDATION
+
+## 20. LOCATION COVERAGE RECONCILIATION
+
+Đọc trực tiếp SQLite và đối chiếu:
+
+- 127 Vendor IDs.
+- 127 Location Enrichments.
+- Location Level A/B/C/D.
+- Location Source.
+- Latitude/Longitude.
+- Map Display Eligibility.
+- Navigation Type.
+- Review Status.
+
+Baseline gần nhất:
+
+- 55 hồ sơ có tọa độ tham khảo.
+- 30 tọa độ duy nhất.
+- 9 mốc dùng chung theo báo cáo.
+- 122 phương án chỉ đường.
+- 5 phương án tìm kiếm.
+
+Kiểm tra lại số liệu Level A/B/C/D sau G5D.
+
+Không mặc định phân bố V4.0 chưa thay đổi.
+
+Không gọi 55 hồ sơ có tọa độ là 55 cửa quán đã được xác minh.
+
+Không gọi 122 phương án chỉ đường là 122 hành trình đã thành công.
+
+Phân biệt:
+
+1. Có URL hợp lệ.
+2. Google Maps mở thành công.
+3. Google Maps xác định điểm đến.
+4. Điểm đến khớp thông tin hồ sơ.
+5. Người tham gia thực sự đến được địa điểm.
+6. Địa điểm thực sự là đúng hàng quán.
+
+---
+
+## 21. GOOGLE MAPS TECHNICAL VALIDATION
+
+Kiểm tra tự động URL của toàn bộ 127 hồ sơ.
+
+Yêu cầu:
+
+- HTTPS.
+- Google Maps domain được cho phép.
+- api=1.
+- Destination encoding chính xác.
+- Vendor ID đúng.
+- Location ID đúng.
+- Không open redirect.
+- Không tạo Place ID giả.
+- Không chèn GPS cá nhân vào origin mặc định.
+- Không chỉ đường đến tọa độ null hoặc (0,0).
+- Không chỉ đường đến Synthetic Demo Venue.
+
+Kiểm tra thực tế trên trình duyệt khi có quyền truy cập phù hợp:
+
+- Coordinate Directions.
+- Address Directions.
+- Landmark Directions.
+- Search Only.
+- Tên đường cũ/mới.
+- Địa chỉ có hẻm.
+- Tên quán trùng.
+- Địa chỉ có nhiều phương án.
+- Shared Landmark.
+
+Không sử dụng kết quả mock để tuyên bố Google Maps mở và định vị thành công ngoài thực tế.
+
+Nếu môi trường Google AI Studio không thể truy cập Google Maps, ghi NOT VERIFIED và chuyển sang PO Manual Test.
+
+---
+
+## 22. FIELD NAVIGATION TEST PLAN
+
+Chuẩn bị kế hoạch kiểm thử thực địa kết hợp quay hành trình dự án.
+
+Đề xuất lựa chọn 6–10 hồ sơ đại diện, tùy thời gian và nguồn lực của nhóm.
+
+Ưu tiên:
+
+- Khu vực quanh FTU CSII.
+- Có quán cố định.
+- Có quán trong hẻm.
+- Có quán chưa có pin nhưng có địa chỉ.
+- Có quán chỉ có mốc nhận diện.
+- Có hàng rong hoặc xe đẩy nếu xác định được.
+- Có hồ sơ cần đối chiếu thêm.
+
+Không tự lựa chọn quán có dữ liệu tốt nhất rồi tuyên bố đại diện cho toàn bộ 127 hồ sơ.
+
+Cần phân biệt đây là mẫu kiểm thử thực địa có chủ đích, không phải mẫu thống kê đại diện.
+
+Quy trình:
+
+### Step 1 — Discover
+
+Sử dụng Food Session, Surprise Me hoặc Explore Map.
+
+### Step 2 — Inspect
+
+Xem tên quán, địa chỉ, mức độ đối chiếu vị trí và thông tin món.
+
+### Step 3 — Navigate
+
+Mở Google Maps bằng đúng CTA.
+
+### Step 4 — Travel
+
+Thành viên nhóm tự thực hiện di chuyển đến điểm đến theo điều kiện an toàn.
+
+### Step 5 — Locate
+
+Kiểm tra xem có tìm được đúng quán hay chỉ đến được địa chỉ/mốc.
+
+### Step 6 — Observe
+
+Đối chiếu tên quán, địa chỉ, tình trạng hoạt động và các thông tin có thể xác nhận.
+
+### Step 7 — Record
+
+Ghi nhận kết quả thực tế và các sai lệch.
+
+### Step 8 — Update
+
+Cập nhật hồ sơ thông qua Location Workspace theo quyền được cấp.
+
+Không yêu cầu thành viên thao tác điện thoại trong khi điều khiển phương tiện.
+
+Không ghi hình người bán hoặc khách hàng khi chưa có sự đồng ý phù hợp.
+
+Không yêu cầu mua hàng để đạt trạng thái Navigation Success.
+
+---
+
+## 23. FIELD VALIDATION RECORD
+
+Chuẩn bị phiếu kiểm tra cho từng quán:
+
+- Vendor ID.
+- Tên quán nguồn.
+- Địa chỉ nguồn.
+- Navigation Type.
+- Location Level.
+- Ngày kiểm tra.
+- Mã thành viên kiểm tra.
+- Google Maps mở thành công?
+- Điểm đến có được xác định?
+- Đến được địa chỉ hoặc mốc?
+- Tìm được đúng quán?
+- Quán có hoạt động tại thời điểm kiểm tra?
+- Tên quán khớp?
+- Giá tham khảo khớp?
+- Có sai lệch địa chỉ?
+- Có thông tin cần bổ sung?
+- Bằng chứng được phép ghi nhận.
+- Review Status.
+
+Các trạng thái đề xuất:
+
+- NOT_TESTED.
+- URL_OPENED.
+- DESTINATION_RESOLVED.
+- ADDRESS_REACHED.
+- LANDMARK_REACHED.
+- VENUE_LOCATED.
+- VENUE_MISMATCH.
+- VENDOR_NOT_FOUND.
+- CLOSED_AT_VISIT.
+- NEEDS_REVIEW.
+
+CLOSED_AT_VISIT không đồng nghĩa đóng cửa vĩnh viễn.
+
+Không suy luận tình trạng hoạt động dài hạn từ một lần ghé thăm.
+
+Không tự nâng hồ sơ thành verified_point nếu chưa đáp ứng quy trình xác minh đã được duyệt.
+
+---
+
+## 24. LOCATION CORRECTION WORKFLOW
+
+Khi phát hiện thông tin sai:
+
+1. Tạo issue hoặc Community Report.
+2. Giữ nguyên dữ liệu nguồn.
+3. Ghi nhận bằng chứng.
+4. Đánh dấu needs_review nếu cần.
+5. Sửa thông tin chuẩn hóa khi có đủ căn cứ.
+6. Kiểm tra lại Navigation Target.
+7. Cập nhật Location Level đúng bản chất.
+8. Ghi audit log.
+9. Kiểm thử regression.
+
+Nếu vị trí không đáng tin cậy:
+
+- Không tiếp tục mở chỉ đường gây hiểu nhầm.
+- Chuyển sang địa chỉ, mốc hoặc tìm kiếm phù hợp.
+- Không giữ marker sai chỉ để bảo toàn số lượng pin.
+
+Không đặt KPI phải duy trì đủ 55 pin bằng mọi giá.
+
+Mục tiêu là chất lượng dữ liệu, không phải số lượng marker.
+
+Không tự công bố người bán ra Public Mode.
+
+Không tạo bằng chứng đồng thuận giả.
+
+---
+
+## 25. PRESENTATION VIDEO SOURCE PLAN
+
+Chuẩn bị Shot List cho video hành trình dự án, phù hợp với công việc thực tế của nhóm.
+
+### Sequence A — Idea Development
+
+- Thảo luận vấn đề sinh viên khó chọn món.
+- Thảo luận khả năng hiện diện số của người bán địa phương.
+- Brainstorming.
+- Phác thảo user journey.
+- Lựa chọn Core Idea và USP.
+- Thảo luận các phương án tính năng.
+
+### Sequence B — Field Research
+
+- Di chuyển tới hàng quán.
+- Tìm địa điểm bằng website hoặc phương thức khảo sát.
+- Gọi món.
+- Quay quá trình chế biến nếu được phép.
+- Trải nghiệm món ăn.
+- Ghi nhận giá, địa chỉ, thông tin món và điều kiện thực tế.
+- Điền phiếu đánh giá.
+- Tổng hợp sai lệch hoặc thông tin cần bổ sung.
+
+### Sequence C — Product Development
+
+- Làm việc nhóm.
+- Kiểm tra Food Session.
+- Kiểm tra Surprise Me.
+- Kiểm tra Explore Map.
+- Kiểm thử Google Maps.
+- Xem và phân tích Fair Discovery.
+- Sửa lỗi.
+- Chuẩn bị slide.
+- Phân công thuyết trình.
+
+### Sequence D — Human UX Testing
+
+- Giải thích nhiệm vụ.
+- Người tham gia trải nghiệm.
+- Đo thời gian.
+- Ghi nhận phản hồi.
+- Tổng hợp kết quả trên Dashboard.
+
+Chỉ quay người đã đồng ý tham gia.
+
+### Sequence E — Closing Product Story
+
+Hai thành viên muốn quay lại một quán ăn từng ghé nhưng không nhớ rõ vị trí.
+
+Sử dụng GÓC ĂN NGON:
+
+- Tìm quán.
+- Xem hồ sơ.
+- Mở Google Maps.
+- Tìm đến địa điểm nếu dữ liệu và điều kiện thực tế cho phép.
+
+Đây là kịch bản kể chuyện sản phẩm, không phải bằng chứng tự động về tác động xã hội.
+
+Nếu tái hiện một tình huống để minh họa, ghi nhận đúng bản chất là cảnh tái hiện.
+
+Không sản xuất bằng chứng khảo sát giả.
+
+---
+
+# PHẦN V. PHASE 7D — FINAL POLISH & RELIABILITY
+
+## 26. DESIGN LOCK PROTECTION
+
+Không redesign website.
+
+Bảo toàn:
+
+- Contemporary Saigon concept.
+- Màu Deep Forest, Warm Ivory, Ochre, Terracotta và các design tokens đã khóa.
+- Display Typography đã được duyệt.
+- Functional Typography.
+- Editorial hierarchy.
+- Whitespace.
+- Motion language.
+- Hình ảnh hàng quán địa phương.
+- Bản sắc GÓC ĂN NGON.
+
+Đọc Design System thực tế để xác định font và thông số hiện hành.
+
+Kiểm tra quyền sử dụng font, hình ảnh và assets dự định chia sẻ.
+
+Không tự thay font hoặc tạo visual identity mới.
+
+Chỉ chỉnh sửa:
+
+- Lỗi căn chỉnh.
+- Lỗi responsive.
+- Lỗi đọc nội dung.
+- Lỗi contrast.
+- Lỗi tương tác.
+- Lỗi loading.
+- Lỗi empty/error state.
+- Lỗi không nhất quán giữa component.
+
+Mọi thay đổi có ảnh hưởng lớn đến Design Lock phải được Product Owner phê duyệt.
+
+---
+
+## 27. FINAL MICROCOPY AUDIT
+
+Rà soát toàn bộ nội dung tiếng Việt.
+
+Ưu tiên:
+
+- Ngắn gọn.
+- Tự nhiên.
+- Dễ hiểu.
+- Có bản sắc.
+- Phù hợp sinh viên.
+- Không quá kỹ thuật.
+- Không gây hiểu nhầm.
+
+Không sử dụng những câu quảng bá vượt quá bằng chứng:
+
+- 127 quán đã được xác minh.
+- Chỉ đường chính xác đến mọi quán.
+- Đảm bảo an toàn thực phẩm.
+- Tìm quán tốt nhất tuyệt đối.
+- Tăng doanh thu cho người bán.
+- Thuật toán công bằng tuyệt đối.
+- Địa điểm đang mở cửa nếu chưa có thông tin đủ tin cậy.
+
+Thay bằng nội dung phản ánh đúng trạng thái dữ liệu.
+
+Phân biệt rõ:
+
+- Vị trí đối chiếu trực tuyến.
+- Địa chỉ tham khảo.
+- Mốc nhận diện.
+- Khu vực bán.
+- Chưa xác định vị trí.
+- Dữ liệu mô phỏng.
+- Dữ liệu nghiên cứu thực tế.
+
+Không sử dụng các nhãn kỹ thuật D11, D14, D38, Level A/B/C/D trên UI người dùng nếu không cần thiết.
+
+Các mã kỹ thuật có thể xuất hiện trong Admin Dashboard.
+
+---
+
+## 28. RESPONSIVE & DEVICE TESTING
+
+Kiểm tra tối thiểu:
+
+- 1440px.
+- 1280px.
+- 1024px.
+- 768px.
+- 390px.
+- 360px.
+
+Kiểm tra:
+
+- Homepage.
+- Food Session.
+- Results.
+- Surprise Me.
+- Explore Map.
+- Vendor Profile.
+- Navigation Actions.
+- Community Reports.
+- Admin Dashboard.
+- Analytics.
+- Presentation View.
+
+Ưu tiên Mobile vì người dùng thường tìm món và tra cứu vị trí khi đang ở ngoài.
+
+Kiểm tra:
+
+- Touch targets.
+- Text readability.
+- Sticky headers.
+- Bottom sheets.
+- Modal scroll.
+- Search keyboard.
+- Filter controls.
+- Back navigation.
+- Safe area.
+- Portrait layout.
+- Long Vietnamese text.
+- Loading state.
+- Error recovery.
+
+Trình duyệt mô phỏng mobile không được báo cáo như kiểm thử trên điện thoại thật.
+
+Nếu chưa có thiết bị thật, bàn giao checklist cho Product Owner kiểm tra.
+
+---
+
+## 29. ACCESSIBILITY
+
+Thực hiện accessibility audit phù hợp phạm vi Demo.
+
+Kiểm tra:
+
+- Semantic HTML.
+- Heading hierarchy.
+- Keyboard navigation.
+- Visible focus.
+- Form labels.
+- Button accessible names.
+- Modal focus management.
+- Escape behavior.
+- Color contrast.
+- Reduced motion.
+- Alternative text.
+- Accessible chart summaries.
+- Screen reader-friendly status messages.
+- Error messages.
+- Mobile touch controls.
+
+Bản đồ phải có phương án sử dụng qua danh sách khi người dùng không thể thao tác trực tiếp trên map.
+
+Không sử dụng màu sắc là tín hiệu duy nhất để phân biệt mức độ vị trí hoặc trạng thái.
+
+Không tự tuyên bố đạt WCAG 2.2 AA nếu chưa thực hiện đánh giá đầy đủ tương ứng.
+
+---
+
+## 30. PERFORMANCE AUDIT
+
+Đo trên production build khi môi trường cho phép.
+
+Kiểm tra:
+
+- Cold start.
+- Homepage initial load.
+- Route transition.
+- API latency.
+- Food Session response.
+- Surprise Me response.
+- Explore Map ready.
+- Map interaction.
+- Marker rendering.
+- Search response.
+- Filter response.
+- Analytics initial load.
+- Fair Discovery experiment runtime.
+- CSV Export.
+- SQLite query performance.
+- Bundle size.
+
+Bảo toàn lazy loading của Admin Analytics Workspace.
+
+Không tải module quản trị hoặc toàn bộ Candidate Database vào Public Demo một cách không cần thiết.
+
+Có thể đo:
+
+- LCP.
+- INP.
+- CLS.
+- TTFB.
+- Lighthouse metrics.
+
+Chỉ báo cáo những chỉ số thực sự đo được.
+
+Phân biệt Lab Measurement với dữ liệu hiệu năng người dùng thật.
+
+Không tự công bố điểm Lighthouse.
+
+Không hard-code một báo cáo performance đẹp.
+
+So sánh trước và sau tối ưu trong cùng môi trường.
+
+Nếu không có baseline tương đương, ghi rõ giới hạn so sánh.
+
+---
+
+## 31. PERFORMANCE OPTIMIZATION
+
+Chỉ tối ưu các vấn đề có bằng chứng.
+
+Xem xét:
+
+- Route-level code splitting.
+- Image optimization.
+- Lazy loading.
+- Font loading.
+- Asset compression.
+- Cache policy.
+- Map initialization.
+- Marker clustering.
+- Search indexing.
+- SQLite indexes.
+- Efficient aggregation queries.
+- Avoid unnecessary re-renders.
+- Abort obsolete requests.
+- Cleanup observers and event listeners.
+- Reduce duplicate network requests.
+
+Không tối ưu bằng cách:
+
+- Giảm số lượng hồ sơ trái nghiệp vụ.
+- Bỏ Analytics cần thiết.
+- Bỏ bảo mật.
+- Giảm ngưỡng impression.
+- Bỏ Relevance Protection.
+- Xóa tính năng fallback.
+- Làm mất dữ liệu nghiên cứu.
+
+Mọi tối ưu phải có regression evidence.
+
+---
+
+## 32. NETWORK & FAILURE RESILIENCE
+
+Kiểm tra các tình huống:
+
+- Internet chậm.
+- Mất mạng.
+- OpenFreeMap unavailable.
+- WebGL không khả dụng.
+- Google Maps không mở được.
+- API timeout.
+- SQLite unavailable.
+- Server restart.
+- Browser reload.
+- Session hết hạn.
+- Analytics ghi nhận thất bại.
+- External asset lỗi.
+
+Website phải có error states rõ ràng và khả năng tiếp tục sử dụng những chức năng không bị ảnh hưởng.
+
+Không hiển thị bản đồ mô phỏng như vị trí thật khi nền bản đồ gặp lỗi.
+
+Không chuyển sang dữ liệu giả một cách âm thầm.
+
+Không tạo impression hoặc navigation event thay thế khi request thất bại.
+
+Không tuyên bố lưu dữ liệu thành công nếu chưa xác nhận.
+
+---
+
+# PHẦN VI. PHASE 7E — DEMO DEPLOYMENT & OPERATIONAL READINESS
+
+## 33. DEPLOYMENT SCOPE
+
+Mục tiêu triển khai:
+
+Cho Product Owner có môi trường ổn định để:
+
+- Trình diễn website.
+- Cho giảng viên trải nghiệm.
+- Tổ chức kiểm thử UX.
+- Kiểm tra Analytics.
+- Thu thập phản hồi.
+- Trình bày các tính năng cốt lõi.
+
+Không yêu cầu triển khai Production thương mại.
+
+Không yêu cầu Supabase.
+
+Không yêu cầu Google Cloud Billing hoặc dịch vụ trả phí.
+
+Không tự công bố 127 Candidate Records.
+
+Không kích hoạt Real Pilot.
+
+---
+
+## 34. HOSTING ENVIRONMENT AUDIT
+
+Kiểm tra môi trường triển khai thực tế mà Product Owner đang sử dụng.
+
+Đánh giá:
+
+### A. Google AI Studio Preview
+
+- Có URL truy cập được không?
+- URL có yêu cầu đăng nhập Google không?
+- Người ngoài nhóm có thể truy cập không?
+- Backend Node.js có hoạt động không?
+- SQLite có duy trì dữ liệu qua restart không?
+- SQLite có duy trì dữ liệu qua redeploy không?
+- Có quản lý server-side secrets không?
+- Có giới hạn chia sẻ hoặc thời gian hoạt động không?
+
+Không coi Preview URL là public deployment nếu chưa kiểm chứng.
+
+### B. Local Demo
+
+- Có thể chạy production build trên máy trình diễn không?
+- Có thể khởi động Express backend không?
+- SQLite có hoạt động trên ổ lưu trữ cục bộ không?
+- Có thể backup và restore không?
+- Bản đồ và Google Maps cần internet ở mức nào?
+
+### C. Alternative Demo Hosting
+
+Chỉ nghiên cứu nếu Preview không phù hợp và Product Owner cần đường dẫn truy cập độc lập.
+
+Đánh giá:
+
+- Node.js runtime.
+- Persistent storage.
+- SQLite compatibility.
+- HTTPS.
+- Access control.
+- Resource limits.
+- Cost.
+- Secrets management.
+- Backup.
+- Data portability.
+
+Tra cứu tài liệu chính thức hiện hành nếu cần chọn nền tảng.
+
+Không mặc định hosting miễn phí có persistent disk.
+
+Không sử dụng static-only hosting cho website phụ thuộc Express backend mà không có kiến trúc hỗ trợ tương ứng.
+
+Không tự chuyển SQLite sang database khác.
+
+Không tự tạo tài khoản hoặc dịch vụ bên ngoài.
+
+Không đăng ký gói trả phí.
+
+Nếu cần triển khai lên môi trường mới hoặc chia sẻ ra bên ngoài, xác định rõ quyền và xin Product Owner phê duyệt trước khi thực hiện.
+
+---
+
+## 35. DEMO RELEASE STRATEGY
+
+Chuẩn bị hai phương án vận hành.
+
+### Primary Demo
+
+Môi trường trực tuyến hoặc Preview được kiểm chứng thực tế.
+
+Yêu cầu:
+
+- URL xác thực được.
+- Website khởi động thành công.
+- Backend hoạt động.
+- Database đúng phiên bản.
+- Public Demo được bảo vệ.
+- Internal Preview hoạt động đúng quyền.
+- Các core journeys hoàn thành được.
+- Analytics hoạt động.
+- Google Maps URLs hoạt động đúng phạm vi.
+- Không lộ tài khoản quản trị.
+
+### Backup Demo
+
+Bản chạy cục bộ hoặc phương án khôi phục phù hợp.
+
+Chuẩn bị:
+
+- Source code hoặc release package.
+- Package lockfile.
+- Runtime instructions.
+- SQLite snapshot.
+- Static assets cần thiết.
+- Environment configuration template.
+- Startup script.
+- Recovery instructions.
+
+Khi mất internet:
+
+- Các chức năng local sử dụng dữ liệu SQLite có thể tiếp tục nếu đã kiểm chứng.
+- Bản đồ trực tuyến và Google Maps có thể không hoạt động.
+- Sử dụng map fallback hoặc danh sách phù hợp.
+- Có video Demo ghi trước nếu nhóm đã tự quay.
+
+Không tuyên bố toàn bộ website hoạt động offline nếu chưa kiểm chứng.
+
+---
+
+## 36. DEMO ACCESS & SECURITY RELEASE GATE
+
+Trước khi chia sẻ website:
+
+Kiểm tra:
+
+- Owner Bootstrap.
+- Authentication.
+- RBAC.
+- Anonymous access.
+- Direct API calls.
+- Candidate isolation.
+- Admin routes.
+- Static file access.
+- SQLite file exposure.
+- Backup file exposure.
+- Log file exposure.
+- Source pack exposure.
+- Secret leakage.
+- Analytics export.
+- Participant access nếu có.
+- Session revocation.
+- Session expiration.
+
+Đặc biệt:
+
+Báo cáo Phase 6 ghi adminCount = 0.
+
+Phải bảo đảm người truy cập đầu tiên từ bên ngoài không thể chiếm quyền Owner.
+
+Nếu cần bootstrap:
+
+- Thực hiện trong môi trường được kiểm soát.
+- Sử dụng cơ chế setup an toàn đã được duyệt.
+- Khóa bootstrap sau khi hoàn tất.
+- Không để mật khẩu mặc định.
+- Không ghi mật khẩu trong prompt hoặc repository.
+- Không chia sẻ Owner credential cho giảng viên hoặc người kiểm thử.
+
+Không đưa database, backups hoặc tài liệu nội bộ vào thư mục public.
+
+Không cho phép anonymous participant xuất toàn bộ dữ liệu.
+
+Chỉ chia sẻ URL sau khi đạt yêu cầu bảo mật phù hợp với chế độ chia sẻ.
+
+---
+
+## 37. SQLITE PERSISTENCE & RECOVERY
+
+Kiểm tra:
+
+- SQLite file path.
+- File permissions.
+- Data integrity.
+- Transaction behavior.
+- WAL hoặc journal mode thực tế.
+- Restart persistence.
+- Redeploy behavior nếu có thể kiểm chứng.
+- Backup procedure.
+- Restore procedure.
+- Schema compatibility.
+
+Sao lưu bằng phương pháp nhất quán như VACUUM INTO hoặc cơ chế đã được dự án phê duyệt.
+
+Không sao chép database đang ghi một cách thiếu an toàn.
+
+Tách:
+
+- Source dataset.
+- Candidate location enrichment.
+- Exposure ledger.
+- Analytics.
+- Research records.
+- Audit logs.
+- Admin authentication data.
+
+Không ghi đè toàn bộ database sau mỗi lần deploy nếu có dữ liệu mới.
+
+Không reset dữ liệu nghiên cứu để chuẩn bị một Demo sạch.
+
+Nếu cần Demo dataset riêng, sử dụng bản sao biệt lập.
+
+Thực hiện restore test trước khi nghiệm thu.
+
+Nếu môi trường không có persistent storage:
+
+- Báo cáo rõ giới hạn.
+- Không lưu dữ liệu nghiên cứu quan trọng duy nhất trong container.
+- Chuẩn bị backup thủ công hoặc quy trình lưu giữ được phê duyệt.
+- Không tuyên bố dữ liệu được bảo toàn qua redeploy nếu chưa chứng minh.
+
+---
+
+## 38. RELEASE PACKAGE
+
+Chuẩn bị bộ bàn giao:
+
+- Production build hoặc hướng dẫn build.
+- Source code được phép bàn giao.
+- Package lockfile.
+- Environment template không chứa secret.
+- Database schema.
+- SQLite checkpoint phù hợp.
+- Startup instructions.
+- Deployment instructions.
+- Backup instructions.
+- Restore instructions.
+- Known limitations.
+- Release notes.
+- Third-party license notices.
+
+Không đưa vào release package:
+
+- Secret keys.
+- Mật khẩu Owner.
+- Database URL có mật khẩu.
+- Access tokens.
+- Private consent documents.
+- Dữ liệu cá nhân không cần thiết.
+- Research responses chưa được phép chia sẻ.
+- Các bản ghi nội bộ vượt quá phạm vi bàn giao.
+
+Phân biệt rõ:
+
+- Public Demo Release.
+- Restricted Internal Release.
+- Research/Admin Data Backup.
+
+Không sử dụng cùng một archive cho cả ba mục đích nếu làm lộ dữ liệu.
+
+---
+
+# PHẦN VII. PHASE 7F — PRESENTATION EVIDENCE & FINAL HANDOFF
+
+## 39. FAIR DISCOVERY RESULTS RECONCILIATION
+
+Kế thừa 6 thí nghiệm Phase 6.
+
+Flagship Experiment:
+
+- Dataset: internal_preview_127.
+- Food Session.
+- 500 phiên mô phỏng.
+- 93 người bán từng đủ điều kiện.
+- Seed: 20261201.
+
+Kết quả tham chiếu:
+
+| Metric | Baseline cố định | Fair Discovery |
+|---|---:|---:|
+| Vendor Coverage | 37.63% | 69.89% |
+| Never-exposed Vendors | 58 | 28 |
+| Gini | 0.6945 | 0.4338 |
+| Jain | 0.3575 | 0.6599 |
+| Top-20% Concentration | 67.21% | 44.12% |
+| Cold-start Coverage | 50.00% | 77.27% |
+| Mean Relevance | 85.80 | 83.40 |
+| Hard Constraint Violations | 0 | 0 |
+
+Sensitivity Baseline Coverage: 45.16%.
+
+Các kết quả cần trình bày chính xác:
+
+- Coverage tăng 32.26 điểm phần trăm so với baseline cố định.
+- Số người bán được hiển thị tăng từ 35 lên 65 trong 93 người bán đủ điều kiện.
+- Never-exposed Vendors giảm 30.
+- Mean Relevance giảm 2.40 điểm trên thang 100.
+
+Không gọi mức tăng 32.26 điểm phần trăm là tăng 32.26% tương đối.
+
+Không coi điểm giảm trung bình 2.40 là bằng chứng mọi kết quả riêng lẻ đều nằm trong Relevance Protection Band.
+
+Kiểm định bảo vệ độ phù hợp bằng các bài test tương ứng.
+
+Đọc Metric Dictionary để xác định Gini, Jain và Top-20% được tính trên đại lượng nào và nhóm so sánh nào.
+
+Không so sánh các chỉ số có population hoặc weighting khác nhau như thể chúng cùng đo một đại lượng.
+
+Nếu cần chạy lại flagship experiment, sử dụng cùng configuration, dataset version, seed và thuật toán.
+
+Không lựa chọn seed thuận lợi nhất để làm đẹp bài thuyết trình.
+
+---
+
+## 40. REPORT ALL EXPERIMENT OUTCOMES
+
+Không chỉ báo cáo flagship experiment có kết quả tích cực.
+
+Giữ các kết quả giới hạn:
+
+### Surprise Me — 500 phiên
+
+- Coverage: 72.04% ở cả baseline và Fair Discovery theo báo cáo.
+- Gini giảm.
+- Jain tăng.
+- Mean Relevance thay đổi rất nhỏ.
+
+Không tuyên bố Fair Discovery làm tăng coverage trong thí nghiệm này.
+
+### Public Demo — 18 hồ sơ
+
+- Cả hai phương pháp đều đạt 100% coverage trên tập đủ điều kiện được báo cáo.
+
+Điều này cho thấy lợi ích của Fair Discovery phụ thuộc cấu trúc tập ứng viên, mức độ cạnh tranh cơ hội và chuỗi nhu cầu.
+
+Không suy luận thuật toán luôn tốt hơn trong mọi tình huống.
+
+### Position Decay Model
+
+Trình bày đây là một mô hình visibility giả định để kiểm tra độ nhạy.
+
+Không coi simulated impression là actual human impression.
+
+Không gọi baseline là thuật toán của bất kỳ nền tảng đối thủ nào.
+
+---
+
+## 41. FINAL PRODUCT EVIDENCE PACK
+
+Tạo hoặc cập nhật một Presentation Evidence Pack có cấu trúc rõ ràng.
+
+### Section A — Core Idea
+
+- Problem Statement.
+- User Insight.
+- Seller-side Insight.
+- Jobs to Be Done.
+- How Might We.
+- Value Proposition.
+- Smart Choice.
+- Fair Discovery.
+- Local Impact.
+
+Phân biệt insight giả thuyết với insight đã có khảo sát hỗ trợ.
+
+### Section B — Product Features
+
+- Food Session.
+- Smart Filtering.
+- Fair Discovery.
+- Surprise Me.
+- Explore Map.
+- Street Vendor Mapping.
+- Google Maps Navigation.
+- Vendor Profile.
+- Community Reports.
+- Admin Workspace.
+- Analytics.
+
+Mỗi tính năng có:
+
+- Problem.
+- Mechanism.
+- User Value.
+- Differentiation.
+- Screenshot.
+- Evidence.
+- Limitation.
+
+### Section C — Algorithm Evidence
+
+- Fair Discovery mechanism.
+- Exposure formula.
+- Relevance Protection.
+- Counterfactual comparison.
+- Coverage.
+- Gini/Jain nếu có định nghĩa đầy đủ.
+- Relevance Preservation.
+- Zero Hard Constraint Violation trong các thí nghiệm đã chạy.
+
+### Section D — Real-world Map
+
+- 127 hồ sơ ứng viên.
+- Location Coverage mới nhất.
+- Tọa độ tham khảo.
+- Shared Landmarks.
+- Directions/Search Coverage.
+- Field Navigation Testing nếu đã thực hiện.
+- Những trường hợp chưa xác định vị trí.
+
+### Section E — Human UX
+
+- Research protocol.
+- Sample size.
+- Task Completion.
+- Time Reduction.
+- Satisfaction.
+- Qualitative Feedback.
+- Known Limitations.
+
+Nếu chưa có dữ liệu thật, ghi NOT MEASURED.
+
+### Section F — Social Impact
+
+- Theory of Change.
+- Evidence Ladder E0–E5.
+- Product Capability.
+- Simulation Evidence.
+- Observed Usage nếu có.
+- Self-reported Outcome nếu có.
+- Corroborated Outcome nếu có.
+- Causal Impact chưa được chứng minh nếu chưa có thiết kế nghiên cứu phù hợp.
+
+---
+
+## 42. SCREENSHOT & PRODUCT VISUAL ASSETS
+
+Chuẩn bị screenshot từ website thực tế.
+
+Tối thiểu:
+
+1. Homepage Desktop.
+2. Homepage Mobile.
+3. Food Session.
+4. Smart Filtering.
+5. Food Session Results.
+6. Surprise Me.
+7. Explore Map Desktop.
+8. Explore Map Mobile.
+9. Shared Landmark.
+10. Vendor Quick Preview.
+11. Vendor Profile.
+12. Google Maps CTA.
+13. Admin Location Workspace.
+14. Analytics Overview.
+15. Fair Discovery Evaluation Lab.
+16. Social Impact Dashboard.
+17. Presentation View.
+18. Empty State hoặc Fallback.
+
+Không tạo screenshot AI thay thế sản phẩm đang hoạt động.
+
+Không chỉnh sửa số liệu trên screenshot.
+
+Không để lộ token, mật khẩu, dữ liệu nhạy cảm hoặc thông tin nghiên cứu cá nhân.
+
+Đặt tên file rõ ràng.
+
+Ghi chú:
+
+- Feature.
+- Route.
+- Viewport.
+- Data Mode.
+- Screenshot Date.
+- Evidence Status.
+
+Nếu cần slide-ready assets, có thể crop hợp lý nhưng không làm thay đổi nội dung thực tế.
+
+---
+
+## 43. PRODUCT DEMONSTRATION SCRIPT
+
+Chuẩn bị ba phiên bản Demo.
+
+### Demo A — 60 giây
+
+Mục tiêu: chứng minh website hoạt động.
+
+Flow:
+
+Homepage → Food Session → Results → Vendor Profile → Google Maps.
+
+### Demo B — 3 phút
+
+Mục tiêu: trình bày toàn bộ giá trị sản phẩm.
+
+Flow:
+
+1. Nêu vấn đề.
+2. Smart Choice.
+3. Food Session.
+4. Fair Discovery.
+5. Surprise Me.
+6. Explore Map.
+7. Google Maps.
+8. Kết luận Local Impact.
+
+### Demo C — 5 phút
+
+Mục tiêu: trình bày sản phẩm và bằng chứng.
+
+Flow:
+
+1. Problem & Insight.
+2. Core Idea.
+3. Food Session.
+4. Fair Discovery mechanism.
+5. Counterfactual results.
+6. Surprise Me.
+7. Advanced Map.
+8. Navigation.
+9. Social Impact Evidence.
+10. Limitations & Next Steps.
+
+Đây là các phương án thời lượng, không tự thay đổi kịch bản thuyết trình đã được nhóm chốt.
+
+Không yêu cầu trình diễn toàn bộ tính năng quản trị trong phần Demo hướng đến sinh viên.
+
+Ưu tiên Core Idea và USP.
+
+Chuẩn bị tuyến Demo ổn định, nhưng không hard-code kết quả thuật toán chỉ để phục vụ trình diễn.
+
+Nếu chọn trước kịch bản hoặc bộ lọc để giảm rủi ro, ghi rõ đây là curated demo scenario.
+
+Không giả mạo kết quả ngẫu nhiên.
+
+---
+
+## 44. RECOMMENDED SLIDE STRUCTURE
+
+Chuẩn bị nội dung dạng slide-ready cho Product Owner, không cần tạo file PowerPoint nếu chưa được yêu cầu.
+
+### Slide 1 — Brand & Big Idea
+
+GÓC ĂN NGON.
+
+Hỏi đâu cho xa, quán ngon sát "nhà".
+
+### Slide 2 — Problem
+
+Hai phía của vấn đề:
+
+- Sinh viên gặp khó khăn khi tìm món phù hợp.
+- Hàng quán nhỏ gặp hạn chế trong khả năng hiện diện số.
+
+### Slide 3 — Insight & HMW
+
+Làm thế nào giúp sinh viên chọn món dễ dàng hơn, đồng thời mở rộng cơ hội khám phá hàng quán địa phương?
+
+### Slide 4 — Core Solution
+
+Smart Choice — Fair Discovery — Local Impact.
+
+### Slide 5 — User Journey
+
+Food Session — Surprise Me — Explore Map.
+
+### Slide 6 — Smart Choice
+
+Hard Constraints, Soft Preferences và tối đa 5 đề xuất.
+
+### Slide 7 — Fair Discovery
+
+Eligibility → Relevance → Exposure-aware Selection → Recommendation.
+
+### Slide 8 — Algorithm Evidence
+
+So sánh độ phủ baseline với Fair Discovery.
+
+Ghi rõ simulation E1.
+
+### Slide 9 — Surprise Me
+
+Lựa chọn có kiểm soát, weighted selection, một reveal và tối đa hai reroll.
+
+### Slide 10 — Advanced Map
+
+Map/List Synchronization, Street Vendor Mapping, Smart Local Search và Navigation.
+
+### Slide 11 — Data & Trust
+
+127 hồ sơ, độ phủ bản đồ, phân loại mức độ vị trí, phản ánh sai lệch.
+
+### Slide 12 — Product Validation
+
+UX testing, task completion, thời gian chọn món và satisfaction nếu đã đo.
+
+### Slide 13 — Social Impact
+
+Chuỗi tác động từ cơ hội hiển thị đến khả năng tiếp cận khách hàng.
+
+### Slide 14 — Project Journey
+
+Ideation, field research, development, testing và refinement.
+
+### Slide 15 — Conclusion
+
+Giá trị cốt lõi, khả năng phát triển tiếp theo và slogan.
+
+Đây là outline đề xuất.
+
+Product Owner có thể gộp hoặc lược bỏ slide theo thời lượng thuyết trình.
+
+Không biến bài thuyết trình thành phần giới thiệu quá nhiều tính năng kỹ thuật rời rạc.
+
+---
+
+## 45. SOCIAL IMPACT CLAIM VALIDATION
+
+Rà soát mọi claim trong:
+
+- Website.
+- Dashboard.
+- Presentation View.
+- Export Reports.
+- Slide-ready content.
+- Demo script.
+- Project documentation.
+
+Phân loại:
+
+### Verified Product Capability
+
+Có tính năng và có test evidence.
+
+### Simulation Result
+
+Có kết quả từ offline experiment.
+
+### Observed User Behavior
+
+Có dữ liệu người dùng thật được ghi nhận hợp lệ.
+
+### Self-reported Outcome
+
+Có người tham gia tự nguyện xác nhận.
+
+### Corroborated Outcome
+
+Có bằng chứng đối chiếu bổ sung.
+
+### Expected Impact
+
+Mục tiêu hoặc tiềm năng, chưa được chứng minh.
+
+Không sử dụng:
+
+- 500 phiên mô phỏng = 500 sinh viên.
+- 127 Candidate Records = 127 người bán được hỗ trợ thực tế.
+- 122 phương án chỉ đường = 122 lượt ghé.
+- Profile Open = khách hàng mới.
+- Direction Click = mua hàng.
+- Fair Discovery Coverage = tăng doanh thu.
+- Satisfaction của nhóm nhỏ = toàn bộ sinh viên FTU.
+- E1 Simulation = E5 Causal Impact.
+
+Nếu chưa có bằng chứng thực địa, trình bày Local Impact là tiềm năng và cơ chế tạo tác động.
+
+---
+
+## 46. DEMO REHEARSAL PROTOCOL
+
+Chuẩn bị checklist diễn tập trước ngày trình bày.
+
+### Environment
+
+- Kiểm tra URL.
+- Kiểm tra internet.
+- Kiểm tra backend.
+- Kiểm tra SQLite.
+- Kiểm tra database version.
+- Kiểm tra quyền truy cập.
+- Kiểm tra màn hình trình chiếu.
+- Kiểm tra browser zoom.
+- Kiểm tra resolution.
+
+### Product
+
+- Mở Homepage.
+- Chạy Food Session.
+- Thử Surprise Me.
+- Mở Explore Map.
+- Tìm một quán.
+- Kiểm tra Google Maps.
+- Mở Presentation View.
+- Xem Fair Discovery chart.
+- Kiểm tra dữ liệu thật và dữ liệu mô phỏng có nhãn rõ ràng.
+
+### Backup
+
+- Local build đã chuẩn bị.
+- Database snapshot.
+- Screenshot.
+- Video Demo nếu nhóm đã quay.
+- PDF/ảnh biểu đồ nếu có.
+- Slide deck.
+- Recovery instructions.
+
+Không giả định internet tại địa điểm thuyết trình luôn ổn định.
+
+Không tuyên bố đã rehearsal nếu nhóm chưa thực hiện.
+
+Bàn giao quy trình để Product Owner thực hiện.
+
+---
+
+# PHẦN VIII. FINAL SECURITY, QA & ACCEPTANCE
+
+## 47. FULL SECURITY REGRESSION
+
+Chạy lại các kiểm thử:
+
+- Authentication.
+- Owner Bootstrap.
+- RBAC.
+- Anonymous Access.
+- Session Expiration.
+- Token Revocation.
+- Candidate Isolation.
+- Internal Preview.
+- Participant Access nếu có.
+- Data Mode Enforcement.
+- API Validation.
+- SQL Injection Protection.
+- CSV Formula Injection.
+- Secret Leakage.
+- Static File Exposure.
+- Backup Exposure.
+- Personal Data Leakage.
+- Analytics Segmentation.
+- Impression Integrity.
+- Simulation Isolation.
+- Publication Gate.
+- Real Pilot Disabled.
+
+Không yêu cầu Remote Supabase RLS test trong phạm vi Demo đã duyệt.
+
+Không xóa Supabase migrations hoặc provider hiện có.
+
+Không giảm mức bảo mật để thuận tiện chia sẻ website.
+
+---
+
+## 48. FULL AUTOMATED REGRESSION
+
+Chạy toàn bộ 89 bài kiểm thử hiện có hoặc baseline mới hơn nếu có.
+
+Bổ sung tests cho lỗi thực tế phát hiện trong Phase 7.
+
+Các nhóm:
+
+- Unit Tests.
+- Integration Tests.
+- Business Rules.
+- Data Reconciliation.
+- Map Policy.
+- Google Maps URL Builder.
+- Analytics Event Validation.
+- Fair Discovery.
+- Surprise Me.
+- Authentication.
+- RBAC.
+- CSV Export.
+- SQLite Backup & Restore.
+- Browser E2E.
+- Responsive QA.
+- Failure Recovery.
+
+Chạy:
+
+- Vite production build.
+- TypeScript type check.
+- Bundle audit.
+- Repository security scan phù hợp.
+
+Không đánh đồng tsc --noEmit với ESLint nếu chưa cài ESLint.
+
+Không tự tăng số lượng test bằng cách chia test hình thức để làm đẹp báo cáo.
+
+Không xóa hoặc làm yếu assertions.
+
+---
+
+## 49. DEFECT MANAGEMENT
+
+Phân loại:
+
+### P0
+
+- Mất dữ liệu.
+- Rò rỉ dữ liệu.
+- Chiếm quyền quản trị.
+- Hệ thống không thể sử dụng.
+- Lỗi bảo mật nghiêm trọng.
+
+### P1
+
+- Vi phạm Business Rules.
+- Hard Constraint Violation.
+- Chỉ đường sai gây hiểu nhầm nghiêm trọng.
+- Tính năng cốt lõi không hoạt động.
+- Sai lệch Analytics nghiêm trọng.
+- Trộn dữ liệu mô phỏng với dữ liệu người dùng.
+
+### P2
+
+- Lỗi responsive.
+- Lỗi trải nghiệm.
+- Lỗi hiệu năng đáng kể.
+- Lỗi chức năng phụ.
+- Vấn đề thiếu rõ ràng về microcopy.
+
+### P3
+
+- Cải tiến nhỏ.
+- Đề xuất ngoài MVP.
+- Tối ưu không cấp thiết.
+
+Khắc phục toàn bộ P0/P1 trong phạm vi Demo.
+
+Khắc phục P2 ảnh hưởng khả năng trình diễn hoặc Acceptance Criteria.
+
+P3 được ghi vào Post-MVP Backlog.
+
+Mỗi defect có:
+
+- Defect ID.
+- Severity.
+- Reproduction Steps.
+- Environment.
+- Root Cause.
+- Fix.
+- Test Evidence.
+- Status.
+
+Không che giấu lỗi chưa giải quyết.
+
+---
+
+## 50. GATE 7 ACCEPTANCE MATRIX
+
+| ID | Acceptance Criterion |
+|---|---|
+| G7-01 | G5D và G6 đã được phê duyệt hợp lệ |
+| G7-02 | Feature Freeze được bảo toàn |
+| G7-03 | Final Design Lock được bảo toàn |
+| G7-04 | Source data và 127 Vendor ID được bảo toàn |
+| G7-05 | SQLite checkpoint và restore test thành công |
+| G7-06 | Requirement Traceability đầy đủ |
+| G7-07 | Homepage hoạt động ổn định |
+| G7-08 | Food Session đúng Business Rules |
+| G7-09 | Smart Filtering bảo toàn Hard Constraints |
+| G7-10 | Fair Discovery không thay đổi trái phê duyệt |
+| G7-11 | Surprise Me giữ đúng giới hạn reveal |
+| G7-12 | Explore Map hoạt động ổn định |
+| G7-13 | Map/List Synchronization chính xác |
+| G7-14 | Shared Landmark được trình bày trung thực |
+| G7-15 | Google Maps URL của 127 hồ sơ được kiểm định |
+| G7-16 | Directions và Search được phân biệt |
+| G7-17 | Không có GPS hoặc bằng chứng xác minh giả |
+| G7-18 | Human UX Research Protocol sẵn sàng |
+| G7-19 | Research Data Collection hoạt động |
+| G7-20 | Human UX Results phản ánh đúng dữ liệu thực tế |
+| G7-21 | Real-world Navigation Test Plan sẵn sàng |
+| G7-22 | Field Test Results được ghi nhận trung thực |
+| G7-23 | Analytics Dashboard hoạt động |
+| G7-24 | Fair Discovery Experiment có thể tái lập |
+| G7-25 | Simulation và Human Analytics được cách ly |
+| G7-26 | Social Impact Claims có căn cứ |
+| G7-27 | KPI Targets và Actuals được phân biệt |
+| G7-28 | Responsive QA đạt yêu cầu |
+| G7-29 | Accessibility cơ bản được kiểm tra |
+| G7-30 | Performance có bằng chứng thực đo |
+| G7-31 | Error States và fallback hoạt động |
+| G7-32 | Owner Bootstrap an toàn |
+| G7-33 | Internal Preview được bảo vệ |
+| G7-34 | Demo Access không làm lộ quyền quản trị |
+| G7-35 | Candidate Database không rò rỉ |
+| G7-36 | Không lộ secret hoặc dữ liệu nhạy cảm |
+| G7-37 | Release package an toàn |
+| G7-38 | Demo startup được kiểm chứng |
+| G7-39 | Demo deployment hoặc môi trường trình diễn đã xác minh |
+| G7-40 | SQLite persistence và giới hạn được ghi nhận |
+| G7-41 | Backup Demo có thể sử dụng |
+| G7-42 | Presentation Evidence Pack hoàn chỉnh |
+| G7-43 | Screenshot sản phẩm có căn cứ |
+| G7-44 | Demo script và rehearsal checklist sẵn sàng |
+| G7-45 | Automated Regression PASS |
+| G7-46 | Build và TypeScript Check PASS |
+| G7-47 | Không yêu cầu Supabase |
+| G7-48 | Real Pilot tiếp tục khóa |
+| G7-49 | Không còn P0/P1 trong phạm vi nghiệm thu |
+| G7-50 | Handoff Documentation hoàn chỉnh |
+
+Ma trận trên là bộ tiêu chí bổ sung dành riêng cho Final Functional MVP Demo.
+
+Không thay thế hoặc xóa các Acceptance Criteria trước đó.
+
+Mỗi tiêu chí phải có:
+
+- Expected Result.
+- Actual Result.
+- Evidence.
+- Environment.
+- Status.
+- Remaining Limitation.
+- Responsible Party nếu còn phụ thuộc con người.
+
+Trạng thái:
+
+PASS.
+
+PARTIAL.
+
+FAIL.
+
+BLOCKED.
+
+NOT VERIFIED.
+
+DEFERRED.
+
+AWAITING HUMAN VALIDATION.
+
+NOT APPLICABLE — chỉ dùng khi có căn cứ phạm vi được phê duyệt.
+
+Không tự quy đổi PARTIAL hoặc NOT VERIFIED thành PASS.
+
+---
+
+## 51. FINAL ACCEPTANCE DIMENSIONS
+
+Đánh giá riêng năm chiều nghiệm thu.
+
+### A. Engineering Readiness
+
+Website, backend, database và core features hoạt động đúng.
+
+### B. Research Readiness
+
+Có phương pháp, công cụ và quy trình thu thập dữ liệu.
+
+### C. Empirical Evidence
+
+Có kết quả nghiên cứu hoặc kiểm thử người thật thực sự thu thập.
+
+### D. Deployment Readiness
+
+Có môi trường chạy Demo được kiểm chứng, với các giới hạn được trình bày rõ.
+
+### E. Presentation Readiness
+
+Có bằng chứng, screenshot, Demo flow, tài liệu và phương án dự phòng.
+
+Không đánh đồng Research Readiness với Empirical Evidence.
+
+Không đánh đồng Local Startup với Public Deployment.
+
+Không đánh đồng Presentation Readiness với Production Readiness.
+
+---
+
+## 52. FINAL PRODUCT RUBRIC
+
+Sử dụng thang điểm đề xuất:
+
+| Tiêu chí | Trọng số |
+|---|---:|
+| Core Idea & Product Value | 10 |
+| UI/UX & Design Consistency | 15 |
+| Core Functional Features | 15 |
+| Fair Discovery & Algorithm Validation | 15 |
+| Advanced Map & Navigation | 10 |
+| Analytics & Social Impact Measurement | 10 |
+| Human UX & Field Validation | 10 |
+| Security, Privacy & Data Integrity | 5 |
+| Performance & Demo Reliability | 5 |
+| Presentation & Handoff | 5 |
+| Tổng | 100 |
+
+Đây là rubric đề xuất cho Product Owner, không phải tiêu chí chấm điểm chính thức của giảng viên.
+
+Mục tiêu kỹ thuật đề xuất: chất lượng cao trong phạm vi Functional MVP Demo.
+
+Không tự chấm tối đa khi thiếu bằng chứng.
+
+Nếu chưa có Human UX hoặc Field Validation:
+
+- Giữ trạng thái chưa đo.
+- Không tự gán điểm đạt tối đa.
+- Báo cáo điểm đã có bằng chứng và phần điểm chưa thể đánh giá.
+- Không âm thầm chuẩn hóa phần điểm thiếu thành điểm tổng 100.
+
+Không dùng điểm tổng để bù trừ lỗi P0/P1 hoặc rò rỉ dữ liệu.
+
+---
+
+# PHẦN IX. FINAL DOCUMENTATION & PRODUCT HANDOFF
+
+## 53. DOCUMENTATION PACKAGE
+
+Tạo hoặc cập nhật những nội dung sau, ưu tiên sử dụng file hiện có:
+
+### Final QA
+
+- PHASE_7_FINAL_DELIVERY_REPORT.md.
+- GATE_7_FINAL_ACCEPTANCE_REPORT.md.
+- FINAL_REQUIREMENTS_TRACEABILITY.md.
+- FINAL_DEFECT_REGISTER.md.
+
+### Research
+
+- USER_RESEARCH_PROTOCOL.md.
+- USER_TEST_DATA_TEMPLATE.csv.
+- USER_TEST_RESULTS.md — chỉ có kết quả khi đã thu thập.
+- FIELD_NAVIGATION_TEST_PLAN.md.
+- FIELD_NAVIGATION_RECORD_TEMPLATE.csv.
+
+### Deployment
+
+- DEMO_DEPLOYMENT_GUIDE.md.
+- DEMO_ACCESS_POLICY.md.
+- BACKUP_AND_RECOVERY_GUIDE.md.
+- RELEASE_MANIFEST.md.
+
+### Presentation
+
+- PRESENTATION_EVIDENCE_PACK.md.
+- PRODUCT_DEMO_SCRIPT.md.
+- PRESENTATION_REHEARSAL_CHECKLIST.md.
+- PRODUCT_SCREENSHOT_INDEX.md.
+- PROJECT_JOURNEY_SHOT_LIST.md.
+
+### Product Management
+
+- PRODUCT_KPI.md.
+- ACCEPTANCE_CRITERIA.md.
+- IMPLEMENTATION_PLAN.md.
+- DATABASE_SCHEMA.md.
+- DECISIONS.md.
+- CHANGELOG.md.
+- POST_MVP_BACKLOG.md.
+
+Không tạo hàng loạt tài liệu trùng lặp.
+
+Có thể tích hợp nhiều nội dung vào một tài liệu chính nếu rõ ràng và dễ sử dụng.
+
+Không tự ghi nhận Product Owner Approval.
+
+Không ghi nhận công việc con người chưa thực hiện là đã hoàn thành.
+
+---
+
+## 54. PRODUCT OWNER OPERATIONS GUIDE
+
+Bàn giao hướng dẫn đơn giản bằng tiếng Việt:
+
+### Khởi động website
+
+- Cách mở bản Demo.
+- Cách chạy local nếu cần.
+- Cách kiểm tra trạng thái server.
+
+### Trải nghiệm website
+
+- Food Session.
+- Surprise Me.
+- Explore Map.
+- Vendor Profile.
+- Google Maps.
+
+### Quản trị
+
+- Đăng nhập.
+- Bật Internal Preview.
+- Quản lý hồ sơ.
+- Location Workspace.
+- Báo cáo cộng đồng.
+
+### Analytics
+
+- Xem 9 phân hệ.
+- Lọc dữ liệu.
+- Xem Fair Discovery Lab.
+- Xem Presentation View.
+- Import UX Research.
+- Export CSV.
+
+### Demo Access
+
+- Cách cho giảng viên trải nghiệm an toàn.
+- Cách tổ chức user testing.
+- Cách thu hồi quyền nếu có participant session.
+- Không chia sẻ tài khoản Owner.
+
+### Recovery
+
+- Cách restart.
+- Cách backup.
+- Cách restore.
+- Cách xử lý map không tải.
+- Cách xử lý không có internet.
+- Cách chuyển sang phương án trình diễn dự phòng.
+
+Hướng dẫn phải dựa trên URL, route và giao diện thực tế.
+
+Không đưa hướng dẫn cho chức năng chưa triển khai.
+
+---
+
+## 55. POST-MVP ROADMAP
+
+Ghi nhận các định hướng phát triển sau môn học:
+
+- Remote Supabase Integration.
+- Live PostgreSQL.
+- Live RLS & Storage.
+- Mở rộng xác minh thực địa.
+- Quy trình đồng thuận người bán.
+- Real Pilot.
+- Mở rộng địa bàn.
+- Dữ liệu địa điểm chính xác hơn.
+- Đo lường tác động dài hạn.
+- Nghiên cứu hành vi người dùng lớn hơn.
+- Cải thiện Fair Discovery từ dữ liệu thực tế.
+- Các cải tiến UX được xác định trong nghiên cứu.
+
+Không triển khai các hạng mục trên trong Phase 7.
+
+Không tự chuyển roadmap thành Production Plan đang hoạt động.
+
+Giữ nguyên Gate 5.1 gốc chưa phê duyệt.
+
+---
+
+## 56. FINAL REPORT STRUCTURE
+
+Báo cáo bằng tiếng Việt theo cấu trúc:
+
+### A. Executive Summary
+
+### B. Gate Preflight & Product Owner Approval
+
+### C. Final Baseline
+
+### D. Requirement Traceability
+
+### E. End-to-End Product Validation
+
+### F. Human UX Research Readiness
+
+### G. Actual Human UX Results
+
+### H. Real-world Navigation Validation
+
+### I. Location Data Reconciliation
+
+### J. Final UI/UX & Accessibility
+
+### K. Performance & Reliability
+
+### L. Analytics & Fair Discovery Evidence
+
+### M. Social Impact Measurement
+
+### N. Security & Privacy
+
+### O. Demo Access & Deployment
+
+### P. Backup & Recovery
+
+### Q. Full Regression Results
+
+### R. Defect Register
+
+### S. Presentation Evidence Pack
+
+### T. Final Acceptance Matrix
+
+### U. Weighted Rubric
+
+### V. Remaining Human Tasks
+
+### W. Known Limitations
+
+### X. Deferred Scope
+
+### Y. Product Owner Final Checklist
+
+### Z. Final Verdict
+
+Cung cấp:
+
+- Số test đã chạy.
+- Số PASS.
+- Số FAIL.
+- Số NOT RUN.
+- Bằng chứng thực tế.
+- File thay đổi.
+- Screenshot.
+- Runtime environment.
+- Deployment URL nếu đã được xác minh.
+- Database checkpoint.
+- Actual human sample size.
+- Actual field test count.
+- Các KPI chưa đo.
+- Các điều kiện cần PO phê duyệt.
+
+Không tạo URL triển khai giả.
+
+Không khai báo đã có người dùng thật nếu chưa có.
+
+Không khai báo đã đi khảo sát thực địa thay nhóm.
+
+---
+
+# PHẦN X. GATE 7 — FINAL PRODUCT ACCEPTANCE
+
+## 57. FINAL GATE STATUS
+
+Sử dụng một trong các trạng thái sau.
+
+### G7 — NOT READY
+
+Khi còn:
+
+- P0/P1.
+- Lỗi chức năng cốt lõi.
+- Rò rỉ dữ liệu.
+- Mất dữ liệu.
+- Chỉ đường sai nghiêm trọng.
+- Lỗi bảo mật.
+- Không có môi trường trình diễn hoạt động.
+
+### G7 — ENGINEERING READY, HUMAN VALIDATION PENDING
+
+Khi:
+
+- Website đã hoàn thiện về kỹ thuật.
+- Core Features hoạt động.
+- Analytics hoạt động.
+- Không còn P0/P1.
+- User Research Protocol sẵn sàng.
+- Field Test Plan sẵn sàng.
+
+Nhưng nhóm chưa hoàn thành kiểm thử người dùng hoặc khảo sát thực địa cần thiết.
+
+Không coi trạng thái này là Final Acceptance hoàn chỉnh.
+
+### G7 — CONDITIONAL ACCEPTANCE REVIEW
+
+Khi bản Demo có thể trình diễn, nhưng còn giới hạn cần Product Owner trực tiếp kiểm tra hoặc chấp nhận.
+
+Ví dụ:
+
+- Chưa đạt cỡ mẫu nghiên cứu mục tiêu.
+- Chưa kiểm chứng đủ địa điểm thực tế.
+- Hosting có giới hạn persistence.
+- Một số kiểm thử thiết bị thật chưa hoàn thành.
+
+### G7 — FINAL DEMO READY FOR PRODUCT OWNER APPROVAL
+
+Khi:
+
+- Engineering Readiness đã kiểm chứng.
+- Research Readiness đã kiểm chứng.
+- Môi trường Demo đã kiểm chứng.
+- Các yêu cầu bắt buộc đã đạt.
+- Không còn P0/P1.
+- Bằng chứng được trình bày trung thực.
+- Các giới hạn Empirical Evidence được PO chấp nhận nếu chưa hoàn tất.
+- Presentation Evidence Pack hoàn chỉnh.
+- Backup và Recovery được kiểm tra.
+
+Không yêu cầu toàn bộ KPI nghiên cứu ban đầu phải đạt bằng cách làm giả dữ liệu.
+
+Không tự phê duyệt Gate 7.
+
+---
+
+## 58. FINAL DELIVERY DECISION
+
+Sau khi hoàn thành Phase 7, Product Owner có thể:
+
+1. Phê duyệt Final Functional MVP Demo.
+2. Chấp nhận có điều kiện những giới hạn được báo cáo.
+3. Yêu cầu sửa các lỗi còn ảnh hưởng trình diễn.
+4. Hoàn thành kiểm thử người thật còn thiếu.
+5. Hoàn thành nghiên cứu thực địa còn thiếu.
+6. Đóng dự án môn học và lưu trữ release.
+
+Không tự mở Phase 8.
+
+Không tự chuyển dự án thành Production.
+
+Không tự triển khai Real Pilot.
+
+Không tiếp tục mở rộng tính năng ngoài phạm vi.
+
+---
+
+# PHẦN XI. FINAL EXECUTION COMMAND
+
+## 59. LỆNH THỰC THI CUỐI CÙNG
+
+BẮT ĐẦU MASTER PROMPT PHASE 7 V4.3.
+
+Thực hiện theo trình tự:
+
+7A — Final Product Audit & Feature Freeze.
+
+7B — Human UX Testing Preparation & Validation.
+
+7C — Real-world Location & Navigation Validation.
+
+7D — Final Polish, Performance & Reliability.
+
+7E — Demo Deployment & Operational Readiness.
+
+7F — Presentation Evidence, Handoff & Final Acceptance.
+
+Tập trung hoàn thiện sản phẩm hiện có.
+
+Không xây dựng lại website.
+
+Không chạy lại Phase 1–6.
+
+Không tiếp tục Supabase Connection Audit.
+
+Không mở rộng MVP.
+
+Không thay đổi Final Design Lock.
+
+Không thay đổi Fair Discovery Formula.
+
+Không làm mất 127 hồ sơ.
+
+Không tạo GPS giả.
+
+Không tạo người dùng khảo sát giả.
+
+Không tạo số liệu KPI giả.
+
+Không tạo lượt ghé quán hoặc lượt mua giả.
+
+Không tạo video hoặc hình ảnh giả làm bằng chứng nghiên cứu.
+
+Không công bố 127 Candidate Records trái chính sách.
+
+Không mở quyền Owner cho người dùng Demo.
+
+Không kích hoạt Real Pilot.
+
+Không phát sinh chi phí ngoài phê duyệt.
+
+Không tự tuyên bố đã hoàn thành tác vụ cần người thật thực hiện.
+
+Nếu thiếu dữ liệu thực tế, chuẩn bị đầy đủ công cụ, protocol và hướng dẫn để Product Owner thực hiện; ghi trạng thái phù hợp.
+
+Nếu bị gián đoạn, lưu checkpoint và tiếp tục đúng phần chưa hoàn thành.
+
+Mục tiêu cuối cùng:
+
+Một website GÓC ĂN NGON có bản sắc, hoạt động ổn định, thể hiện rõ Core Idea, có khả năng kiểm chứng USP, có phương án sử dụng và trình diễn thực tế, có tài liệu bàn giao đầy đủ và trung thực về những giới hạn hiện tại.
+
+DỪNG TẠI GATE 7.
+
+BÁO CÁO ĐỂ PRODUCT OWNER PHÊ DUYỆT CUỐI CÙNG.
+
+KHÔNG TỰ TRIỂN KHAI GIAI ĐOẠN MỚI.
+
+---
+
+GÓC ĂN NGON — Hỏi đâu cho xa, quán ngon sát "nhà".
+
+SMART CHOICE — FAIR DISCOVERY — LOCAL IMPACT.
+
+GÓP GÓC.
+
+Trả lời bằng tiếng Việt.

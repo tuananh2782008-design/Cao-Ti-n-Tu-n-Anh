@@ -1,0 +1,2 @@
+﻿Incident log (blank; restricted)
+Report ID: ____; vendor code: ____; intake time: ____; category/severity: ____; minimal facts/source: ____; contact consent if needed: ____. Urgent action: health guidance issued ____; listing suppressed at ____; moderator notified at ____; competent authority contact if appropriate ____; do not publicly attribute fault. Review findings/uncertainty: ____; vendor response: ____; corrective action: ____; official resolution where required: ____; restore approval/date or remain paused: ____; retention/deletion date: ____.

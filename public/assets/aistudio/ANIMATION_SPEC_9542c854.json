@@ -1,0 +1,175 @@
+{
+  "version": "1.0",
+  "source": {
+    "duration_s": 22.035737,
+    "website_segment_end_s": 18.2,
+    "observations_only": true,
+    "exact_source_parameters_verified": false
+  },
+  "tokens_proposed": {
+    "easing": "cubic-bezier(0.22, 1, 0.36, 1)",
+    "micro_ms": 180,
+    "reveal_ms": 600,
+    "stagger_ms": 100,
+    "max_translation_px": 24,
+    "reduced_motion": "immediate final state"
+  },
+  "patterns": [
+    {
+      "id": "M02",
+      "name": "real-loading optional",
+      "source_video_range_s": [
+        0.5,
+        1.5
+      ],
+      "trigger": "real loading boundary only",
+      "duration_ms_proposed": 0,
+      "delay_ms_proposed": 0,
+      "properties": {
+        "no_fake_progress": true
+      },
+      "priority": "P2"
+    },
+    {
+      "id": "M03",
+      "name": "hero entrance",
+      "source_video_range_s": [
+        1.5,
+        2.6
+      ],
+      "trigger": "first render",
+      "duration_ms_proposed": 650,
+      "delay_ms_proposed": 0,
+      "properties": {
+        "translate_y_px": 16,
+        "body_delay_ms": 180,
+        "cta_delay_ms": 320,
+        "all_visible_target_ms": 850,
+        "no_interaction_block": true
+      },
+      "priority": "P0"
+    },
+    {
+      "id": "M04",
+      "name": "sticky navigation",
+      "source_video_range_s": [
+        2.7,
+        18.1
+      ],
+      "trigger": "scroll",
+      "duration_ms_proposed": 0,
+      "delay_ms_proposed": 0,
+      "properties": {
+        "scroll_offset": "actual header height"
+      },
+      "priority": "P0"
+    },
+    {
+      "id": "M05",
+      "name": "editorial reveal",
+      "source_video_range_s": [
+        3.5,
+        5.2
+      ],
+      "trigger": "intersection",
+      "duration_ms_proposed": 600,
+      "delay_ms_proposed": 0,
+      "properties": {
+        "threshold": 0.15,
+        "once": true,
+        "translate_y_px": 18
+      },
+      "priority": "P0"
+    },
+    {
+      "id": "M06",
+      "name": "filter transition (proposed)",
+      "source_video_range_s": [
+        5.3,
+        7.5
+      ],
+      "trigger": "filter change",
+      "duration_ms_proposed": 180,
+      "delay_ms_proposed": 0,
+      "properties": {
+        "opacity": true,
+        "stable_focus": true
+      },
+      "priority": "P0"
+    },
+    {
+      "id": "M07",
+      "name": "featured foods",
+      "source_video_range_s": [
+        7.6,
+        12.4
+      ],
+      "trigger": "intersection",
+      "duration_ms_proposed": 650,
+      "delay_ms_proposed": 100,
+      "properties": {
+        "once": true,
+        "max_editorial_examples": 2
+      },
+      "priority": "P1"
+    },
+    {
+      "id": "M08",
+      "name": "immersive interlude",
+      "source_video_range_s": [
+        12.5,
+        13.9
+      ],
+      "trigger": "intersection",
+      "duration_ms_proposed": 600,
+      "delay_ms_proposed": 0,
+      "properties": {
+        "once": true
+      },
+      "priority": "P1"
+    },
+    {
+      "id": "M09",
+      "name": "gallery",
+      "source_video_range_s": [
+        14,
+        15.5
+      ],
+      "trigger": "intersection",
+      "duration_ms_proposed": 600,
+      "delay_ms_proposed": 100,
+      "properties": {
+        "autoplay": false,
+        "mobile": "stack or manual"
+      },
+      "priority": "P1"
+    },
+    {
+      "id": "EXT01",
+      "name": "Food Session (not observed)",
+      "source_video_range_s": null,
+      "trigger": "step change",
+      "duration_ms_proposed": 220,
+      "delay_ms_proposed": 0,
+      "properties": {
+        "max_results": 5,
+        "focus_heading": true
+      },
+      "priority": "future approved logic"
+    },
+    {
+      "id": "EXT02",
+      "name": "Surprise Me (not observed)",
+      "source_video_range_s": null,
+      "trigger": "reveal",
+      "duration_ms_proposed": 450,
+      "delay_ms_proposed": 0,
+      "properties": {
+        "results_per_reveal": 1,
+        "max_rerolls": 2,
+        "no_repeat": true
+      },
+      "priority": "future approved logic"
+    }
+  ]
+}

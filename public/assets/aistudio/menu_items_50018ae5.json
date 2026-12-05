@@ -1,0 +1,210 @@
+[
+  {
+    "id": "m01",
+    "vendor_id": "v01",
+    "name": "Xôi mặn",
+    "price_vnd": 18000,
+    "category": "full_meal",
+    "taste_tags": [
+      "savory"
+    ],
+    "ingredients": [
+      "rice",
+      "egg"
+    ],
+    "ingredients_complete": true,
+    "cross_contact_known": true,
+    "cross_contact_ingredients": [],
+    "vegetarian": false,
+    "available": true
+  },
+  {
+    "id": "m02",
+    "vendor_id": "v02",
+    "name": "Bánh mì",
+    "price_vnd": 20000,
+    "category": "full_meal",
+    "taste_tags": [
+      "savory",
+      "crispy"
+    ],
+    "ingredients": [
+      "wheat",
+      "egg"
+    ],
+    "ingredients_complete": true,
+    "cross_contact_known": true,
+    "cross_contact_ingredients": [],
+    "vegetarian": false,
+    "available": true
+  },
+  {
+    "id": "m03",
+    "vendor_id": "v03",
+    "name": "Cơm phần",
+    "price_vnd": 28000,
+    "category": "full_meal",
+    "taste_tags": [
+      "savory"
+    ],
+    "ingredients": [
+      "rice",
+      "pork"
+    ],
+    "ingredients_complete": true,
+    "cross_contact_known": true,
+    "cross_contact_ingredients": [],
+    "vegetarian": false,
+    "available": true
+  },
+  {
+    "id": "m04",
+    "vendor_id": "v04",
+    "name": "Bún riêu",
+    "price_vnd": 25000,
+    "category": "full_meal",
+    "taste_tags": [
+      "sour"
+    ],
+    "ingredients": [
+      "rice",
+      "crab"
+    ],
+    "ingredients_complete": true,
+    "cross_contact_known": false,
+    "cross_contact_ingredients": [],
+    "vegetarian": false,
+    "available": true
+  },
+  {
+    "id": "m05",
+    "vendor_id": "v05",
+    "name": "Bánh cuốn",
+    "price_vnd": 25000,
+    "category": "full_meal",
+    "taste_tags": [
+      "savory"
+    ],
+    "ingredients": [
+      "rice",
+      "pork"
+    ],
+    "ingredients_complete": true,
+    "cross_contact_known": true,
+    "cross_contact_ingredients": [],
+    "vegetarian": false,
+    "available": true
+  },
+  {
+    "id": "m06",
+    "vendor_id": "v06",
+    "name": "Cơm đậu phụ",
+    "price_vnd": 22000,
+    "category": "full_meal",
+    "taste_tags": [
+      "savory"
+    ],
+    "ingredients": [
+      "rice",
+      "soy"
+    ],
+    "ingredients_complete": true,
+    "cross_contact_known": true,
+    "cross_contact_ingredients": [],
+    "vegetarian": true,
+    "available": true
+  },
+  {
+    "id": "m07",
+    "vendor_id": "v07",
+    "name": "Chè",
+    "price_vnd": 15000,
+    "category": "snack",
+    "taste_tags": [
+      "sweet"
+    ],
+    "ingredients": [
+      "beans",
+      "coconut"
+    ],
+    "ingredients_complete": true,
+    "cross_contact_known": true,
+    "cross_contact_ingredients": [],
+    "vegetarian": true,
+    "available": true
+  },
+  {
+    "id": "m08",
+    "vendor_id": "v08",
+    "name": "Phở",
+    "price_vnd": 35000,
+    "category": "full_meal",
+    "taste_tags": [
+      "savory"
+    ],
+    "ingredients": [
+      "rice",
+      "beef"
+    ],
+    "ingredients_complete": true,
+    "cross_contact_known": true,
+    "cross_contact_ingredients": [],
+    "vegetarian": false,
+    "available": true
+  },
+  {
+    "id": "m09",
+    "vendor_id": "v09",
+    "name": "Cơm",
+    "price_vnd": 18000,
+    "category": "full_meal",
+    "taste_tags": [
+      "savory"
+    ],
+    "ingredients": [
+      "rice"
+    ],
+    "ingredients_complete": true,
+    "cross_contact_known": true,
+    "cross_contact_ingredients": [],
+    "vegetarian": false,
+    "available": true
+  },
+  {
+    "id": "m10",
+    "vendor_id": "v10",
+    "name": "Xôi",
+    "price_vnd": 15000,
+    "category": "full_meal",
+    "taste_tags": [
+      "savory"
+    ],
+    "ingredients": [
+      "rice"
+    ],
+    "ingredients_complete": false,
+    "cross_contact_known": true,
+    "cross_contact_ingredients": [],
+    "vegetarian": false,
+    "available": true
+  },
+  {
+    "id": "m01b",
+    "vendor_id": "v01",
+    "name": "Xôi đặc biệt mẫu",
+    "price_vnd": 45000,
+    "category": "full_meal",
+    "taste_tags": [
+      "crispy"
+    ],
+    "ingredients": [
+      "rice",
+      "egg"
+    ],
+    "ingredients_complete": true,
+    "cross_contact_known": true,
+    "cross_contact_ingredients": [],
+    "vegetarian": false,
+    "available": true
+  }
+]

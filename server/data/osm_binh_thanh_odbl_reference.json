@@ -1,0 +1,442 @@
+{
+  "source": "OpenStreetMap API 0.6",
+  "sourceApi": "https://api.openstreetmap.org/api/0.6/",
+  "license": "ODbL-1.0",
+  "attribution": "© OpenStreetMap contributors",
+  "auditedAt": "2026-12-01T00:13:26.716Z",
+  "scope": "Binh Thanh District, Ho Chi Minh City (server-only reference extract for Goc An Ngon Demo Real-World Map D38/D39)",
+  "excludedOutOfDistrictIds": [
+    {
+      "osmRef": "node/7017574256",
+      "reason": "Phu Nhuan District (121 Phan Dang Luu) - false substring match for Thanh Da"
+    },
+    {
+      "osmRef": "node/6791460508",
+      "reason": "Go Vap District (17 Hem 468 Phan Van Tri) - false alley match for 17 Phan Van Tri Binh Thanh"
+    }
+  ],
+  "elements": [
+    {
+      "type": "node",
+      "id": 2028465909,
+      "lat": 10.8007005,
+      "lon": 106.7131239,
+      "tags": {
+        "amenity": "fuel",
+        "name": "Cây Xăng Comeco Số 3 - Ngã Tư Hàng Xanh",
+        "operator": "Comeco"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9585048355,
+      "lat": 10.8008422,
+      "lon": 106.7142581,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Đại học HUTECH",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 9587329646,
+      "lat": 10.8137277,
+      "lon": 106.7102166,
+      "tags": {
+        "amenity": "cafe",
+        "name": "Guta Cafe - Bến Xe Miền Đông Cổng 3"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11627173669,
+      "lat": 10.7989052,
+      "lon": 106.7227973,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Công viên Cầu Sài Gòn",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11759944689,
+      "lat": 10.818981,
+      "lon": 106.722746,
+      "tags": {
+        "addr:city": "Thành phố Hồ Chí Minh",
+        "addr:ward": "Phường Bình Quới",
+        "name": "Lô H, Cư xá Thanh Đa"
+      }
+    },
+    {
+      "type": "node",
+      "id": 12606376174,
+      "lat": 10.8089294,
+      "lon": 106.6868754,
+      "tags": {
+        "addr:district": "Bình Thạnh",
+        "addr:street": "Hoàng Hoa Thám",
+        "amenity": "marketplace",
+        "name": "Chợ Cây Quéo"
+      }
+    },
+    {
+      "type": "node",
+      "id": 13255699901,
+      "lat": 10.7955085,
+      "lon": 106.7100967,
+      "tags": {
+        "addr:housenumber": "80",
+        "addr:street": "Xô Viết Nghệ Tĩnh"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11771728002,
+      "lat": 10.8231555,
+      "lon": 106.7070956,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Cầu Bình Lợi",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 32575790,
+      "center": {
+        "lat": 10.809673,
+        "lon": 106.714509
+      },
+      "tags": {
+        "highway": "residential",
+        "maxweight:forward": "3.5",
+        "maxweightrating:hgv:forward": "1.5",
+        "name": "Hẻm 31 Ung Văn Khiêm",
+        "sidewalk": "both"
+      }
+    },
+    {
+      "type": "way",
+      "id": 32581189,
+      "center": {
+        "lat": 10.805888,
+        "lon": 106.705629
+      },
+      "tags": {
+        "highway": "residential",
+        "lanes": "1",
+        "maxspeed": "20",
+        "motorcar": "destination",
+        "name": "Hẻm 125 Bùi Đình Túy"
+      }
+    },
+    {
+      "type": "way",
+      "id": 32583238,
+      "center": {
+        "lat": 10.816903,
+        "lon": 106.723202
+      },
+      "tags": {
+        "highway": "residential",
+        "name": "Hẻm 140 Bình Quới"
+      }
+    },
+    {
+      "type": "way",
+      "id": 55451574,
+      "center": {
+        "lat": 10.813023,
+        "lon": 106.708702
+      },
+      "tags": {
+        "highway": "service",
+        "motorcar": "destination",
+        "name": "Hẻm 123 Đường Nguyễn Xí",
+        "service": "alley",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "type": "way",
+      "id": 127299422,
+      "center": {
+        "lat": 10.810167,
+        "lon": 106.686336
+      },
+      "tags": {
+        "highway": "service",
+        "name": "Hẻm 220 Hoàng Hoa Thám",
+        "service": "alley"
+      }
+    },
+    {
+      "type": "way",
+      "id": 136505803,
+      "center": {
+        "lat": 10.800704,
+        "lon": 106.71894
+      },
+      "tags": {
+        "highway": "residential",
+        "name": "Hẻm 16 Nguyễn Văn Thương"
+      }
+    },
+    {
+      "type": "way",
+      "id": 192512291,
+      "center": {
+        "lat": 10.796266,
+        "lon": 106.711797
+      },
+      "tags": {
+        "highway": "residential",
+        "motorcar": "destination",
+        "name": "Hẻm 124 Xô Viết Nghệ Tĩnh",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "type": "way",
+      "id": 263603380,
+      "center": {
+        "lat": 10.806251,
+        "lon": 106.717498
+      },
+      "tags": {
+        "highway": "residential",
+        "name": "Hẻm 168 Nguyễn Gia Trí"
+      }
+    },
+    {
+      "type": "way",
+      "id": 268563988,
+      "center": {
+        "lat": 10.80378,
+        "lon": 106.713468
+      },
+      "tags": {
+        "highway": "service",
+        "name": "Hẻm 69 Đường D2",
+        "service": "alley",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "type": "way",
+      "id": 289042058,
+      "center": {
+        "lat": 10.812742,
+        "lon": 106.701881
+      },
+      "tags": {
+        "addr:city": "Ho Chi Minh City",
+        "addr:district": "Bình Thạnh",
+        "addr:housenumber": "324",
+        "addr:street": "Chu Văn An",
+        "addr:subdistrict": "12",
+        "amenity": "university",
+        "barrier": "fence",
+        "education": "university",
+        "name": "Học viện Cán bộ Thành phố Hồ Chí Minh",
+        "office": "educational_institution",
+        "opening_hours": "Mo-Sa 08:00-20:00",
+        "phone": "+84 28 2243 7830",
+        "website": "http://hocviencanbo.hochiminhcity.gov.vn/web/guest/home"
+      }
+    },
+    {
+      "type": "way",
+      "id": 292075521,
+      "center": {
+        "lat": 10.802078,
+        "lon": 106.698743
+      },
+      "tags": {
+        "addr:city": "Ho Chi Minh City",
+        "addr:district": "Bình Thạnh",
+        "addr:street": "Phan Đăng Lưu",
+        "addr:subdistrict": "1",
+        "amenity": "marketplace",
+        "building": "yes",
+        "level": "1",
+        "name": "Chợ Bà Chiểu",
+        "name:en": "Ba Chieu Market",
+        "opening_hours": "24/7",
+        "payment:cash": "yes",
+        "start_date": "1942",
+        "wikipedia": "vi:Chợ Bà Chiểu"
+      }
+    },
+    {
+      "type": "way",
+      "id": 318679201,
+      "center": {
+        "lat": 10.807021,
+        "lon": 106.713205
+      },
+      "tags": {
+        "addr:housenumber": "25",
+        "addr:street": "Đường D5",
+        "amenity": "university",
+        "education": "university",
+        "name": "Phân hiệu Trường Đại học Ngoại thương tại Thành phố Hồ Chí Minh",
+        "name:en": "Foreign Trade University HCMC",
+        "opening_hours": "Mo-Su 06:00-21:00"
+      }
+    },
+    {
+      "type": "way",
+      "id": 358136776,
+      "center": {
+        "lat": 10.808491,
+        "lon": 106.713656
+      },
+      "tags": {
+        "highway": "residential",
+        "name": "Hẻm 42 Ung Văn Khiêm"
+      }
+    },
+    {
+      "type": "way",
+      "id": 405481828,
+      "center": {
+        "lat": 10.815636,
+        "lon": 106.706765
+      },
+      "tags": {
+        "addr:city": "Phường 26",
+        "addr:housenumber": "205",
+        "addr:street": "Nguyễn Xí",
+        "building": "apartments",
+        "name": "Chung Cư Thủy Lợi 4",
+        "name:en": "Hyco4 Tower"
+      }
+    },
+    {
+      "type": "way",
+      "id": 594957098,
+      "center": {
+        "lat": 10.826095,
+        "lon": 106.702321
+      },
+      "tags": {
+        "highway": "residential",
+        "maxweight": "5",
+        "name": "Hẻm 23 Đặng Thùy Trâm",
+        "surface": "asphalt"
+      }
+    },
+    {
+      "type": "way",
+      "id": 604535048,
+      "center": {
+        "lat": 10.81147,
+        "lon": 106.718586
+      },
+      "tags": {
+        "highway": "residential",
+        "name": "Hẻm 860 Xô viết Nghệ Tĩnh"
+      }
+    },
+    {
+      "type": "way",
+      "id": 604819696,
+      "center": {
+        "lat": 10.792691,
+        "lon": 106.709807
+      },
+      "tags": {
+        "highway": "service",
+        "name": "Hẻm 14 Ngô Tất Tố",
+        "service": "alley"
+      }
+    },
+    {
+      "type": "way",
+      "id": 608876740,
+      "center": {
+        "lat": 10.807626,
+        "lon": 106.691088
+      },
+      "tags": {
+        "highway": "residential",
+        "name": "Hẻm 42 Hoàng Hoa Thám"
+      }
+    },
+    {
+      "type": "way",
+      "id": 608987901,
+      "center": {
+        "lat": 10.811109,
+        "lon": 106.699402
+      },
+      "tags": {
+        "highway": "service",
+        "name": "Hẻm 329 Đường Chu Văn An",
+        "service": "alley"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1466439116,
+      "center": {
+        "lat": 10.809199,
+        "lon": 106.696641
+      },
+      "tags": {
+        "addr:city": "Ho Chi Minh",
+        "addr:district": "Quận Bình Thạnh",
+        "addr:housenumber": "118",
+        "addr:street": "Phan Văn Trị",
+        "amenity": "restaurant",
+        "building": "yes",
+        "name": "Bún Bò Huế Kim Hương"
+      }
+    },
+    {
+      "type": "node",
+      "id": 11775511373,
+      "lat": 10.8167168,
+      "lon": 106.7197775,
+      "tags": {
+        "bus": "yes",
+        "highway": "bus_stop",
+        "name": "Chợ Thanh Đa",
+        "public_transport": "platform"
+      }
+    },
+    {
+      "type": "way",
+      "id": 260017030,
+      "center": {
+        "lat": 10.8164198,
+        "lon": 106.7210131
+      },
+      "tags": {
+        "addr:city": "HCMC",
+        "building": "yes",
+        "name": "Chợ Thanh Đa",
+        "shop": "supermarket"
+      }
+    },
+    {
+      "type": "way",
+      "id": 1037121097,
+      "center": {
+        "lat": 10.8165792,
+        "lon": 106.7220045
+      },
+      "tags": {
+        "leisure": "park",
+        "name": "Công viên Thanh Đa"
+      }
+    }
+  ]
+}

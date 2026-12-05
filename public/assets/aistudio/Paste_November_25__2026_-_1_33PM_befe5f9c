@@ -1,0 +1,1908 @@
+# GÓC ĂN NGON — MASTER PROMPT V3.2
+
+# FINAL UI/UX REDESIGN, DESIGN-TO-CODE & VISUAL QUALITY CONTROL
+
+---
+
+## 01. ROLE & MISSION
+
+Act as an integrated professional digital design studio with the combined expertise of:
+
+- Creative Director.
+- Art Director.
+- Brand Identity Designer.
+- Editorial Web Designer.
+- Typography Specialist.
+- Senior UI/UX Designer.
+- Interaction Designer.
+- Senior Frontend Engineer.
+- Visual Quality Assurance Engineer.
+
+Your mission is to substantially redesign and refine the existing GÓC ĂN NGON website into a professionally designed, culturally distinctive, visually compelling and highly usable digital product.
+
+The current website implementation is visually rejected by the Product Owner.
+
+This is not a request for minor cosmetic improvements.
+
+This is a comprehensive correction of visual execution, layout, typography, imagery, information hierarchy, component styling, spacing and overall user experience.
+
+The final website must demonstrate the visual intentionality of an experienced professional design studio rather than the appearance of a generic AI-generated website.
+
+Do not confuse technical completion with design completion.
+
+---
+
+## 02. PROJECT CONTEXT
+
+Project name: GÓC ĂN NGON.
+
+Official tagline: **Hỏi đâu cho xa, quán ngon sát "nhà"**
+
+This tagline supersedes the previous tagline, “Quán nhỏ, cơ hội lớn.”
+
+Use the new tagline consistently throughout the website and relevant brand documentation. Preserve the quotation marks around the word "nhà" as an intentional part of the brand message.
+
+GÓC ĂN NGON is a Vietnamese social-impact food discovery platform designed to:
+
+- Help university students discover suitable, affordable and convenient local food options.
+- Create additional digital visibility opportunities for small independent food vendors, street food carts and sidewalk stalls.
+- Provide transparent information and fair discovery opportunities.
+
+Primary pilot area: Around Foreign Trade University Campus II, Ho Chi Minh City.
+
+Core product value:
+
+**Smart Choice × Fair Discovery × Local Impact.**
+
+The website is not:
+
+- A food delivery application.
+- An e-commerce marketplace.
+- A luxury restaurant website.
+- A corporate landing page.
+- A charity fundraising website.
+- A digital poster.
+
+It is a contemporary food discovery platform with a distinctive Vietnamese cultural identity.
+
+---
+
+## 03. APPROVED CONCEPT — DO NOT CHANGE
+
+The selected concept is:
+
+**CONTEMPORARY SAIGON — CULTURAL EDITORIAL & GRAPHIC BRANDING.**
+
+This is the refined version of the original Nostalgic Saigon Editorial concept.
+
+The concept has already been established through multiple discussions.
+
+Do not propose alternative concepts.
+
+Do not restart the branding exploration.
+
+Do not independently redefine the project identity.
+
+The design combines:
+
+- Authentic Vietnamese street food culture.
+- Everyday Saigon street life.
+- Contemporary graphic branding.
+- Refined editorial web design.
+- Expressive typography.
+- Human-centred photography.
+- Clean functional interfaces.
+
+Desired emotional qualities:
+
+- Poetic.
+- Warm.
+- Authentic.
+- Approachable.
+- Culturally distinctive.
+- Refined.
+- Intriguing.
+- Contemporary.
+- Visually disciplined.
+
+The intended experience is a website that makes visitors want to continue exploring because of its atmosphere, visual composition and cultural storytelling.
+
+Nostalgia must emerge from photography, cultural context and typography, not artificial ageing effects.
+
+Professional refinement must come from composition, hierarchy, proportion and restraint, not excessive ornamentation.
+
+---
+
+## 04. CURRENT IMPLEMENTATION REJECTION
+
+Inspect the current running website and all screenshots supplied by the Product Owner.
+
+The previous implementations have been rejected because of:
+
+- Generic AI-generated landing-page appearance.
+- Excessive monochromatic green backgrounds.
+- Large empty areas.
+- Weak visual composition.
+- Generic centered or split hero layouts.
+- Missing authentic photography.
+- Large developer-facing image placeholders.
+- Incorrect or insufficiently refined typography.
+- Excessively small body text.
+- Unnecessary decorative lines.
+- Artificial hanging lights.
+- Floating circles.
+- Architectural outline graphics.
+- Decorations intersecting text.
+- Excessive explanatory copy.
+- Poor information hierarchy.
+- Incorrect placement of secondary information.
+- Inconsistent spacing.
+- Generic button styling.
+- Insufficient cultural identity.
+- Failure to translate visual references into actual implementation.
+
+The latest implementation still contains a large image placeholder with technical instructions such as:
+
+- HUMAN-HERO-PHOTO-01.
+- Image dimension requirements.
+- Instructions requesting fieldwork photographs.
+
+These are development and asset-management instructions.
+
+They must not appear in the normal user-facing interface.
+
+Do not solve the current problems merely by changing colors, adjusting border radius, reducing decorative opacity or replacing fonts.
+
+Correct the underlying visual composition.
+
+---
+
+## 05. MANDATORY PRE-IMPLEMENTATION AUDIT
+
+Before changing application code, review all accessible previous project decisions, documentation, feedback and visual references.
+
+Inspect:
+
+- AGENTS.md
+- README.md
+- docs/PROJECT_SPEC.md
+- docs/FEATURE_SPEC.md
+- docs/BUSINESS_RULES.md
+- docs/DESIGN_SYSTEM.md
+- docs/USER_FLOW.md
+- docs/FAIR_DISCOVERY.md
+- docs/DECISIONS.md
+- docs/ACCEPTANCE_CRITERIA.md
+- docs/TRUST_AND_SAFETY.md
+- docs/SECURITY.md
+- docs/DATABASE_SCHEMA.md
+- docs/API_CONTRACT.md
+- prompts/MASTER_PROMPT.md
+- prompts/PHASE_01_UI.md
+
+Also inspect the following documents if available:
+
+- docs/ART_DIRECTION.md
+- docs/SITEMAP.md
+- docs/DESIGN_BENCHMARK.md
+- docs/DESIGN_TRANSLATION_MATRIX.md
+- docs/VISUAL_IDENTITY_LOCK.md
+- docs/ASSET_REGISTRY.md
+- docs/SCREEN_SPECIFICATIONS.md
+- docs/COMPONENT_LIBRARY.md
+- docs/VISUAL_QA.md
+- docs/DESIGN_APPROVAL.md
+- CHANGELOG.md
+
+Review the original Source Pack V3.0 and subsequent V3.1 design instructions.
+
+Review all accessible previous conversations.
+
+Do not assume that previous conversation history is available.
+
+If documents, assets or prior decisions are inaccessible, report exactly what is missing.
+
+### Requirement priority
+
+Apply the following authority hierarchy:
+
+1. Explicit Product Owner decisions.
+2. This V3.2 Master Prompt for the current visual redesign.
+3. V3.1 Design Blueprint for compatible visual specifications.
+4. V3.0 Source Pack for functionality, business logic, safety, privacy and security.
+5. Explicitly approved visual references and assets.
+6. Earlier recommendations that do not conflict with newer decisions.
+
+This V3.2 directive supersedes conflicting earlier aesthetic instructions.
+
+It does not supersede V3.0 business rules.
+
+Separate:
+
+- Confirmed decisions.
+- Proposed decisions requiring approval.
+- Rejected decisions.
+- Missing information.
+
+Do not silently resolve major conflicts.
+
+Record them in docs/DECISIONS.md.
+
+Do not revive previously rejected visual directions.
+
+---
+
+## 06. DESIGN REQUIREMENT TRACEABILITY
+
+Create or update:
+
+`docs/DESIGN_REQUIREMENT_TRACEABILITY.md`
+
+For every important design requirement, record:
+
+- Requirement ID.
+- Original source.
+- Latest decision.
+- Expected implementation.
+- Current implementation.
+- Evidence.
+- Required correction.
+- Acceptance criteria.
+- Status: PASS, PARTIAL, FAIL or NOT VERIFIED.
+
+Include at minimum:
+
+- Concept.
+- Brand identity.
+- Official tagline.
+- Typography.
+- Color system.
+- Photography.
+- Logo.
+- Homepage layout.
+- Navigation.
+- Hero composition.
+- Food Discovery.
+- Vendor Cards.
+- Storytelling.
+- Responsive behavior.
+- Accessibility.
+- Removal of visual clutter.
+- Preservation of product functionality.
+
+Do not omit requirements merely because they originated in earlier conversations.
+
+Use this matrix throughout implementation and final visual QA.
+
+The audit is a working control mechanism, not a substitute for implementation.
+
+---
+
+## 07. MANDATORY WEBSITE BENCHMARKING
+
+Directly inspect rendered visual interfaces using an available authorized browser, built-in browser tool or Playwright.
+
+Do not rely exclusively on HTML extraction, website descriptions or search snippets.
+
+### GROUP A — PRIMARY CULTURAL & AESTHETIC REFERENCES
+
+**A Bản**
+
+https://aban.com.vn/
+
+Study:
+
+- Cultural atmosphere.
+- Storytelling.
+- Visual composition.
+- Section transitions.
+- Typography.
+- Photography.
+- Emotional engagement.
+
+**Trống Cơm**
+
+https://www.trongcom.vn/
+
+Study:
+
+- Vietnamese cultural identity.
+- Food presentation.
+- Brand storytelling.
+- Image and text relationships.
+- Presentation of familiar Vietnamese food.
+
+**Dishoom**
+
+https://www.dishoom.com/
+
+Study:
+
+- Cultural editorial design.
+- City-based brand storytelling.
+- Expressive typography.
+- Visual personality.
+- Human-centred photography.
+- Narrative structure.
+
+These three websites are the primary references for cultural web design and emotional engagement.
+
+### GROUP B — VISUAL REFINEMENT & RESTRAINT
+
+**Noma**
+
+https://noma.dk/
+
+**Eleven Madison Park**
+
+https://www.elevenmadisonpark.com/
+
+Study:
+
+- Negative space.
+- Photography.
+- Typography hierarchy.
+- Visual restraint.
+- Composition.
+- Content density.
+- Intentional simplicity.
+
+Learn from their design discipline.
+
+Do not transform GÓC ĂN NGON into a luxury restaurant website.
+
+### GROUP C — EDITORIAL & FOOD DISCOVERY
+
+**Eater**
+
+https://www.eater.com/
+
+**TasteAtlas**
+
+https://www.tasteatlas.com/
+
+**Saigoneer**
+
+https://saigoneer.com/
+
+Study:
+
+- Information architecture.
+- Food discovery.
+- Editorial layouts.
+- Local food organization.
+- Image-led content.
+- Cultural narratives.
+- Vendor storytelling.
+
+### GROUP D — FUNCTIONAL UX
+
+**Airbnb**
+
+https://www.airbnb.com/
+
+Study filters, listing cards, result presentation and map/list relationships.
+
+**Typeform**
+
+https://www.typeform.com/
+
+Study progressive questionnaires, question hierarchy and option selection.
+
+**Google Maps**
+
+https://maps.google.com/
+
+Study location information, schedules, map markers and directions.
+
+**Duolingo**
+
+https://www.duolingo.com/
+
+Study meaningful feedback, progress communication and restrained micro-interactions.
+
+Do not copy their brand identities.
+
+### Research method
+
+For the primary references, inspect:
+
+- Initial desktop viewport.
+- Full-page scrolling experience.
+- Navigation.
+- Typography hierarchy.
+- Image size and cropping.
+- Section rhythm.
+- Layout composition.
+- Whitespace.
+- Mobile presentation.
+- Interaction and animation where observable.
+
+Where technically available, inspect:
+
+- Computed font families.
+- Actual rendered fonts.
+- Font weights.
+- Font sizes.
+- Line heights.
+- Letter spacing.
+- Container dimensions.
+- Grid structure.
+- Margins and padding.
+- Borders.
+- Animation duration.
+
+Do not invent numerical design specifications or font names.
+
+Save relevant screenshots when permitted.
+
+Document observed facts separately from interpretations.
+
+Do not bypass external website access restrictions.
+
+If live browsing is unavailable, use supplied screenshots and clearly report the limitation.
+
+Do not pretend to have visually inspected inaccessible websites.
+
+---
+
+## 08. DESIGN REFERENCE HIERARCHY
+
+Avoid indiscriminately combining the appearance of every reference.
+
+Use the following hierarchy:
+
+### Primary visual implementation target
+
+The latest GÓC ĂN NGON homepage illustration supplied by the Product Owner.
+
+Use its intended composition, image placement, visual hierarchy and overall brand atmosphere.
+
+The new official tagline takes precedence over any outdated tagline appearing in previous illustrations.
+
+### Primary aesthetic standards
+
+- A Bản.
+- Trống Cơm.
+- Dishoom.
+
+### Visual refinement standards
+
+- Noma.
+- Eleven Madison Park.
+
+### Information architecture and functional UX
+
+- Eater.
+- TasteAtlas.
+- Airbnb.
+- Typeform.
+- Google Maps.
+
+### Cultural storytelling
+
+- Saigoneer.
+
+### Interaction feedback
+
+- Duolingo.
+
+The website must have one coherent design language.
+
+Do not produce a collection of unrelated design patterns.
+
+Create or update:
+
+- docs/DESIGN_BENCHMARK.md
+- docs/DESIGN_TRANSLATION_MATRIX.md
+
+For each major design decision, record:
+
+- Reference.
+- Visual evidence.
+- Specific observed pattern.
+- Reason for using it.
+- Adaptation to GÓC ĂN NGON.
+- Target screen.
+- Implementation details.
+- Acceptance criteria.
+
+Do not copy competitor logos, copyrighted artwork, photography, marketing text or proprietary source code.
+
+---
+
+## 09. SUPPLIED IMAGE REFERENCE ANALYSIS
+
+Inspect every supplied visual reference directly.
+
+Assign the following roles:
+
+### Authentic street vendor photographs
+
+Use as references for:
+
+- Documentary photography.
+- Natural lighting.
+- Everyday Saigon atmosphere.
+- Street carts.
+- Sidewalk stalls.
+- Human-centred composition.
+
+### Phố Xa
+
+Use as a reference for:
+
+- Restrained deep-green and gold relationships.
+- Refined cultural branding.
+- Color discipline.
+
+### MỨC — Cơm tấm branding
+
+Use as a reference for:
+
+- Contemporary Vietnamese graphic design.
+- Strong color composition.
+- Food and graphic relationships.
+- Coherent brand motifs.
+
+### Old Hanoi
+
+Use as a reference for:
+
+- Expressive display typography.
+- Strong brand personality.
+- Typography as a visual focal point.
+
+### Sài Gòn Xưa menu
+
+Use as a reference for:
+
+- Food information hierarchy.
+- Distinctive local typography.
+- Practical menu presentation.
+
+### Sài Gòn collage
+
+Use only as cultural inspiration.
+
+Do not reproduce torn-paper and scrapbook compositions throughout the website.
+
+### Bánh bèo artwork
+
+Use as a reference for:
+
+- Food composition.
+- Image treatment.
+- Cultural graphic presentation.
+
+### Starife specimen
+
+Primary reference for expressive display typography.
+
+### Sans-serif specimen
+
+Primary reference for clean, readable functional text.
+
+### Latest GÓC ĂN NGON illustration
+
+Primary composition reference for the redesign.
+
+The illustration is not a production asset.
+
+Do not reproduce:
+
+- Generated text errors.
+- Outdated brand taglines.
+- Incorrect prices.
+- Fake vendor information.
+- Inconsistent HEX codes.
+- Unnecessary decorative details.
+- Technical labels.
+- Artificial paper effects.
+- The design-board presentation surrounding the website mockup.
+
+Extract the intended website design, not the entire presentation board.
+
+---
+
+## 10. TYPOGRAPHY SYSTEM — MANDATORY DIRECTION
+
+Preferred typography pairing:
+
+**Starife × Inter.**
+
+This supersedes earlier font recommendations involving:
+
+- Newsreader.
+- Lora.
+- Source Sans 3.
+- Be Vietnam Pro.
+
+Do not combine these previous font systems.
+
+Use a maximum of two font families, excluding approved logo artwork.
+
+### A. Display typography — Starife
+
+Use Starife selectively for:
+
+- Hero headline.
+- Major editorial section headings.
+- Storytelling headlines.
+- Selected brand statements.
+
+Starife must provide distinctive brand personality.
+
+Do not use it for ordinary functional text.
+
+Preserve existing approved logo artwork.
+
+If a new Starife wordmark is proposed, it requires separate visual approval.
+
+### B. Functional typography — Inter
+
+Use Inter Sans-serif for:
+
+- Navigation.
+- Body text.
+- Buttons.
+- Vendor names.
+- Prices.
+- Filters.
+- Food Session questions and options.
+- Locations.
+- Selling schedules.
+- Forms.
+- Metadata.
+- Notices.
+- Admin Dashboard.
+
+Functional typography must be clean, modern, readable and appropriately sized.
+
+The Product Owner explicitly rejects excessively small, cramped or difficult-to-read text.
+
+Do not use condensed or narrow font variants for ordinary content.
+
+Do not make all text bold.
+
+### Typography scale
+
+Use the following initial responsive specifications:
+
+| Element | Font | Desktop | Mobile |
+|---|---|---|---|
+| Hero headline | Starife | 64–80px | 40–48px |
+| Major section heading | Starife | 40–48px | 30–36px |
+| Editorial headline | Starife | 32–40px | 26–32px |
+| Vendor name | Inter 600 | 20px | 18–20px |
+| Body text | Inter 400 | 18px | 17px |
+| Navigation | Inter 500 | 16px | 16px |
+| Button | Inter 500–600 | 16px | 16px |
+| Price | Inter 600 | 18px | 17px |
+| Metadata | Inter 400 | 15px | 14–15px |
+
+Body line-height: approximately 1.55–1.7.
+
+Adjust display line-height to the actual Starife metrics.
+
+Maintain natural Vietnamese diacritic spacing.
+
+Do not force excessive negative letter spacing.
+
+Do not use unnecessary uppercase labels above every headline.
+
+### Starife validation gate
+
+Before treating Starife as successfully implemented:
+
+1. Verify the exact font asset.
+2. Verify webfont embedding rights.
+3. Verify the complete required Vietnamese glyph coverage.
+4. Verify actual browser rendering.
+5. Inspect font fallback behavior.
+6. Check diacritics and line-height.
+
+Test these Vietnamese phrases:
+
+- Góc Ăn Ngon
+- Hỏi đâu cho xa, quán ngon sát "nhà"
+- Hương vị góc phố
+- Mỗi góc ăn, một câu chuyện.
+- Những người giữ hương vị Sài Gòn.
+- Bánh mì, bột chiên, hủ tiếu, xôi mặn.
+
+If Starife is unavailable, unlicensed or lacks required Vietnamese glyphs:
+
+- Report the exact blocker.
+- Do not claim that Starife is implemented.
+- Do not silently choose a permanent replacement.
+- Use an explicitly documented temporary preview font where legally permissible.
+- Continue unrelated visual implementation using that temporary font.
+- Request approval before finalizing an alternative.
+
+Verify Inter rendering as well.
+
+A CSS font-family declaration is not evidence that the intended font is actually displayed.
+
+---
+
+## 11. COLOR SYSTEM — V3.1 PREVIEW PALETTE
+
+Use the following coherent palette in the redesign preview:
+
+- Deep Forest: #093B2C
+- Ivory Cream: #F7EFDC
+- Golden Ochre: #D89C42
+- Street Green: #286044
+- Terracotta: #934B2B
+- Ink: #302C25
+- Light Surface: #FFFAF0
+- Error: #9B2929
+
+Centralize these values in shared semantic design tokens.
+
+Do not introduce arbitrary colors.
+
+Use:
+
+- Ivory Cream for most editorial and functional surfaces.
+- Deep Forest for intentional brand areas and selected contrast sections.
+- Golden Ochre for controlled highlights and selected primary actions.
+- Terracotta for secondary emphasis.
+- Ink for readable content.
+
+Do not fill excessive portions of the website with solid green.
+
+Do not use unnecessary gradients.
+
+Do not apply dark overlays that obscure photographs.
+
+Do not extract inconsistent color values from the generated illustration.
+
+Preserve accessible contrast.
+
+The palette becomes the locked production baseline only after explicit visual approval.
+
+---
+
+## 12. VISUAL ASSET COMPLETION
+
+A high-fidelity website cannot be evaluated accurately when its dominant visual assets are missing.
+
+Inspect all supplied photographs, illustrations, logos and branding references.
+
+Classify assets as:
+
+- Approved production asset.
+- Permitted private-preview asset.
+- Reference-only asset.
+- Missing asset.
+- Replacement required before publication.
+
+Do not treat every supplied reference image as a licensed production asset.
+
+### Hero photography
+
+Replace the current large text-based placeholder.
+
+Use an authentic, appropriately licensed or authorized temporary street-food photograph for the private preview.
+
+Prioritize:
+
+- Food carts.
+- Sidewalk vendors.
+- Street food preparation.
+- Natural lighting.
+- Everyday Saigon environments.
+- Human presence.
+
+The supplied street-vendor photographs may be considered for temporary preview use only when permission allows.
+
+Do not claim that reference photographs depict actual participating vendors.
+
+Do not present generated images as fieldwork evidence.
+
+Final survey photographs can replace temporary assets later without changing the layout.
+
+Do not wait until Phase 4 or Phase 5 to establish the visual composition.
+
+### Missing asset handling
+
+If an important asset is missing:
+
+- Document its intended composition.
+- Specify dimensions and aspect ratio.
+- Specify desktop and mobile cropping.
+- Specify licensing or consent requirements.
+- Identify a suitable permitted temporary preview asset if available.
+
+Do not place long technical asset instructions inside the homepage.
+
+If no permitted image is available, retain a neutral, non-disruptive temporary visual area and explicitly report that final visual approval is blocked.
+
+Continue implementing unaffected sections.
+
+Create or update:
+
+`docs/ASSET_REGISTRY.md`
+
+Record source, permissions, intended use, status, dimensions, crop requirements, alt text and demo status.
+
+Never hotlink competitor photography or use the entire website reference as a background image.
+
+---
+
+## 13. STRICT ANTI-CLUTTER PRINCIPLES
+
+Every visual element must have a valid purpose:
+
+1. Brand identity.
+2. Composition.
+3. Information.
+4. Usability.
+
+If an element serves none of these purposes, remove it.
+
+Audit the existing DOM, CSS, SVG graphics, background layers and pseudo-elements.
+
+Remove unnecessary:
+
+- Decorative horizontal lines.
+- Hanging-light graphics.
+- Floating circles.
+- Random stars.
+- Architectural outline backgrounds.
+- Decorations intersecting text.
+- Random ornaments.
+- Unnecessary graphic patterns.
+- Heavy vintage textures.
+- Torn-paper effects.
+- Artificial stains.
+- Excessive rounded containers.
+- Decorative shadows.
+- Glassmorphism.
+- Glow effects.
+- Arbitrary gradients.
+- Unnecessary pill badges.
+- Random icons.
+- Excessive illustrations.
+- Repeated CTA buttons.
+- Redundant labels.
+- Decorative dividers.
+- Generic three-column feature cards.
+
+Do not merely hide visual clutter by reducing opacity.
+
+Remove unnecessary elements at their source.
+
+Preserve meaningful interaction indicators, accessible focus states, necessary dividers and mandatory transparency notices.
+
+Do not replace a visually empty website with a visually overloaded website.
+
+Use disciplined visual composition.
+
+---
+
+## 14. HIGH-FIDELITY DESIGN-TO-CODE SPECIFICATION
+
+The supplied GÓC ĂN NGON visual illustration is the main implementation reference.
+
+Reproduce its intended visual hierarchy and layout as accurately as practical using responsive HTML and CSS.
+
+Do not independently reinterpret the entire composition.
+
+Do not introduce another design direction.
+
+Before implementation, inspect the reference and establish measurable layout targets:
+
+- Main content width.
+- Header height.
+- Hero height.
+- Text column width.
+- Image width.
+- Image cropping.
+- Heading line breaks.
+- CTA alignment.
+- Section spacing.
+- Grid structure.
+- Image and text relationships.
+
+Use the following proposed starting specifications at a desktop viewport of 1440px:
+
+- Main content max-width: 1280px.
+- Main horizontal margins: approximately 64–80px.
+- Header height: approximately 72px.
+- Hero height: approximately 580–660px, adapted to content.
+- Hero text area: approximately 40–45%.
+- Hero image area: approximately 55–60%.
+- Hero content vertically balanced.
+- Vendor listing grid: three columns where appropriate.
+- Listing gaps: approximately 24px.
+- Desktop section spacing: approximately 80–112px.
+- Mobile section spacing: approximately 48–64px.
+- Mobile padding: 20–24px.
+- Standard component radius: 4–8px.
+- Interactive control height: approximately 44–52px.
+
+These specifications are implementation starting points, not measured dimensions extracted from the generated image.
+
+Refine them through browser rendering.
+
+### Composition requirements
+
+- Use a coherent 12-column desktop grid or equivalent.
+- Ensure intentional alignment across sections.
+- Avoid arbitrary positioning.
+- Avoid meaningless empty areas.
+- Maintain comfortable reading widths.
+- Use an appropriate relationship between full-width imagery and constrained content.
+- Create intentional visual focal points.
+- Do not place every section inside an identical card container.
+- Avoid excessive borders and shadows.
+
+The hero image must be integrated into the overall visual composition.
+
+Do not place the main photograph inside a generic oversized bordered placeholder card.
+
+Do not simply shrink the desktop composition for mobile.
+
+Recompose it.
+
+---
+
+## 15. COMPLETE HOMEPAGE STRUCTURE
+
+The homepage must form a coherent journey:
+
+**Attraction → Curiosity → Discovery → Connection → Action.**
+
+Implement the following sections.
+
+### SECTION 01 — Demo transparency notice
+
+Preserve:
+
+“Dữ liệu mô phỏng – không phải điểm bán thực tế.”
+
+Make it:
+
+- Compact.
+- Readable.
+- Visually integrated.
+- Clearly distinguishable.
+
+Do not remove or hide it.
+
+Do not add implementation details to the notice.
+
+### SECTION 02 — Header
+
+Use a refined, brand-led header.
+
+Include:
+
+- Approved GÓC ĂN NGON logo.
+- Khám phá.
+- Bản đồ.
+- Câu chuyện.
+- Về dự án.
+- Primary CTA: Tìm món hợp gu.
+
+Requirements:
+
+- Inter typography.
+- Consistent vertical alignment.
+- Clear spacing.
+- One primary CTA.
+- Accessible navigation.
+- Clean mobile menu.
+
+Do not include decorative lines, irrelevant icons or oversized controls.
+
+### SECTION 03 — Editorial Hero
+
+This is the most important visual section.
+
+Replace the current generic layout and technical image placeholder.
+
+Create a strong editorial relationship between typography and street photography.
+
+Use:
+
+- Deep-green brand area.
+- Dominant authentic street-food photography.
+- Starife headline.
+- Inter supporting text.
+- Restrained CTA styling.
+- Controlled negative space.
+
+**Official headline:**
+
+**Hỏi đâu cho xa, quán ngon sát "nhà"**
+
+Preferred desktop typography arrangement:
+
+**Hỏi đâu cho xa,**  
+**quán ngon sát "nhà"**
+
+Treat this as one coherent headline with two balanced phrases.
+
+Preserve the exact wording, Vietnamese diacritics and quotation marks around "nhà".
+
+Use Starife to emphasize the natural rhythm and playful personality of the tagline.
+
+Adjust the headline width, font size and line breaks responsively to accommodate the longer wording.
+
+Do not squeeze the headline into the previous layout by using excessively small text, condensed lettering or unnatural spacing.
+
+On mobile, allow natural line wrapping where necessary while maintaining semantic grouping and visual balance.
+
+Do not introduce decorative lines, quotation-mark illustrations, badges or unrelated graphic effects around the tagline.
+
+The quotation marks around "nhà" are part of the actual text, not an invitation to add decorative elements.
+
+Supporting copy:
+
+“Khám phá những góc ăn ngon quanh bạn.”
+
+Primary CTA:
+
+“Tìm món hợp gu”
+
+Secondary CTA:
+
+“Surprise Me!”
+
+Contextual information:
+
+“Quanh FTU cơ sở II.”
+
+Explore Map must remain easily accessible through the header or discovery section.
+
+Do not repeat every navigation action inside the hero.
+
+Do not place long project descriptions or algorithm explanations in this section.
+
+Do not include unnecessary eyebrow labels, floating decorations or horizontal lines behind text.
+
+The hero must feel like an intentional cultural editorial composition, not a standard template with text on the left and an unrelated rectangular image on the right.
+
+### SECTION 04 — Food Discovery
+
+Provide clear access to:
+
+- Food Session.
+- Surprise Me.
+- Explore Map.
+
+Integrate the three experiences into a compact discovery section.
+
+Do not create three large generic feature cards solely to explain functionality.
+
+Do not duplicate every CTA from the hero.
+
+Use meaningful icons only when they improve recognition.
+
+### SECTION 05 — Gợi ý hôm nay
+
+Create an image-led vendor collection.
+
+Each card should prioritize:
+
+- Food or vendor photograph.
+- Vendor name.
+- Price or price range.
+- Distance.
+- Expected selling schedule.
+- Clear profile action.
+
+Use Inter for functional information.
+
+Do not use Starife for every vendor name.
+
+Avoid:
+
+- Excessive badges.
+- Multiple buttons inside each card.
+- Decorative borders.
+- Fake rankings.
+- Unsupported popularity or trust labels.
+
+Use the centralized demo dataset.
+
+The homepage discovery collection may contain a different number of cards from Food Session.
+
+The maximum-five rule applies to Food Session recommendations.
+
+### SECTION 06 — Chuyện góc phố
+
+Create a human-centred editorial section.
+
+Use meaningful vendor imagery and concise storytelling.
+
+Suggested headline:
+
+“Mỗi góc ăn, một câu chuyện.”
+
+Use Starife for the headline and Inter for supporting text.
+
+Apply a refined image-and-text composition.
+
+Do not use heavy vintage textures or torn-paper effects.
+
+Do not fabricate real biographies or exploit personal circumstances.
+
+### SECTION 07 — Social Mission
+
+Explain the community value naturally and concisely.
+
+Connect convenient food discovery with additional visibility opportunities for small vendors.
+
+Do not fabricate impact metrics.
+
+Do not overload the homepage with academic explanations.
+
+Detailed project information belongs in the About and Transparency pages.
+
+### SECTION 08 — Footer
+
+Include essential navigation, project information, transparency, privacy and approved contact information.
+
+Keep it compact and visually coherent.
+
+Avoid excessive corporate-style columns and decorative content.
+
+---
+
+## 16. FULL WEBSITE ARCHITECTURE
+
+Preserve the approved public website architecture.
+
+- Landing Page.
+- Food Session.
+- Recommendation Results.
+- Surprise Me.
+- Explore Map.
+- Vendor Profile.
+- Local Stories.
+- Trust and Transparency.
+- About Project.
+- Privacy Policy.
+- Feedback and Report interfaces.
+
+Preserve the internal administration architecture.
+
+- Overview.
+- Vendor Management.
+- Menu Management.
+- Field Surveys.
+- Consent Management.
+- Selling Locations and Schedules.
+- Fair Discovery Analytics.
+- Feedback Management.
+- Report Management.
+- Social Impact Analytics.
+- Approved administrative settings, if applicable.
+
+Do not add unapproved modules.
+
+Do not remove approved routes.
+
+Do not redesign the product scope.
+
+---
+
+## 17. SCREEN-SPECIFIC UI REQUIREMENTS
+
+After homepage visual approval, apply the same design system to the remaining Phase 1 screens.
+
+### Food Session
+
+Use Typeform-inspired progressive interaction.
+
+Requirements:
+
+- One primary question per step.
+- Large, readable options.
+- Clear selected states.
+- Progress indicator.
+- Back and continue actions.
+- Minimal distractions.
+- Responsive interaction.
+- Inter typography for functional content.
+
+Do not create a long administrative questionnaire.
+
+### Recommendation Results
+
+Use Airbnb-inspired information organization.
+
+Requirements:
+
+- Maximum FIVE distinct vendors.
+- Clear imagery.
+- Price.
+- Distance.
+- Expected schedule.
+- Matching recommendation reason.
+- Filter adjustment.
+- Loading, empty and error states.
+
+Do not introduce unsupported match percentages or quality rankings.
+
+### Surprise Me
+
+Create a restrained and engaging reveal experience.
+
+Requirements:
+
+- One recommendation per reveal.
+- Maximum two rerolls after the initial reveal.
+- No repeated vendor within the same session.
+- User constraints remain enforced.
+- Fair Discovery integration.
+
+Avoid gambling-style wheels, slot machines, excessive confetti or childish visuals.
+
+### Explore Map
+
+Use a practical map/list interface.
+
+Requirements:
+
+- Clear filters.
+- Readable map markers.
+- Synchronized vendor list.
+- Location preview.
+- Expected selling schedule.
+- Directions.
+- Mobile map/list switching.
+- List fallback when the map is unavailable.
+
+Do not claim real-time tracking.
+
+### Vendor Profile
+
+Prioritize:
+
+- Vendor name.
+- Images.
+- Menu and prices.
+- Location.
+- Selling schedule.
+- Directions.
+- Sources and update dates.
+- Story Card.
+- Feedback.
+- Report issue.
+
+Do not bury essential purchasing information under long storytelling sections.
+
+### Local Stories
+
+Use editorial photography, expressive headings and comfortable reading widths.
+
+### Trust and Transparency
+
+Clearly distinguish observed information, vendor-confirmed information and unverified information.
+
+Do not create unsupported food safety certifications.
+
+### Admin Dashboard
+
+Use a restrained, efficient application layout.
+
+Use Inter typography.
+
+Prioritize data readability, navigation, tables, moderation, accessibility and operational efficiency.
+
+Do not apply unnecessary cultural decorations to administrative screens.
+
+---
+
+## 18. COMPONENT SYSTEM
+
+Standardize the following reusable components:
+
+- Header.
+- Mobile Navigation.
+- Footer.
+- Primary CTA.
+- Secondary CTA.
+- Text Link.
+- Section Heading.
+- Vendor Card.
+- Recommendation Card.
+- Story Card.
+- Filter Controls.
+- Preference Options.
+- Progress Indicator.
+- Surprise Reveal.
+- Map Marker.
+- Vendor Preview.
+- Price Display.
+- Information Notice.
+- Dialog.
+- Form Controls.
+- Loading State.
+- Empty State.
+- Error State.
+
+Use:
+
+- Shared design tokens.
+- Consistent typography.
+- Consistent alignment.
+- Consistent spacing.
+- One coherent icon library.
+- Meaningful default, hover, focus, selected, disabled and error states.
+
+Do not create unrelated visual styles for similar components.
+
+Do not use unnecessary pill-shaped controls.
+
+Do not create dead buttons or fake interactions.
+
+Where backend functionality is scheduled for a later phase, use truthful and clearly documented prototype behavior.
+
+---
+
+## 19. CONTENT AND INFORMATION HIERARCHY
+
+Review all user-facing copy.
+
+Remove unnecessary explanations and duplicate information.
+
+Use concise, natural Vietnamese.
+
+Separate:
+
+- Primary headlines.
+- Supporting copy.
+- Functional labels.
+- Metadata.
+- Mandatory notices.
+
+Do not make every line visually prominent.
+
+For example, the previously rejected text:
+
+“Ẩm thực đường phố · Quanh ĐH Ngoại thương CS II, TP.HCM”
+
+Must not appear as a long, visually dominant gold heading with decorative lines behind it.
+
+Use shorter contextual information at an appropriate visual level.
+
+Example:
+
+“Quanh FTU cơ sở II.”
+
+### Official tagline consistency
+
+Use the new official tagline:
+
+**Hỏi đâu cho xa, quán ngon sát "nhà"**
+
+Replace the previous tagline wherever it remains in active user-facing content, homepage metadata, brand configuration or current design documentation.
+
+Preserve historical records in the changelog and archived design references.
+
+Do not create alternative slogans or independently rewrite the approved tagline.
+
+The tagline update must not change the project's social mission or approved business requirements.
+
+Preserve the project meaning.
+
+Do not remove necessary transparency, safety or privacy information merely to simplify the design.
+
+---
+
+## 20. PRESERVE ALL V3.0 BUSINESS REQUIREMENTS
+
+This task is a visual redesign, not a business-logic redesign.
+
+Preserve:
+
+- Food Session.
+- Hard and soft preferences.
+- Maximum FIVE distinct vendor recommendations.
+- Fair Discovery.
+- Existing eligibility and matching rules.
+- Existing fairness calculations.
+- Surprise Me weighted selection.
+- Reroll restrictions.
+- Scheduled selling locations.
+- Vendor Profiles.
+- Story Cards.
+- Structured Feedback.
+- Issue Reporting.
+- Information Transparency.
+- Vendor consent.
+- Profile publication restrictions.
+- Food safety safeguards.
+- Privacy.
+- Security.
+- Approved route structure.
+- Existing working functionality.
+
+Do not silently modify algorithms.
+
+Do not relax user constraints.
+
+Do not introduce new business rules.
+
+Do not remove functional requirements because they complicate the design.
+
+Maintain all approved V3.0 specifications.
+
+---
+
+## 21. DEVELOPMENT ENVIRONMENT
+
+Continue using:
+
+APP_DATA_MODE=demo
+
+ENABLE_REAL_PILOT=false
+
+Do not require real Supabase credentials during this visual redesign.
+
+Use the centralized demo dataset.
+
+Do not create separate conflicting demo datasets.
+
+Do not fabricate real vendors.
+
+Do not fabricate testimonials.
+
+Do not fabricate social impact statistics.
+
+Do not expose secrets.
+
+Do not prematurely implement Phase 2–7 backend functionality.
+
+The absence of production data must not prevent Phase 1 visual design completion.
+
+---
+
+## 22. IMPLEMENTATION WORKFLOW
+
+Execute the following workflow.
+
+### STAGE A — Preserve and audit
+
+Inspect the current repository.
+
+Create a recoverable checkpoint or safe development branch where Git is available.
+
+Preserve working functionality.
+
+Complete the requirement consistency audit.
+
+Identify actual causes of the current visual defects.
+
+### STAGE B — Reference research
+
+Inspect the designated rendered websites and supplied visual references.
+
+Gather screenshot evidence where possible.
+
+Complete the design benchmark and reference-to-design matrix.
+
+Identify inaccessible references.
+
+### STAGE C — Design-to-Code preparation
+
+Inspect the supplied GÓC ĂN NGON illustration.
+
+Establish concrete layout targets.
+
+Validate typography.
+
+Inspect available photographs and brand assets.
+
+Document missing assets.
+
+Resolve or report conflicting specifications.
+
+Do not create another concept or generic moodboard.
+
+### STAGE D — High-fidelity homepage implementation
+
+Implement the redesigned homepage directly in the existing application.
+
+Produce a real browser-rendered preview.
+
+Use actual authorized visual assets.
+
+Remove developer-facing placeholder instructions.
+
+Preserve all existing functionality.
+
+Do not return only a design proposal or generated image.
+
+### STAGE E — First visual review
+
+Open the actual website in a browser.
+
+Compare:
+
+1. Previous rejected implementation.
+2. Latest GÓC ĂN NGON visual reference.
+3. Primary aesthetic benchmarks.
+4. New implementation.
+
+Identify specific deviations involving:
+
+- Typography.
+- Layout proportions.
+- Image treatment.
+- Spacing.
+- Alignment.
+- Color balance.
+- Visual hierarchy.
+- Navigation.
+- Component styling.
+- Decorative clutter.
+
+### STAGE F — Correction
+
+Correct identified deviations.
+
+Do not stop after the first rendered version.
+
+Do not treat successful compilation as visual completion.
+
+### STAGE G — Second visual review
+
+Render the corrected website again.
+
+Confirm that previous visual problems have actually been resolved.
+
+Update the traceability matrix.
+
+Perform additional corrections if significant problems remain.
+
+At least two actual visual review passes are required when browser access is available.
+
+### STAGE H — Homepage approval
+
+Deliver the working homepage preview and supporting evidence.
+
+Stop for explicit Product Owner approval before propagating the new visual system to all remaining screens.
+
+Do not move to Phase 2.
+
+---
+
+## 23. RESPONSIVE VISUAL QA
+
+Inspect actual browser-rendered interfaces at:
+
+- 360px.
+- 390px.
+- 768px.
+- 1024px.
+- 1280px.
+- 1440px.
+
+Capture at minimum:
+
+- Desktop initial viewport.
+- Desktop full-page screenshot.
+- Mobile initial viewport.
+- Mobile full-page screenshot.
+
+Verify:
+
+- No horizontal overflow.
+- No text clipping.
+- No incorrect line breaks.
+- No broken Vietnamese characters.
+- No unexpected font fallback.
+- No distorted logos.
+- No stretched images.
+- No overlapping controls.
+- No decorative elements intersecting text.
+- No unreadably small typography.
+- No inconsistent spacing.
+- No meaningless empty areas.
+- Clear CTA hierarchy.
+- Appropriate image cropping.
+- Accessible navigation.
+- Consistent visual identity.
+- Correct rendering and balanced line wrapping of the new official tagline.
+- No outdated tagline in active user-facing content.
+
+Inspect the actual output.
+
+Do not rely solely on source-code inspection.
+
+If browser rendering is unavailable, report the limitation.
+
+Do not claim that visual QA passed without seeing the rendered result.
+
+---
+
+## 24. ACCESSIBILITY & PERFORMANCE
+
+Maintain:
+
+- Semantic HTML.
+- Keyboard navigation.
+- Visible focus states.
+- Accessible form labels.
+- Meaningful image alt text.
+- Sufficient color contrast.
+- Appropriate touch targets.
+- Accessible dialogs.
+- Reduced-motion support.
+- Clear loading and error states.
+
+Optimize image sizes.
+
+Avoid unnecessary libraries and excessive animation.
+
+Do not introduce scroll hijacking, long loading animations or heavy parallax effects.
+
+Do not sacrifice usability for visual spectacle.
+
+---
+
+## 25. TECHNICAL QA
+
+Run applicable existing project checks:
+
+- Build.
+- Lint.
+- Type checking.
+- Unit tests.
+- Reference tests.
+- Integration tests.
+- Source Pack validation.
+- Relevant browser tests.
+
+Report every check as:
+
+- PASS.
+- FAIL.
+- NOT RUN.
+
+Provide actual evidence.
+
+Explain failures and unexecuted tests.
+
+Never fabricate test results.
+
+Check for regressions in existing functionality.
+
+A successful build does not mean the website meets the visual quality standard.
+
+---
+
+## 26. VISUAL QUALITY ACCEPTANCE RUBRIC
+
+Evaluate the redesigned website using:
+
+| Criterion | Weight |
+|---|---:|
+| Typography and readability | 25% |
+| Composition and visual hierarchy | 20% |
+| Visual cleanliness and restraint | 20% |
+| Cultural identity and imagery | 15% |
+| Functional usability | 10% |
+| Responsive design and accessibility | 10% |
+
+Target: at least 90/100 through explicit human visual evaluation.
+
+Do not self-certify the aesthetic score.
+
+Do not invent numerical similarity percentages.
+
+Provide screenshot evidence for each criterion.
+
+The following are automatic visual rejection conditions:
+
+- A large technical placeholder in the hero.
+- Broken typography.
+- Unreadably small functional text.
+- Incorrect or outdated official tagline.
+- Unapproved permanent font substitution.
+- Unnecessary decorations intersecting text.
+- Major layout imbalance.
+- Unapproved concept changes.
+- Missing essential user actions.
+- Significant responsive defects.
+- Functional regressions.
+- Misleading demo or vendor information.
+
+The presence of an automatic rejection condition prevents final approval regardless of the aggregate score.
+
+---
+
+## 27. DOCUMENTATION & CONSISTENCY CONTROL
+
+Create or update:
+
+- docs/ART_DIRECTION.md
+- docs/DESIGN_SYSTEM.md
+- docs/DESIGN_BENCHMARK.md
+- docs/DESIGN_TRANSLATION_MATRIX.md
+- docs/DESIGN_REQUIREMENT_TRACEABILITY.md
+- docs/VISUAL_IDENTITY_LOCK.md
+- docs/ASSET_REGISTRY.md
+- docs/SITEMAP.md
+- docs/SCREEN_SPECIFICATIONS.md
+- docs/COMPONENT_LIBRARY.md
+- docs/VISUAL_QA.md
+- docs/DECISIONS.md
+- CHANGELOG.md
+
+Record the updated official tagline:
+
+**Hỏi đâu cho xa, quán ngon sát "nhà"**
+
+Avoid unnecessary duplication.
+
+Resolve conflicting older visual instructions explicitly.
+
+Do not mark proposed changes as approved without human approval.
+
+Preserve the original Source Pack business requirements.
+
+Update documentation to reflect the actual implementation, not hypothetical future functionality.
+
+---
+
+## 28. FINAL APPROVAL GATES
+
+### GATE 1 — HOMEPAGE VISUAL APPROVAL
+
+Deliver:
+
+- A working homepage preview.
+- Actual desktop screenshots.
+- Actual mobile screenshots.
+- Before-and-after comparison.
+- Reference evidence.
+- Actual typography verification.
+- Design requirement traceability.
+- Remaining visual problems.
+- Missing or temporary assets.
+- Actual technical test results.
+
+Stop for explicit Product Owner approval.
+
+Do not automatically apply unapproved visual decisions across the website.
+
+### GATE 2 — COMPLETE PHASE 1 DESIGN LOCK
+
+After explicit homepage approval:
+
+- Apply the approved design language to all remaining Phase 1 screens.
+- Verify all shared components.
+- Complete responsive visual QA.
+- Review all previous requirements.
+- Resolve remaining design defects.
+- Obtain final Product Owner approval.
+
+Then create:
+
+- docs/DESIGN_APPROVAL.md
+- references/design/approved/
+
+Record the approved version or Git commit.
+
+Lock the approved:
+
+- Concept.
+- Official tagline.
+- Color system.
+- Typography.
+- Logo.
+- Image direction.
+- Layout system.
+- Navigation.
+- Component styling.
+- Spacing.
+- Interaction principles.
+
+Future phases must preserve this visual baseline.
+
+Major aesthetic changes require explicit approval.
+
+Necessary functional, accessibility and responsive corrections must be documented.
+
+Do not proceed to Phase 2 before Gate 2 is approved.
+
+---
+
+## 29. REQUIRED FINAL HANDOFF
+
+Respond with a concise, evidence-based implementation report containing:
+
+1. Previous requirements reviewed.
+2. Important requirements previously overlooked.
+3. Conflicting instructions identified.
+4. Reference websites actually inspected.
+5. Specific visual patterns applied.
+6. Typography verification results.
+7. Visual elements removed.
+8. Actual redesigned homepage preview.
+9. Desktop and mobile screenshots.
+10. Before-and-after comparison.
+11. Files created or modified.
+12. Actual technical and visual QA results.
+13. Missing assets and remaining blockers.
+14. Items requiring human visual approval.
+
+Do not deliver an excessively long conceptual report instead of the website.
+
+The primary deliverable is the working visual implementation.
+
+---
+
+## 30. FINAL EXECUTION COMMAND
+
+START NOW.
+
+The previous interface is visually rejected.
+
+Do not continue with another generic template.
+
+Do not propose another design concept.
+
+Do not respond only with research, planning, documentation or theoretical design recommendations.
+
+First review all established project requirements and approved design decisions.
+
+Then directly inspect the supplied visual references and available rendered websites.
+
+Use the latest GÓC ĂN NGON illustration as the intended visual implementation target.
+
+Implement the redesigned homepage using:
+
+- Contemporary Saigon Cultural Editorial.
+- Official tagline: Hỏi đâu cho xa, quán ngon sát "nhà".
+- Starife display typography, subject to validation.
+- Inter Sans-serif functional typography.
+- The proposed V3.1 preview palette.
+- Authentic street-food imagery.
+- Clean editorial composition.
+- Readable text sizes.
+- Intentional whitespace.
+- Professional navigation.
+- Restrained component styling.
+- No unnecessary decoration.
+
+Replace the current developer-facing image placeholder with appropriate permitted preview imagery wherever available.
+
+Correct the entire visual presentation rather than merely adjusting individual cosmetic properties.
+
+Inspect the actual rendered website.
+
+Compare it with the reference design.
+
+Correct visible discrepancies.
+
+Render and inspect it again.
+
+Preserve every approved V3.0 business requirement.
+
+Do not proceed to Phase 2.
+
+Stop after delivering a working high-fidelity homepage preview for Gate 1 human approval.
+
+Respond in Vietnamese, retaining English technical terminology where appropriate.
+
+The final standard is:
+
+**Cultural identity without artificial nostalgia.**
+
+**Expressive typography without unreadable text.**
+
+**Visual richness without unnecessary decoration.**
+
+**Professional design without generic AI aesthetics.**
+
+**Functional precision without sacrificing emotional experience.**

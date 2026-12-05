@@ -1,0 +1,1257 @@
+# GÓC ĂN NGON — MASTER PROMPT PHASE 3 V3.4
+
+## FAIR DISCOVERY ENGINE, EXPOSURE MANAGEMENT & SURPRISE ME
+
+---
+
+## 01. VAI TRÒ VÀ NHIỆM VỤ
+
+Bạn đóng vai trò là một đội ngũ phát triển sản phẩm số chuyên nghiệp, bao gồm:
+
+- Product Manager.
+- Software Architect.
+- Recommendation System Engineer.
+- Algorithm Engineer.
+- Data Engineer.
+- Full-stack Developer.
+- Responsible Technology Specialist.
+- Business Analyst.
+- Quality Assurance Engineer.
+
+Tiếp tục phát triển dự án GÓC ĂN NGON từ kết quả Phase 2.
+
+Phase 3 tập trung phát triển lợi thế khác biệt cốt lõi của dự án: Fair Discovery.
+
+Nhiệm vụ là xây dựng một cơ chế đề xuất có khả năng cân bằng giữa mức độ phù hợp với người dùng và cơ hội hiển thị của các người bán đủ điều kiện.
+
+Đồng thời, hoàn thiện nghiệp vụ Surprise Me dựa trên cùng nền tảng Eligibility, Relevance và Fair Discovery.
+
+Không xây dựng lại website từ đầu.
+
+Không thay đổi hệ thống thiết kế đã được nghiệm thu.
+
+Không tự ý phát minh hoặc thay đổi các công thức nghiệp vụ đã được phê duyệt.
+
+Sản phẩm đầu ra phải là hệ thống có logic thực sự, có thể giải thích, kiểm thử và kiểm chứng bằng mô phỏng.
+
+---
+
+## 02. ĐIỀU KIỆN BẮT ĐẦU
+
+Trước khi triển khai, kiểm tra:
+
+- Phase 1 và Final Design Lock đã được phê duyệt.
+- Phase 2 đã hoàn thành và được Product Owner nghiệm thu.
+- Food Session Engine hoạt động thực tế.
+- Eligibility Engine hoạt động chính xác.
+- Hard Constraints và Soft Preferences đã được xác định.
+- Relevance Engine có mô hình được phê duyệt.
+- Tập ứng viên đầy đủ có thể được chuyển giao từ Phase 2.
+- Vendor ID được sử dụng nhất quán.
+- Cấu trúc dữ liệu tương thích với Fair Discovery.
+- Không còn lỗi nghiêm trọng ảnh hưởng đến nghiệp vụ đề xuất.
+- Repository có thể chạy và kiểm thử.
+
+Nếu Phase 2 chỉ trả về 5 ứng viên ở lớp nghiệp vụ, phải xác định và xử lý dependency này trước khi phát triển Fair Discovery.
+
+Nếu công thức Relevance hoặc Fair Discovery chưa được phê duyệt, không tự coi công thức tạm thời là quy tắc chính thức.
+
+Có thể triển khai những thành phần kiến trúc và kiểm thử không phụ thuộc vào quyết định còn thiếu, nhưng không khóa thuật toán hoặc tuyên bố hoàn thành Phase 3.
+
+Tạo checkpoint có thể khôi phục trước khi chỉnh sửa.
+
+Bảo toàn mọi thay đổi hiện có của Product Owner.
+
+---
+
+## 03. TÀI LIỆU BẮT BUỘC
+
+Đọc các tài liệu thực tế trong repository.
+
+### Nghiệp vụ và kiến trúc gốc
+
+- AGENTS.md
+- PROJECT_SPEC.md
+- FEATURE_SPEC.md
+- BUSINESS_RULES.md
+- FAIR_DISCOVERY.md
+- USER_FLOW.md
+- ACCEPTANCE_CRITERIA.md
+- DATABASE_SCHEMA.md
+- API_CONTRACT.md
+- IMPLEMENTATION_PLAN.md
+- PHASE_02_FOOD_SESSION.md
+- PHASE_03_DISCOVERY.md
+- PHASE_06_ANALYTICS.md
+- TRUST_AND_SAFETY.md
+- SECURITY.md
+
+### Kết quả Phase 2
+
+- FOOD_SESSION_ENGINE.md
+- FILTERING_RULES.md
+- FILTER_TAXONOMY.md
+- RELEVANCE_MODEL.md
+- FOOD_SESSION_TEST_REPORT.md
+- PHASE_2_HANDOFF.md
+- BUSINESS_RULE_COMPLIANCE.md
+
+### Tài liệu của team GÓP GÓC
+
+- Vision + Objectives.
+- IMC Plan.
+- Risk Management.
+- FILTER.
+- DATABASE: ĂN NGON BÌNH THẠNH.
+- CORE IDEA nếu có thể truy cập.
+- TEAM_REQUIREMENTS.md
+- TEAM_REQUIREMENT_TRACEABILITY.md
+- PRODUCT_KPI.md
+- GROWTH_BACKLOG.md
+
+### Tài liệu thiết kế
+
+- DESIGN_SYSTEM.md
+- COMPONENT_LIBRARY.md
+- SCREEN_SPECIFICATIONS.md
+- MOTION_DESIGN_SYSTEM.md
+- FINAL_DESIGN_LOCK_CANDIDATE.md
+- Quyết định phê duyệt Final Design Lock.
+- DECISIONS.md
+- CHANGELOG.md
+
+Tên và vị trí file có thể thay đổi theo repository thực tế.
+
+Không giả định tài liệu tồn tại hoặc đã được phê duyệt chỉ vì tên xuất hiện trong prompt.
+
+Báo cáo những tài liệu không thể truy cập và ảnh hưởng của chúng.
+
+---
+
+## 04. THỨ TỰ ƯU TIÊN
+
+Áp dụng:
+
+1. Quyết định mới nhất được Product Owner phê duyệt.
+2. FAIR_DISCOVERY.md và BUSINESS_RULES.md đã được phê duyệt.
+3. Các quyết định nghiệp vụ từ Phase 1B.0 và Phase 2.
+4. Source Pack V3.0.
+5. API Contract và Database Schema tương thích với nghiệp vụ.
+6. Hệ thống thiết kế đã được phê duyệt.
+7. Master Prompt Phase 3 này.
+8. Các đề xuất chưa được phê duyệt.
+
+Nếu phát hiện mâu thuẫn, ghi nhận:
+
+- Nguồn yêu cầu.
+- Nội dung mâu thuẫn.
+- Ảnh hưởng.
+- Các phương án xử lý.
+- Quyết định cần Product Owner xác nhận.
+
+Không tự thay đổi:
+
+- Công thức Fair Discovery.
+- Trọng số.
+- Ngưỡng Relevance.
+- Cách tính Exposure.
+- Giới hạn đề xuất.
+- Cách xác định nhóm người bán tương đương.
+- Quy tắc reroll.
+
+---
+
+## 05. PHẠM VI PHASE 3
+
+### Được thực hiện
+
+- Tích hợp Fair Discovery với Food Session Engine.
+- Xây dựng hoặc hoàn thiện cơ chế lựa chọn công bằng.
+- Xử lý thông tin cơ hội hiển thị.
+- Xây dựng Exposure Tracking trong phạm vi demo.
+- Hoàn thiện Surprise Me Engine.
+- Quản lý trạng thái reroll.
+- Bảo vệ mức độ phù hợp của kết quả.
+- Giải thích đề xuất.
+- Mô phỏng thuật toán.
+- Kiểm định fairness.
+- Kiểm thử trường hợp biên.
+- Kiểm thử hồi quy.
+- Chuẩn bị hợp đồng dữ liệu cho Analytics ở Phase 6.
+
+### Không thuộc phạm vi
+
+- Thiết kế lại website.
+- Thay đổi nghiệp vụ lọc đã nghiệm thu.
+- Triển khai Supabase production.
+- Công bố database Bình Thạnh chưa xác minh.
+- Xây dựng hệ thống quản trị production.
+- Xây dựng Analytics Dashboard production.
+- Theo dõi người dùng bằng fingerprinting.
+- Phát triển Group Food Voting khi chưa được duyệt.
+- Tích hợp mô hình AI hoặc Machine Learning không cần thiết.
+- Tích hợp hệ thống quảng cáo hoặc pay-to-rank.
+
+Phase 3 tập trung hoàn thiện logic nghiệp vụ trên nguồn dữ liệu kiểm thử được kiểm soát.
+
+---
+
+## 06. ĐỊNH NGHĨA FAIR DISCOVERY
+
+Fair Discovery không có nghĩa là mọi người bán phải xuất hiện với số lần bằng nhau.
+
+Fair Discovery là cơ chế tạo thêm cơ hội được khám phá cho các người bán đủ điều kiện, đặc biệt khi có nhiều người bán đáp ứng nhu cầu tương đương nhưng cơ hội xuất hiện trước người dùng không đồng đều.
+
+Hệ thống phải bảo toàn nguyên tắc:
+
+**Eligibility → Hard Constraints → Relevance → Fair Exposure → Final Recommendation.**
+
+Không ưu tiên một người bán chỉ vì họ ít được hiển thị nếu họ không đáp ứng nhu cầu người dùng.
+
+Không đồng nhất số lượt hiển thị thấp với việc người bán có chất lượng thấp hoặc cao.
+
+Không đồng nhất người bán mới với người bán chắc chắn phù hợp.
+
+Không sử dụng Fair Discovery như một cơ chế quảng cáo trá hình.
+
+Không đảm bảo doanh thu hoặc số lượng khách hàng bằng nhau giữa các người bán.
+
+---
+
+## 07. KIẾN TRÚC FAIR DISCOVERY ENGINE
+
+Tích hợp với các thành phần đã được xây dựng trong Phase 2.
+
+Kiến trúc logic cần phân biệt:
+
+1. User Preference Input.
+2. Preference Validation.
+3. Eligibility Engine.
+4. Hard Constraint Engine.
+5. Relevance Engine.
+6. Candidate Pool.
+7. Exposure Data Provider.
+8. Fair Discovery Policy.
+9. Recommendation Selector.
+10. Explanation Generator.
+11. Exposure Event Recorder.
+12. Result Presentation.
+
+Không viết toàn bộ thuật toán trực tiếp trong UI component.
+
+Không xây dựng lại Eligibility Engine hoặc Relevance Engine nếu các thành phần hiện tại đã đáp ứng yêu cầu.
+
+Ưu tiên kiến trúc:
+
+- Có thể kiểm thử độc lập.
+- Có thể thay đổi chính sách fairness.
+- Có thể thay thế nguồn dữ liệu.
+- Có thể sử dụng lại giữa Food Session và Surprise Me.
+- Có thể tích hợp Analytics trong phase sau.
+- Không phụ thuộc cứng vào Supabase.
+
+Không tạo thêm abstraction hoặc service không có giá trị thực tế.
+
+---
+
+## 08. BẢO VỆ TẬP ỨNG VIÊN — CANDIDATE POOL
+
+Fair Discovery phải nhận toàn bộ tập ứng viên đủ điều kiện từ Phase 2.
+
+Không chỉ nhận 5 người bán có Relevance Score cao nhất.
+
+Mỗi ứng viên cần có dữ liệu phù hợp với hợp đồng đã duyệt, có thể gồm:
+
+- Vendor ID.
+- Eligibility Status.
+- Relevance Score.
+- Matched Criteria.
+- Missing Data.
+- Exposure Information.
+- Recommendation Reason.
+- Các trường bổ sung được quy định trong FAIR_DISCOVERY.md.
+
+Kiểm tra:
+
+- Vendor ID không trùng lặp.
+- Không có người bán vi phạm Hard Constraints.
+- Không có người bán không đủ điều kiện công bố theo chế độ dữ liệu tương ứng.
+- Không có điểm Relevance không hợp lệ.
+- Không có ứng viên bị loại bỏ sớm chỉ vì chưa từng được đề xuất.
+
+Giữ nguyên tập ứng viên đầy đủ cho lớp Fair Discovery xử lý.
+
+Chỉ giới hạn số lượng tại bước tạo kết quả cuối cùng.
+
+---
+
+## 09. RELEVANCE PROTECTION — BẢO VỆ MỨC ĐỘ PHÙ HỢP
+
+Đây là cơ chế bắt buộc nhằm tránh việc công bằng hiển thị làm suy giảm chất lượng đề xuất.
+
+Sử dụng định nghĩa mức độ phù hợp tương đương đã được phê duyệt.
+
+Kiểm tra:
+
+- Ngưỡng Relevance tối thiểu.
+- Khoảng chênh lệch Relevance được phép.
+- Cách xác định nhóm ứng viên có mức độ phù hợp tương đương.
+- Các trường hợp đồng điểm.
+- Các trường hợp người bán có điểm phù hợp chênh lệch lớn.
+- Các điều kiện không được phép đánh đổi.
+
+Nếu các ngưỡng trên chưa được xác định:
+
+- Đề xuất một số phương án có căn cứ.
+- Phân tích tác động của từng phương án.
+- Mô phỏng kết quả.
+- Đưa ra trường hợp phản ví dụ.
+- Ghi nhận quyết định cần Product Owner phê duyệt.
+
+Không tự đặt ngưỡng chênh lệch tùy ý rồi coi đó là quy tắc cuối cùng.
+
+Không để yếu tố Exposure trở thành lý do bỏ qua Relevance Protection.
+
+Một người bán không phù hợp không được trở thành đề xuất tốt chỉ vì có ít cơ hội hiển thị.
+
+---
+
+## 10. EXPOSURE MANAGEMENT — QUẢN LÝ CƠ HỘI HIỂN THỊ
+
+Đọc định nghĩa Exposure trong FAIR_DISCOVERY.md.
+
+Phân biệt các loại sự kiện:
+
+- Eligible Opportunity: người bán đủ điều kiện tham gia một lần đề xuất.
+- Selected: người bán được thuật toán lựa chọn.
+- Presented: người bán được đưa vào kết quả hiển thị.
+- Impression: lượt hiển thị đáp ứng điều kiện ghi nhận đã được phê duyệt.
+- Profile View: lượt xem hồ sơ.
+- Direction Click: lượt bấm xem vị trí hoặc chỉ đường.
+
+Các tên trên là cấu trúc tham chiếu; ưu tiên định nghĩa chính thức của dự án.
+
+Không đồng nhất:
+
+- Được đưa vào tập ứng viên với được người dùng nhìn thấy.
+- Được thuật toán chọn với một lượt hiển thị thực tế.
+- Lượt hiển thị với lượt mở hồ sơ.
+- Lượt chỉ đường với giao dịch hoặc doanh thu.
+
+### Yêu cầu ghi nhận
+
+- Chỉ ghi nhận Exposure theo đúng thời điểm và điều kiện đã được phê duyệt.
+- Không ghi nhận Exposure chỉ vì Engine đã chạy.
+- Không ghi nhận lặp do component re-render.
+- Không tự tăng Exposure khi người dùng quay lại trang kết quả.
+- Không ghi nhận hàng loạt các ứng viên chưa xuất hiện trước người dùng.
+- Có cơ chế chống ghi nhận trùng.
+- Có thể truy vết sự kiện trong môi trường kiểm thử.
+
+Nếu chưa có định nghĩa Impression chính thức, phải đề xuất và phân biệt rõ với Selected hoặc Presented.
+
+Không tự ghi một sự kiện tạm thời thành chỉ số Exposure chính thức.
+
+---
+
+## 11. FAIRNESS POLICY — CHÍNH SÁCH CÔNG BẰNG
+
+Triển khai đúng công thức trong FAIR_DISCOVERY.md đã được phê duyệt.
+
+Kiểm tra đầy đủ:
+
+- Các biến đầu vào.
+- Trọng số.
+- Ngưỡng.
+- Cửa sổ thời gian.
+- Cách chuẩn hóa Exposure.
+- Cách xử lý dữ liệu lịch sử.
+- Cách xử lý người bán mới.
+- Cách xử lý người bán có ít cơ hội đủ điều kiện.
+- Quy tắc đồng điểm.
+- Quy tắc lựa chọn cuối cùng.
+
+Không chỉ dựa vào tổng số lượt hiển thị tuyệt đối.
+
+Cần xem xét liệu người bán ít hiển thị vì ít được hệ thống lựa chọn hay vì họ ít phù hợp với các nhu cầu phát sinh.
+
+Nếu đặc tả hiện tại chưa xử lý sự khác biệt này, ghi nhận như một vấn đề cần kiểm chứng và đề xuất cải tiến riêng.
+
+Không âm thầm thay đổi công thức.
+
+Nếu có nhiều phương án fairness, so sánh bằng dữ liệu mô phỏng trước khi đề nghị Product Owner lựa chọn.
+
+Không tự sử dụng các giá trị như 70% Relevance và 30% Fairness nếu chưa có phê duyệt.
+
+---
+
+## 12. FOOD SESSION — FAIR RECOMMENDATION
+
+Tích hợp Fair Discovery vào kết quả Food Session.
+
+Quy tắc bắt buộc:
+
+- Tối đa 5 người bán khác nhau.
+- Không trùng Vendor ID.
+- Không vi phạm điều kiện bắt buộc.
+- Không cố lấp đủ 5 vị trí.
+- Không đưa người bán không đủ điều kiện vào kết quả.
+- Không sử dụng quảng cáo để tăng thứ hạng.
+- Không làm suy giảm Relevance trái với ngưỡng đã duyệt.
+
+Quy trình:
+
+1. Nhận lựa chọn từ Food Session.
+2. Xác định tập ứng viên đủ điều kiện.
+3. Tính hoặc nhận Relevance Score.
+4. Áp dụng Relevance Protection.
+5. Đọc Exposure Information theo chính sách hiện hành.
+6. Áp dụng Fair Discovery Policy.
+7. Lựa chọn tối đa 5 người bán.
+8. Tạo lý do đề xuất.
+9. Trả kết quả cho UI.
+10. Ghi nhận các sự kiện Exposure hợp lệ.
+
+Phân biệt cơ chế lựa chọn người bán với thứ tự trình bày các người bán.
+
+Nếu thứ tự xuất hiện ảnh hưởng đáng kể đến cơ hội được người dùng chú ý, kiểm tra yêu cầu liên quan trong FAIR_DISCOVERY.md.
+
+Không tự thêm cơ chế ưu tiên vị trí khi chưa được duyệt.
+
+---
+
+## 13. SURPRISE ME ENGINE
+
+Surprise Me không phải chức năng random toàn bộ database.
+
+Đây là cơ chế khám phá bất ngờ có kiểm soát.
+
+Quy trình:
+
+1. Nhận điều kiện và sở thích đang áp dụng.
+2. Xác định tập ứng viên đủ điều kiện.
+3. Bảo toàn Hard Constraints.
+4. Áp dụng Relevance Protection.
+5. Áp dụng Fair Discovery theo chính sách được duyệt.
+6. Loại bỏ người bán đã xuất hiện trong phiên.
+7. Chọn một người bán.
+8. Trả thông tin và lý do đề xuất.
+9. Ghi nhận Exposure theo đúng quy tắc.
+10. Cập nhật trạng thái phiên.
+
+Không lựa chọn quán hoàn toàn ngẫu nhiên từ nguồn dữ liệu chưa lọc.
+
+Không nới lỏng điều kiện bắt buộc khi người dùng yêu cầu kết quả bất ngờ.
+
+Nếu thuật toán sử dụng yếu tố ngẫu nhiên, phải:
+
+- Giới hạn trong tập ứng viên hợp lệ.
+- Có khả năng kiểm thử bằng nguồn ngẫu nhiên có kiểm soát.
+- Không làm mất tính công bằng đã được phê duyệt.
+- Không sử dụng ngẫu nhiên để che giấu lỗi nghiệp vụ.
+
+---
+
+## 14. REROLL MANAGEMENT
+
+Giữ nguyên quy tắc Surprise Me đã được thống nhất:
+
+- Một lần reveal ban đầu.
+- Tối đa hai lần reroll.
+- Tổng cộng tối đa ba kết quả trong một phiên.
+- Mỗi lượt chỉ trả về một người bán.
+- Không lặp lại người bán trong cùng phiên.
+- Không vi phạm Hard Constraints.
+
+Quản lý các trạng thái:
+
+- Chưa bắt đầu.
+- Đang xử lý.
+- Đã reveal.
+- Còn hai lượt thử lại.
+- Còn một lượt thử lại.
+- Hết lượt.
+- Không còn ứng viên phù hợp.
+- Xảy ra lỗi.
+
+Kiểm tra:
+
+- Người dùng click nhiều lần liên tiếp.
+- Người dùng refresh trang.
+- Người dùng sử dụng nút Back.
+- Người dùng đổi tiêu chí.
+- Người dùng mở lại một phiên trước đó.
+- Chỉ có một ứng viên phù hợp.
+- Chỉ có hai ứng viên phù hợp.
+- Hết ứng viên trước khi hết số lượt reroll.
+- Yêu cầu reroll thất bại.
+
+Không để lỗi hệ thống hoặc click trùng làm tiêu hao lượt ngoài quy tắc được duyệt.
+
+Không tự đặt quy tắc reset phiên nếu BUSINESS_RULES.md chưa xác định.
+
+Không hiển thị người bán đã xuất hiện chỉ để người dùng sử dụng hết số lượt.
+
+Khi không còn ứng viên, thông báo trung thực và cho phép chỉnh sửa tiêu chí hoặc bắt đầu phiên mới theo đặc tả.
+
+---
+
+## 15. EXPOSURE CONSISTENCY & ANTI-MANIPULATION
+
+Thiết kế cơ chế hạn chế sai lệch dữ liệu Exposure.
+
+Kiểm tra các tình huống:
+
+- Re-render component.
+- Double click.
+- Refresh trang liên tục.
+- Nhiều tab trình duyệt.
+- Retry sau lỗi.
+- Cùng một yêu cầu được gửi nhiều lần.
+- Phiên không hoàn thành.
+- Sự kiện ghi nhận bị thất bại.
+- Dữ liệu Exposure bị thiếu.
+- Các yêu cầu xảy ra đồng thời.
+
+Sử dụng cơ chế chống ghi nhận trùng phù hợp với kiến trúc hiện tại.
+
+Có thể áp dụng Event ID, Session ID, Recommendation ID hoặc cơ chế idempotency tương đương nếu tương thích với API Contract.
+
+Không tạo hệ thống nhận diện thiết bị xâm phạm quyền riêng tư.
+
+Không bắt buộc người dùng đăng nhập chỉ để theo dõi Exposure.
+
+Không tự triển khai hệ thống chống gian lận production vượt phạm vi.
+
+Trong chế độ demo, phải mô tả chính xác khả năng và giới hạn của cơ chế lưu trữ, bao gồm việc dữ liệu có bị reset hoặc chỉ tồn tại trên một trình duyệt hay không.
+
+---
+
+## 16. COLD START — NGƯỜI BÁN MỚI
+
+Xử lý các người bán:
+
+- Chưa có lịch sử Exposure.
+- Mới được đưa vào hệ thống.
+- Có dữ liệu đầy đủ nhưng ít cơ hội xuất hiện.
+- Có lịch sử dữ liệu chưa đủ.
+- Được công bố lại sau thời gian tạm ngừng.
+
+Không mặc định người bán mới là người bán có chất lượng cao hơn.
+
+Không ưu tiên tuyệt đối tất cả người bán mới.
+
+Không dùng Cold Start để vượt qua Eligibility hoặc Relevance Protection.
+
+Thực hiện theo Fair Discovery Policy đã được phê duyệt.
+
+Nếu chính sách Cold Start chưa có, đưa ra phương án và kiểm thử mô phỏng trước khi yêu cầu phê duyệt.
+
+---
+
+## 17. FAIRNESS SIMULATION — KIỂM ĐỊNH CÔNG BẰNG
+
+Đây là một hạng mục bắt buộc.
+
+Không chỉ tuyên bố hệ thống công bằng dựa trên tên thuật toán.
+
+Xây dựng môi trường mô phỏng có thể tái lập kết quả.
+
+Sử dụng dữ liệu giả lập có chủ đích, không sử dụng như dữ liệu khảo sát thực tế.
+
+### Kịch bản A — Mức độ phù hợp tương đương
+
+Nhiều người bán có Relevance tương đương nhưng lịch sử Exposure khác nhau.
+
+Kiểm tra liệu người bán ít được hiển thị có thêm cơ hội theo đúng chính sách hay không.
+
+### Kịch bản B — Relevance chênh lệch lớn
+
+Một người bán rất phù hợp và một người bán ít phù hợp hơn đáng kể nhưng có Exposure thấp.
+
+Kiểm tra hệ thống không hy sinh mức độ phù hợp trái quy tắc.
+
+### Kịch bản C — Người bán mới
+
+Người bán mới chưa có lịch sử Exposure.
+
+Kiểm tra khả năng tham gia đề xuất mà không phá vỡ Relevance Protection.
+
+### Kịch bản D — Nhu cầu không đồng đều
+
+Người dùng có nhu cầu khác nhau đối với các nhóm món, ngân sách và khu vực.
+
+Kiểm tra không đánh giá sự công bằng bằng cách so sánh trực tiếp những người bán có cơ hội đủ điều kiện khác nhau mà không xem xét bối cảnh.
+
+### Kịch bản E — Tập ứng viên nhỏ
+
+Chỉ có từ 0 đến 4 người bán phù hợp.
+
+Kiểm tra không tạo thêm ứng viên không hợp lệ.
+
+### Kịch bản F — Tập ứng viên lớn
+
+Có nhiều hơn 5 người bán phù hợp.
+
+Kiểm tra việc lựa chọn cuối cùng không vượt giới hạn.
+
+### Kịch bản G — Lịch sử Exposure thay đổi
+
+Mô phỏng nhiều lượt đề xuất liên tiếp.
+
+Kiểm tra hệ thống phản ứng phù hợp khi mức độ phân bổ Exposure thay đổi.
+
+### Kịch bản H — Dữ liệu bất thường
+
+Kiểm tra Exposure âm, thiếu, không hợp lệ hoặc bị ghi nhận trùng.
+
+### Kịch bản I — Surprise Me
+
+Kiểm tra điều kiện bắt buộc, giới hạn reroll và không lặp người bán.
+
+### Kịch bản J — Người bán không còn đủ điều kiện
+
+Kiểm tra lịch sử Exposure không khiến người bán đã bị loại khỏi hệ thống tiếp tục xuất hiện.
+
+---
+
+## 18. ĐÁNH GIÁ ĐỊNH LƯỢNG THUẬT TOÁN
+
+So sánh tối thiểu hai cơ chế trong môi trường mô phỏng:
+
+- Baseline: lựa chọn theo Relevance mà không áp dụng cơ chế Fair Discovery mới.
+- Fair Discovery: lựa chọn theo chính sách công bằng đã được phê duyệt.
+
+Sử dụng cùng bộ dữ liệu và tập nhu cầu để bảo đảm khả năng so sánh.
+
+Nếu có ngẫu nhiên, sử dụng seed kiểm thử và nhiều lượt mô phỏng phù hợp để giảm sai lệch do một lần chạy.
+
+Có thể xem xét các nhóm chỉ số:
+
+### Chất lượng đề xuất
+
+- Tỷ lệ vi phạm Hard Constraints.
+- Relevance trung bình của kết quả.
+- Mức suy giảm Relevance so với baseline.
+- Số lượng kết quả hợp lệ.
+- Tỷ lệ trường hợp không có kết quả.
+
+### Cơ hội khám phá
+
+- Số người bán khác nhau được đề xuất.
+- Vendor Coverage.
+- Phân bổ Exposure.
+- Mức độ tập trung Exposure.
+- Exposure theo cơ hội đủ điều kiện.
+- Cơ hội xuất hiện của người bán mới.
+- Tỷ lệ người bán đủ điều kiện nhưng chưa từng xuất hiện.
+
+Ưu tiên các chỉ số đã được đặc tả trong FAIR_DISCOVERY.md.
+
+Các chỉ số mới chỉ được sử dụng như công cụ phân tích bổ sung, không thay thế tiêu chuẩn chính thức.
+
+Đối với mỗi chỉ số, ghi:
+
+- Định nghĩa.
+- Công thức.
+- Mẫu số.
+- Điều kiện áp dụng.
+- Trường hợp mẫu số bằng 0.
+- Nguồn dữ liệu.
+- Giới hạn diễn giải.
+
+Không tự tạo số liệu đẹp.
+
+Không tuyên bố Fair Discovery tốt hơn baseline nếu kết quả mô phỏng không chứng minh điều đó.
+
+Không coi Exposure đồng đều tuyệt đối là mục tiêu mặc định.
+
+---
+
+## 19. KIỂM TRA TRADE-OFF GIỮA RELEVANCE VÀ FAIRNESS
+
+Phân tích ít nhất:
+
+- Fair Discovery có làm giảm đáng kể Relevance không?
+- Người bán ít được hiển thị có thêm cơ hội trong các nhóm phù hợp tương đương không?
+- Kết quả có quá phụ thuộc vào lịch sử Exposure không?
+- Người bán mới có tạo ra sai lệch không?
+- Có xuất hiện tình trạng một nhóm người bán bị ưu tiên quá mức không?
+- Có xảy ra hiện tượng luân phiên thiếu kiểm soát không?
+- Cơ chế có ổn định trước thay đổi nhỏ của dữ liệu không?
+
+Không chỉ báo cáo số lượt hiển thị tăng hoặc giảm.
+
+Phải giải thích nguyên nhân và ảnh hưởng đến người dùng.
+
+Nếu fairness tăng nhưng Relevance suy giảm vượt ngưỡng được phép, thuật toán chưa đạt yêu cầu.
+
+Nếu Relevance tốt nhưng Fair Discovery không tạo ra khác biệt có thể kiểm chứng trong những kịch bản phù hợp, phải phân tích nguyên nhân.
+
+Mọi thay đổi tham số quan trọng phải được kiểm thử lại.
+
+---
+
+## 20. EXPLAINABILITY — MINH BẠCH ĐỀ XUẤT
+
+Lý do đề xuất cho người dùng cần dựa trên dữ liệu thực sự được xử lý.
+
+Ví dụ:
+
+- Phù hợp với ngân sách bạn lựa chọn.
+- Có món ăn thuộc danh mục bạn quan tâm.
+- Nằm trong khu vực bạn muốn khám phá.
+- Có lịch bán dự kiến phù hợp.
+- Một lựa chọn địa phương bạn có thể chưa từng khám phá.
+
+Chỉ sử dụng lý do cuối cùng nếu dữ liệu phiên hoặc lịch sử hợp lệ hỗ trợ nhận định đó; không suy diễn lịch sử cá nhân.
+
+Không trình bày:
+
+- Người bán này ngon nhất.
+- Người bán này an toàn tuyệt đối.
+- Người bán này chắc chắn đang bán.
+- Người bán này ít khách nên cần được ưu tiên.
+- Người bán này khó khăn về tài chính.
+
+Không bịa đặt hoàn cảnh hoặc chất lượng của người bán.
+
+Không công khai các chỉ số Exposure nội bộ theo cách khiến người dùng hiểu sai thành điểm chất lượng.
+
+Giải thích Fair Discovery ở trang Trust & Transparency bằng ngôn ngữ đơn giản.
+
+---
+
+## 21. TÍCH HỢP GIAO DIỆN ĐÃ DUYỆT
+
+Bảo toàn:
+
+- Homepage.
+- Food Session.
+- Recommendation Results.
+- Surprise Me.
+- Vendor Profile.
+- Trust & Transparency.
+- Typography.
+- Bảng màu.
+- Component Library.
+- Motion Design System.
+
+Chỉ thay thế logic demo cố định bằng nghiệp vụ Phase 3.
+
+Kiểm tra:
+
+- Kết quả hiển thị đúng Vendor ID.
+- Lý do đề xuất nhất quán.
+- Số lượt reroll hiển thị chính xác.
+- Nút reroll được vô hiệu hóa đúng lúc.
+- Loading phản ánh quá trình xử lý thực tế.
+- Empty State hoạt động chính xác.
+- Error State không gây mất dữ liệu phiên.
+- Không có người bán trùng lặp.
+- Motion không che giấu lỗi hoặc làm chậm thao tác.
+
+Không thêm các badge như "Quán được ưu tiên", "Fairness Score" hoặc "Quán ít khách" nếu chưa được Product Owner phê duyệt.
+
+Giữ nguyên trải nghiệm không cần đăng nhập.
+
+---
+
+## 22. QUẢN TRỊ DỮ LIỆU
+
+Tiếp tục duy trì:
+
+APP_DATA_MODE=demo
+
+ENABLE_REAL_PILOT=false
+
+Sử dụng dữ liệu demo tập trung.
+
+Tách biệt:
+
+- Demo Vendor Data.
+- Test Fixtures.
+- Simulated Exposure History.
+- Candidate Database.
+- Published Database.
+
+Không trộn dữ liệu mô phỏng vào dữ liệu thực tế.
+
+Không sử dụng database Bình Thạnh như danh sách người bán đã được xác minh.
+
+Có thể sử dụng storage adapter phù hợp với môi trường hiện tại để kiểm thử Exposure Tracking.
+
+Phải ghi rõ:
+
+- Dữ liệu được lưu ở đâu.
+- Dữ liệu tồn tại trong bao lâu.
+- Dữ liệu có được chia sẻ giữa các phiên hay không.
+- Dữ liệu có được chia sẻ giữa các thiết bị hay không.
+- Cách reset dữ liệu demo.
+- Giới hạn của cơ chế lưu trữ hiện tại.
+
+Không tuyên bố đã có cơ chế Exposure toàn hệ thống nếu dữ liệu mới chỉ được lưu cục bộ.
+
+Không yêu cầu Supabase production trong Phase 3.
+
+---
+
+## 23. API CONTRACT & PHASE HANDOFF
+
+Đối chiếu API_CONTRACT.md và DATABASE_SCHEMA.md.
+
+Chuẩn bị các hợp đồng dữ liệu cho:
+
+- Fair Discovery Input.
+- Candidate Pool.
+- Exposure Information.
+- Fair Recommendation Result.
+- Surprise Me Session.
+- Reroll Request.
+- Exposure Event.
+- Recommendation Explanation.
+- Error State.
+
+Đảm bảo:
+
+- Không phá vỡ Food Session API.
+- Không làm lộ dữ liệu nội bộ.
+- Không cho người dùng tự thay đổi Exposure qua tham số không được kiểm tra.
+- Không làm thay đổi chính sách fairness từ phía giao diện trái thẩm quyền.
+- Có khả năng tích hợp với nguồn dữ liệu production sau này.
+
+Chuẩn bị đầu vào cho:
+
+- Phase 4 — Vendor Experience.
+- Phase 5 — Database & Admin.
+- Phase 6 — Analytics & Security.
+
+Chỉ chuẩn bị contract và interface phù hợp.
+
+Không xây dựng toàn bộ các module thuộc phase sau.
+
+---
+
+## 24. KIỂM THỬ BẮT BUỘC
+
+### Unit Test
+
+Kiểm tra riêng:
+
+- Eligibility.
+- Relevance Protection.
+- Fairness Policy.
+- Exposure Calculation.
+- Exposure Event Deduplication.
+- Recommendation Selection.
+- Cold Start.
+- Tie-breaking.
+- Surprise Me Selection.
+- Reroll Limit.
+- Duplicate Vendor Prevention.
+
+### Integration Test
+
+Kiểm tra:
+
+- Food Session → Fair Discovery → Recommendation Results.
+- Surprise Me → Eligibility → Fair Discovery.
+- Recommendation → Exposure Recording.
+- Reroll → Session State.
+- Data Provider → Fair Discovery Engine.
+
+### End-to-End Test
+
+Kiểm tra trên trình duyệt:
+
+- Food Session trả kết quả thực tế từ Engine.
+- Người dùng chỉnh sửa tiêu chí.
+- Người dùng nhận ít hơn 5 kết quả.
+- Không có kết quả phù hợp.
+- Surprise Me lần đầu.
+- Hai lần reroll hợp lệ.
+- Lần reroll vượt giới hạn.
+- Hết ứng viên trước khi hết lượt.
+- Refresh và Back Navigation.
+- Các trạng thái lỗi.
+- Trải nghiệm desktop và mobile.
+
+### Regression Test
+
+Kiểm tra:
+
+- Homepage.
+- Food Session.
+- Bộ lọc.
+- Vendor Profile.
+- Explore Map.
+- Local Stories.
+- Smart Filter Deep Link nếu đã triển khai.
+- Hệ thống thiết kế đã khóa.
+
+Không tạo expected output bằng chính hàm đang được kiểm thử.
+
+Sử dụng các trường hợp kiểm thử có kết quả mong đợi được xác định độc lập.
+
+Không sửa bài test chỉ để đạt PASS.
+
+---
+
+## 25. ACCEPTANCE CRITERIA
+
+| ID | Tiêu chí |
+|---|---|
+| P3-01 | Fair Discovery được tích hợp với Food Session Engine |
+| P3-02 | Tập ứng viên không bị giới hạn sớm còn 5 |
+| P3-03 | Không vi phạm Hard Constraints |
+| P3-04 | Relevance Protection hoạt động đúng |
+| P3-05 | Công thức fairness đúng phiên bản đã duyệt |
+| P3-06 | Exposure được định nghĩa rõ ràng |
+| P3-07 | Không ghi nhận Exposure trùng |
+| P3-08 | Không ghi nhận Exposure sai thời điểm |
+| P3-09 | Food Session tối đa 5 người bán khác nhau |
+| P3-10 | Không cố lấp đủ 5 kết quả |
+| P3-11 | Surprise Me chỉ trả một người bán mỗi lượt |
+| P3-12 | Tối đa hai reroll sau reveal ban đầu |
+| P3-13 | Không lặp người bán trong cùng phiên |
+| P3-14 | Không tự nới lỏng điều kiện bắt buộc |
+| P3-15 | Xử lý đúng khi hết ứng viên |
+| P3-16 | Xử lý đúng dữ liệu Exposure thiếu hoặc lỗi |
+| P3-17 | Cold Start được xử lý theo đặc tả |
+| P3-18 | Lý do đề xuất có căn cứ |
+| P3-19 | Có kết quả Fairness Simulation |
+| P3-20 | Có so sánh với baseline |
+| P3-21 | Mức độ phù hợp không suy giảm vượt ngưỡng đã duyệt |
+| P3-22 | Không tuyên bố dữ liệu demo là dữ liệu thật |
+| P3-23 | Không làm suy giảm Phase 2 |
+| P3-24 | Final Design Lock được bảo toàn |
+| P3-25 | Có bằng chứng kiểm thử tự động và trình duyệt |
+| P3-26 | Không còn lỗi P0/P1 thuộc phạm vi Phase 3 |
+| P3-27 | Kiến trúc sẵn sàng chuyển giao phase tiếp theo |
+
+Mỗi tiêu chí phải có trạng thái:
+
+- PASS.
+- PARTIAL.
+- FAIL.
+- NOT VERIFIED.
+- DEFERRED.
+- OUT OF SCOPE.
+
+Không đánh dấu PASS nếu thiếu bằng chứng.
+
+Không sử dụng DEFERRED để né tránh các yêu cầu bắt buộc của Phase 3.
+
+---
+
+## 26. QUY TRÌNH TRIỂN KHAI
+
+### Phase 3A — Fairness Requirement Audit
+
+- Đọc FAIR_DISCOVERY.md.
+- Kiểm tra kết quả Phase 2.
+- Xác định công thức, ngưỡng và trạng thái phê duyệt.
+- Xác định Exposure Policy.
+- Ghi nhận blocker.
+- Kiểm tra hợp đồng dữ liệu.
+
+### Phase 3B — Exposure Foundation
+
+- Xây dựng Exposure Data Provider.
+- Xây dựng cơ chế ghi nhận sự kiện.
+- Xử lý ghi nhận trùng.
+- Xử lý dữ liệu thiếu.
+- Chuẩn bị storage adapter.
+- Kiểm thử Exposure Lifecycle.
+
+### Phase 3C — Fair Discovery Engine
+
+- Bảo vệ Candidate Pool.
+- Áp dụng Relevance Protection.
+- Triển khai Fairness Policy.
+- Xử lý Cold Start.
+- Xử lý đồng điểm.
+- Lựa chọn tối đa 5 người bán.
+- Tích hợp Food Session.
+
+### Phase 3D — Surprise Me Engine
+
+- Tái sử dụng Eligibility và Relevance.
+- Áp dụng Fair Discovery Policy.
+- Quản lý reveal.
+- Quản lý reroll.
+- Ngăn lặp người bán.
+- Xử lý hết ứng viên.
+- Tích hợp UI đã duyệt.
+
+### Phase 3E — Fairness Simulation
+
+- Xây dựng test fixtures.
+- Mô phỏng nhiều lượt đề xuất.
+- So sánh baseline.
+- Kiểm định Exposure.
+- Kiểm định Relevance.
+- Phân tích trade-off.
+- Ghi nhận giới hạn.
+
+### Phase 3F — Functional QA
+
+- Unit Test.
+- Integration Test.
+- End-to-End Test.
+- Regression Test.
+- Build.
+- Lint.
+- Type Check.
+- Sửa lỗi và retest.
+
+### Phase 3G — Handoff
+
+- Hoàn thiện tài liệu.
+- Bàn giao kết quả.
+- Báo cáo blocker.
+- Chuẩn bị dependency cho phase sau.
+- Dừng để Product Owner nghiệm thu.
+
+Thực hiện tuần tự theo dependency.
+
+Không chỉ lập kế hoạch rồi dừng khi các điều kiện triển khai đã đầy đủ.
+
+---
+
+## 27. RUBRIC KIỂM ĐỊNH PHASE 3
+
+| Tiêu chí | Trọng số |
+|---|---:|
+| Tuân thủ Business Rules | 20 |
+| Bảo vệ Relevance | 20 |
+| Chất lượng Fair Discovery Policy | 20 |
+| Độ chính xác của Exposure Tracking | 10 |
+| Surprise Me và Reroll Management | 10 |
+| Fairness Simulation và bằng chứng | 10 |
+| Tích hợp UI và UX | 5 |
+| Chất lượng kỹ thuật | 5 |
+| Tổng | 100 |
+
+Mục tiêu đề xuất: tối thiểu 90/100.
+
+Mỗi tiêu chí phải có:
+
+- Điểm.
+- Bằng chứng.
+- Nguyên nhân trừ điểm.
+- Vấn đề chưa giải quyết.
+- Phương án cải thiện.
+
+Không tự tuyên bố đạt điểm tối đa.
+
+Không dùng điểm cao ở tiêu chí khác để bù trừ cho vi phạm Hard Constraints, sai Exposure nghiêm trọng hoặc lỗi giới hạn reroll.
+
+Điểm đánh giá của coding agent không thay thế việc nghiệm thu của Product Owner.
+
+---
+
+## 28. TÀI LIỆU BÀN GIAO
+
+Ưu tiên cập nhật tài liệu hiện có thay vì tạo file trùng lặp.
+
+Tài liệu cần có hoặc được cập nhật:
+
+- FAIR_DISCOVERY.md
+- FAIR_DISCOVERY_ENGINE.md
+- EXPOSURE_POLICY.md
+- SURPRISE_ME_ENGINE.md
+- FAIRNESS_SIMULATION_REPORT.md
+- FAIRNESS_TEST_REPORT.md
+- EXPOSURE_EVENT_SPEC.md
+- RECOMMENDATION_EXPLAINABILITY.md
+- API_CONTRACT.md
+- DATABASE_SCHEMA.md
+- BUSINESS_RULE_COMPLIANCE.md
+- TEAM_REQUIREMENT_TRACEABILITY.md
+- PHASE_3_HANDOFF.md
+- DECISIONS.md
+- CHANGELOG.md
+
+Đặc biệt ghi nhận:
+
+- Công thức thực tế đã triển khai.
+- Phiên bản công thức.
+- Quy tắc Relevance Protection.
+- Cách tính Exposure.
+- Cách xử lý Cold Start.
+- Cách xử lý đồng điểm.
+- Kết quả mô phỏng.
+- Kết quả kiểm thử.
+- Giới hạn của demo.
+- Quyết định chưa được phê duyệt.
+- Dependency cho các phase sau.
+
+Không thay đổi tài liệu nghiệp vụ gốc để hợp thức hóa implementation sai.
+
+Các đề xuất thay đổi phải được ghi riêng và có trạng thái phê duyệt rõ ràng.
+
+---
+
+## 29. BÁO CÁO KẾT QUẢ BẮT BUỘC
+
+Trả lời bằng tiếng Việt.
+
+Báo cáo theo cấu trúc:
+
+### A. Điều kiện đầu vào
+
+Tình trạng Phase 2, tài liệu thực sự đã đọc và các blocker.
+
+### B. Kiến trúc thuật toán
+
+Trình bày cách kết nối Eligibility, Relevance, Exposure và Fair Discovery.
+
+### C. Công thức
+
+Trình bày chính xác công thức sử dụng, biến, trọng số, ngưỡng và tình trạng phê duyệt.
+
+### D. Ví dụ thực tế
+
+Cung cấp một bộ dữ liệu kiểm thử gồm:
+
+- User Preferences.
+- Candidate Pool.
+- Hard Constraints.
+- Relevance.
+- Exposure.
+- Người bán được lựa chọn.
+- Lý do được lựa chọn.
+
+### E. Exposure Management
+
+Báo cáo các loại sự kiện, cách ghi nhận, chống trùng và giới hạn lưu trữ.
+
+### F. Surprise Me
+
+Báo cáo quy trình reveal, reroll và kiểm tra không lặp.
+
+### G. Fairness Simulation
+
+Trình bày:
+
+- Bộ dữ liệu.
+- Số lượt mô phỏng.
+- Phân bố nhu cầu.
+- Baseline.
+- Chỉ số đánh giá.
+- Kết quả.
+- Giới hạn.
+
+### H. Trade-off Analysis
+
+Giải thích tác động giữa Relevance và Fairness.
+
+### I. Technical QA
+
+Báo cáo các lệnh đã chạy, kết quả và các bài kiểm tra chưa chạy được.
+
+### J. Regression QA
+
+Xác nhận bằng chứng về việc bảo toàn Phase 2 và Final Design Lock.
+
+### K. Remaining Issues
+
+Liệt kê vấn đề chưa giải quyết, mức độ nghiêm trọng và nguyên nhân.
+
+### L. Phase Handoff
+
+Danh sách file đã chỉnh sửa, dependency và yêu cầu chuyển giao.
+
+### M. Website Preview
+
+Hướng dẫn Product Owner trực tiếp trải nghiệm Food Session và Surprise Me.
+
+Không báo cáo kết quả giả.
+
+Không tuyên bố thuật toán công bằng chỉ vì đã triển khai mã nguồn.
+
+---
+
+## 30. PHASE 3 EXIT GATE
+
+Phase 3 chỉ đủ điều kiện bàn giao khi:
+
+- Fair Discovery Engine hoạt động thực tế trong môi trường demo.
+- Công thức nghiệp vụ đã được phê duyệt.
+- Hard Constraints được bảo toàn tuyệt đối trong kết quả kiểm thử.
+- Relevance Protection được bảo toàn.
+- Exposure được ghi nhận đúng đặc tả.
+- Food Session không vượt quá 5 người bán khác nhau.
+- Surprise Me không vượt giới hạn reroll.
+- Không lặp người bán trong cùng phiên Surprise Me.
+- Không công bố dữ liệu chưa xác minh.
+- Có Fairness Simulation.
+- Có so sánh với baseline.
+- Có bằng chứng cho thấy Fair Discovery hoạt động theo mục tiêu trong các kịch bản được kiểm thử.
+- Không còn lỗi P0/P1.
+- Không có mâu thuẫn nghiệp vụ quan trọng chưa được giải quyết.
+- Phase 2 không bị suy giảm.
+- Final Design Lock được bảo toàn.
+
+Nếu chưa đạt:
+
+NOT READY FOR PHASE 4.
+
+Nếu đủ điều kiện:
+
+READY FOR PRODUCT OWNER REVIEW.
+
+Chỉ Product Owner có quyền nghiệm thu chính thức.
+
+Không tự chuyển sang Phase 4.
+
+---
+
+## 31. LỆNH THỰC THI CUỐI CÙNG
+
+BẮT ĐẦU PHASE 3.
+
+GÓC ĂN NGON không chỉ là một website tìm quán ăn.
+
+Giá trị khác biệt của dự án nằm ở việc tạo cơ hội khám phá công bằng hơn cho các người bán địa phương mà vẫn bảo đảm nhu cầu của người dùng được ưu tiên.
+
+Hãy triển khai Fair Discovery bằng logic minh bạch, có thể giải thích và kiểm chứng.
+
+Không phát minh công thức thiếu căn cứ.
+
+Không ưu tiên người bán không phù hợp.
+
+Không thao túng Exposure.
+
+Không đánh đổi chất lượng đề xuất để đạt sự đồng đều giả tạo.
+
+Không tạo thuật toán phức tạp chỉ để thể hiện tính kỹ thuật.
+
+Hãy bảo đảm:
+
+**Eligibility First.**
+
+**Relevance Protected.**
+
+**Fairness Within Qualified Candidates.**
+
+**Transparent Recommendations.**
+
+**Measurable Outcomes.**
+
+Bảo toàn ba giá trị cốt lõi:
+
+SMART CHOICE.
+
+FAIR DISCOVERY.
+
+LOCAL IMPACT.
+
+Thực hiện mã nguồn thực tế, tích hợp, kiểm thử, mô phỏng, phân tích, sửa lỗi và kiểm thử lại.
+
+Bàn giao kết quả để Product Owner trực tiếp kiểm tra và nghiệm thu.
+
+KHÔNG TỰ CHUYỂN SANG PHASE 4.
+
+Trả lời bằng tiếng Việt.

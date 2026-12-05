@@ -1,0 +1,12 @@
+[
+  {
+    "id": "fb-demo-1",
+    "vendor_id": "v01",
+    "purchased": true,
+    "first_discovery": true,
+    "info_accuracy": "yes",
+    "rating": 4,
+    "comment": "Phản hồi mô phỏng, không phải lượt mua thật.",
+    "is_demo": true
+  }
+]

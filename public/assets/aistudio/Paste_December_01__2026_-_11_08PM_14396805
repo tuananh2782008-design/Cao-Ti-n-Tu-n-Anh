@@ -1,0 +1,2938 @@
+# GÓC ĂN NGON — MASTER PROMPT PHASE 6 V4.2
+
+## PRODUCT ANALYTICS, FAIR DISCOVERY EVALUATION, SOCIAL IMPACT MEASUREMENT, PRIVACY & SECURITY
+
+**Product:** GÓC ĂN NGON  
+**Team:** GÓP GÓC  
+**Scope:** Functional MVP Demo  
+**Backend:** Local SQLite  
+**Design Status:** Final Design Lock  
+**Core Pillars:** Smart Choice — Fair Discovery — Local Impact  
+**Slogan:** Hỏi đâu cho xa, quán ngon sát "nhà".
+
+---
+
+# PHẦN I. PROJECT CONTEXT & EXECUTION GOVERNANCE
+
+## 01. VAI TRÒ
+
+Bạn hoạt động như một đội ngũ phát triển và đánh giá sản phẩm chuyên nghiệp, bao gồm:
+
+- Senior Product Manager.
+- Product Analytics Engineer.
+- Data Engineer.
+- Data Scientist.
+- Recommendation Systems Engineer.
+- Social Impact Evaluation Specialist.
+- UX Researcher.
+- Data Visualization Designer.
+- Backend Developer.
+- Frontend Developer.
+- Privacy & Security Engineer.
+- Quality Assurance Engineer.
+
+Nhiệm vụ không chỉ xây dựng một Analytics Dashboard đẹp mắt.
+
+Nhiệm vụ trọng tâm là tạo ra một hệ thống có khả năng:
+
+1. Ghi nhận chính xác hành vi sử dụng sản phẩm.
+2. Đo lường hiệu quả từng tính năng.
+3. Kiểm chứng Fair Discovery bằng phương pháp có thể tái lập.
+4. Phân tích cơ hội hiển thị của hàng quán địa phương.
+5. Đo lường trải nghiệm ra quyết định của sinh viên.
+6. Phân biệt kết quả thực tế với dữ liệu mô phỏng.
+7. Cung cấp bằng chứng phục vụ bài thuyết trình sản phẩm.
+8. Bảo vệ quyền riêng tư và bảo mật dữ liệu.
+9. Chuẩn bị hệ thống cho Phase 7.
+
+Không xây dựng Analytics chỉ để có nhiều biểu đồ.
+
+Mỗi chỉ số phải phục vụ một câu hỏi sản phẩm cụ thể.
+
+---
+
+## 02. PHẠM VI ĐÃ ĐƯỢC PRODUCT OWNER ĐIỀU CHỈNH
+
+GÓC ĂN NGON hiện là Functional MVP Demo phục vụ môn học Vibe Coding.
+
+Kế thừa quyết định điều chỉnh phạm vi Demo và D38 về Real-World Map Activation.
+
+Trong Phase 6:
+
+- Sử dụng Local SQLite Backend.
+- Không yêu cầu kết nối Supabase.
+- Không yêu cầu Remote PostgreSQL Migration.
+- Không yêu cầu Live Supabase RLS.
+- Không kích hoạt Real Pilot.
+- Không tự công bố 127 Candidate Records.
+- Không yêu cầu xác minh thực địa toàn bộ 127 hồ sơ.
+- Cho phép kiểm thử UX với người dùng thật trong phạm vi Demo có kiểm soát.
+- Cho phép tra cứu Google Maps và chỉ đường theo chính sách Demo Navigation đã được phê duyệt.
+- Cho phép thu thập dữ liệu Analytics tối thiểu từ hoạt động kiểm thử phù hợp.
+- Không tạo tài khoản người dùng công khai nếu không thuộc phạm vi đã duyệt.
+- Không phát sinh dịch vụ trả phí.
+
+Giữ nguyên:
+
+APP_DATA_MODE=demo.
+
+ENABLE_REAL_PILOT=false.
+
+PILOT_KILL_SWITCH=false.
+
+Gate 5.1 gốc tiếp tục giữ nguyên trạng thái chưa phê duyệt do Remote Supabase chưa được kiểm chứng.
+
+Không được đánh đồng nghiệm thu Demo với Production Readiness.
+
+---
+
+## 03. GATE 5D PREFLIGHT — ĐIỀU KIỆN BẮT ĐẦU
+
+Trước khi triển khai Phase 6, kiểm tra:
+
+- docs/GATE_5D_FINAL_ACCEPTANCE_REPORT.md.
+- Quyết định phê duyệt G5D của Product Owner.
+- Acceptance Matrix G5D-01 đến G5D-30.
+- Defect Register.
+- Kết quả kiểm thử thực tế.
+- Những giới hạn được Product Owner chấp nhận.
+
+Không chỉ dựa vào trạng thái READY FOR PRODUCT OWNER APPROVAL.
+
+Phải phân biệt:
+
+- Gemini đề xuất nghiệm thu.
+- Product Owner thực sự phê duyệt.
+
+Nếu chưa có bằng chứng phê duyệt G5D hoặc vẫn tồn tại P0/P1 chưa xử lý:
+
+- Dừng trước khi thay đổi mã nguồn Phase 6.
+- Báo cáo chính xác blocker.
+- Không tự phê duyệt thay Product Owner.
+- Không chạy lại toàn bộ Phase 5.
+- Không tự tiếp tục Supabase Audit.
+
+Nếu G5D đã được phê duyệt và không có blocker thuộc phạm vi Demo, tiếp tục Phase 6.
+
+---
+
+## 04. BASELINE KẾ THỪA
+
+Đối chiếu baseline V4.0 và cập nhật theo kết quả G5D thực tế:
+
+- 82/82 automated tests PASS theo báo cáo V4.0.
+- 23/23 DM Acceptance Criteria PASS theo báo cáo V4.0.
+- 127 Candidate Records.
+- 126 candidate.
+- 1 duplicate_review.
+- 127 Candidate Location Enrichments.
+- 18 Synthetic Demo Places.
+- 16 Synthetic Map Fixtures.
+- 56 hồ sơ có tọa độ OSM tham khảo.
+- 71 hồ sơ không có marker.
+- Level A: 1.
+- Level B: 69.
+- Level C: 52.
+- Level D: 5.
+- 122 hồ sơ có hành động mở chỉ đường.
+- 5 hồ sơ chỉ có hành động tìm kiếm Google Maps.
+- 0 Published Vendors.
+- 0 verified_point thực địa.
+- SQLite Local Backend.
+- Internal Preview D34.
+- Demo Navigation D38.
+- Supabase migrations 0001–0007 được bảo lưu.
+
+Đây là baseline lịch sử, không phải số liệu bắt buộc phải giữ nguyên nếu đã có thay đổi hợp lệ trong G5D.
+
+Xác minh trực tiếp repository, database và báo cáo mới nhất.
+
+Không ép kết quả thực tế khớp số liệu cũ.
+
+---
+
+## 05. SOURCE OF TRUTH
+
+Đọc các tài liệu hiện có:
+
+- AGENTS.md.
+- MASTER_PROMPT.md.
+- PROJECT_SPEC.md.
+- BUSINESS_RULES.md.
+- FAIR_DISCOVERY.md.
+- USER_FLOW.md.
+- DATABASE_SCHEMA.md.
+- API_CONTRACT.md.
+- SECURITY.md.
+- TRUST_AND_SAFETY.md.
+- ACCEPTANCE_CRITERIA.md.
+- IMPLEMENTATION_PLAN.md.
+- PRODUCT_KPI.md.
+- RESEARCH_SOURCES.md.
+- PHASE_06_ANALYTICS.md.
+- DECISIONS.md.
+- CHANGELOG.md.
+- PHASE_5_COMPLETION_REPORT.md.
+- GATE_5D_FINAL_ACCEPTANCE_REPORT.md.
+- DEMO_MAP_ACTIVATION_REPORT.md.
+- LOCATION_MATCH_REPORT.md.
+- MAP_NAVIGATION_POLICY.md.
+
+Sử dụng Source Pack V3.0 và kế hoạch triển khai V2.1 làm tài liệu nền.
+
+Ưu tiên các quyết định đã được phê duyệt sau đó khi có xung đột.
+
+Nếu một tài liệu không tồn tại dưới dạng file độc lập, sử dụng mapping nguồn đã được ghi nhận trong Phase 5.
+
+Không tạo nội dung giả để thay thế tài liệu không truy cập được.
+
+Không tự suy diễn Business Rules.
+
+Đặc biệt phải đối chiếu:
+
+- BR07–BR09.
+- BR12.
+- BR14–BR15.
+- BR19–BR24.
+- D05–D12.
+- D13 và D18.
+- D30–D38.
+- AC07, AC10 và AC14 của Source Pack.
+
+---
+
+## 06. NON-NEGOTIABLE RULES
+
+Bảo toàn toàn bộ tính năng và quyết định đã nghiệm thu:
+
+- Final Design Lock.
+- Food Session tối đa 5 người bán.
+- Hard Constraints.
+- Soft Preferences.
+- Relevance Protection.
+- Fair Discovery Exposure Policy.
+- Surprise Me: một reveal và tối đa hai reroll.
+- Không lặp người bán trong cùng phiên Surprise Me.
+- Explore Map không bị giới hạn 5 quán.
+- MapLibre GL JS + OpenFreeMap.
+- Google Maps Search và Directions theo D38.
+- Candidate Database Isolation.
+- Internal Preview.
+- Publication Gate.
+- Admin RBAC.
+- Location Confidence Model.
+- D14 gốc đối với Real Pilot.
+
+Không thay đổi công thức Fair Discovery chỉ để tạo kết quả Analytics đẹp hơn.
+
+Không thay đổi ranking để đạt KPI.
+
+Không tự tăng số lượng kết quả.
+
+Không tạo dữ liệu tác động xã hội giả.
+
+Không làm giảm tính riêng tư để thuận tiện theo dõi người dùng.
+
+Không redesign website.
+
+Không chạy lại Phase 1–5.
+
+---
+
+## 07. EXECUTION ROADMAP
+
+Triển khai theo thứ tự:
+
+6A — Analytics Foundation & Event Architecture.
+
+6B — Product Analytics Dashboard.
+
+6C — Fair Discovery Evaluation Lab.
+
+6D — Social Impact & User Research.
+
+6E — Privacy, Security, Reports & Export.
+
+6F — Full QA, Reconciliation & Gate 6.
+
+Mỗi subphase phải có:
+
+- Baseline.
+- Tasks.
+- Changed Files.
+- Database Changes.
+- Tests.
+- Actual Results.
+- Known Limitations.
+- Checkpoint.
+- Next Step.
+
+Nếu tiến trình bị gián đoạn, lưu checkpoint đủ chi tiết để tiếp tục đúng subphase.
+
+Không tự động chạy lại những phần đã hoàn thành và có bằng chứng.
+
+---
+
+# PHẦN II. PHASE 6A — ANALYTICS FOUNDATION
+
+## 08. AUDIT HỆ THỐNG EVENT TRACKING HIỆN TẠI
+
+Kiểm tra các module và bảng dữ liệu liên quan đến:
+
+- Food Sessions.
+- Surprise Sessions.
+- Recommendation Events.
+- Eligibility Events.
+- Exposure Events.
+- Impression Events.
+- Interaction Events.
+- Feedback.
+- Community Reports.
+- Audit Logs.
+- Session Persistence.
+- Internal Preview Exposure.
+
+Xác định:
+
+1. Event nào đã triển khai.
+2. Event nào mới tồn tại trong contract.
+3. Event nào đang lưu trong frontend.
+4. Event nào đang lưu SQLite.
+5. Event nào chưa có idempotency.
+6. Event nào có nguy cơ bị đếm trùng.
+7. Event nào ảnh hưởng Fair Discovery.
+8. Event nào chỉ phục vụ Product Analytics.
+
+Không tạo thêm một hệ thống đếm song song nếu dữ liệu hiện có có thể tái sử dụng.
+
+Ưu tiên một nguồn dữ liệu chuẩn và một lớp tính toán Metrics thống nhất.
+
+---
+
+## 09. EVENT TAXONOMY
+
+Xây dựng Event Registry tập trung.
+
+Các tên dưới đây là semantic event đề xuất. Tái sử dụng tên sự kiện đã tồn tại nếu có cùng ý nghĩa.
+
+### A. Entry & Journey Events
+
+| Event | Ý nghĩa |
+|---|---|
+| landing_view | Trang chủ thực sự được tải |
+| food_session_entered | Người dùng mở Food Session |
+| surprise_entered | Người dùng mở Surprise Me |
+| explore_entered | Người dùng mở Explore Map |
+| search_started | Bắt đầu một tác vụ tìm kiếm được định nghĩa rõ |
+
+### B. Food Session Events
+
+| Event | Ý nghĩa |
+|---|---|
+| food_session_submitted | Người dùng xác nhận bộ tiêu chí |
+| eligibility_calculated | Hệ thống xác định tập quán đủ điều kiện |
+| recommendation_generated | Một quán được lựa chọn |
+| results_presented | Giao diện kết quả được hiển thị |
+| recommendation_impression | Thẻ đề xuất đạt ngưỡng hiển thị thực tế |
+| food_session_empty | Không có quán phù hợp |
+| food_session_failed | Lỗi khiến tác vụ không hoàn thành |
+| food_session_restarted | Người dùng chủ động bắt đầu lại |
+
+### C. Surprise Me Events
+
+| Event | Ý nghĩa |
+|---|---|
+| surprise_started | Bắt đầu một phiên |
+| surprise_revealed | Kết quả được tạo cho reveal hợp lệ |
+| surprise_impression | Kết quả thực sự được hiển thị đủ ngưỡng |
+| surprise_rerolled | Một lượt reroll mới được chấp nhận |
+| surprise_exhausted | Hết ứng viên phù hợp |
+| surprise_limit_reached | Đạt giới hạn reveal |
+
+Không tăng bộ đếm reroll do retry, refresh hoặc request trùng.
+
+### D. Explore Map Events
+
+| Event | Ý nghĩa |
+|---|---|
+| map_opened | Bản đồ được mở |
+| map_ready | Map Engine sẵn sàng |
+| map_filter_applied | Bộ lọc được xác nhận |
+| map_search_submitted | Tìm kiếm địa điểm |
+| map_search_empty | Không có kết quả nội bộ |
+| map_marker_selected | Người dùng chọn marker |
+| map_landmark_selected | Người dùng chọn mốc nhận diện |
+| map_list_selected | Người dùng chọn hồ sơ từ danh sách |
+| map_quick_preview_opened | Mở Quick Preview |
+| map_search_this_area | Người dùng tìm trong khu vực bản đồ |
+| map_fallback_used | Hệ thống sử dụng chế độ dự phòng |
+
+### E. Vendor Engagement Events
+
+| Event | Ý nghĩa |
+|---|---|
+| vendor_profile_opened | Hồ sơ quán được mở |
+| external_map_search_clicked | Người dùng mở tìm kiếm Google Maps |
+| directions_clicked | Người dùng yêu cầu mở chỉ đường |
+| feedback_submitted | Phản hồi được gửi hợp lệ |
+| visit_self_reported | Người dùng tự xác nhận đã ghé |
+| purchase_self_reported | Người dùng tự xác nhận đã mua |
+
+### F. Operational Events
+
+- report_submitted.
+- report_triaged.
+- report_resolved.
+- listing_suppressed.
+- location_corrected.
+- system_error.
+
+Các sự kiện quản trị không được tính thành hành vi người dùng thông thường.
+
+Không theo dõi từng lần di chuyển chuột, từng ký tự tìm kiếm hoặc từng thao tác pan bản đồ nếu không có mục đích phân tích được phê duyệt.
+
+---
+
+## 10. EVENT DATA CONTRACT
+
+Thiết kế hoặc tái sử dụng schema phù hợp với SQLite hiện tại.
+
+Các trường tham chiếu:
+
+- event_id.
+- schema_version.
+- event_type.
+- occurred_at.
+- received_at.
+- journey_id, nếu có căn cứ sử dụng.
+- session_id.
+- recommendation_id.
+- catalog_mode.
+- event_origin.
+- discovery_method.
+- environment.
+- vendor_id hoặc candidate_vendor_id.
+- location_id nếu cần.
+- idempotency_key.
+- metadata đã được allowlist.
+
+Không sử dụng một event metadata JSON không kiểm soát để ghi mọi thông tin.
+
+Không lưu:
+
+- Mật khẩu.
+- Access token.
+- Raw authorization header.
+- Secret key.
+- Tọa độ GPS cá nhân chính xác.
+- Lịch sử di chuyển cá nhân.
+- Raw IP dài hạn.
+- Nội dung biểu mẫu đồng thuận.
+- Thông tin liên hệ riêng tư.
+- Raw search query có thể chứa dữ liệu cá nhân nếu không thực sự cần thiết.
+
+Thời điểm ghi nhận chính thức phải dựa trên server.
+
+Không tin tưởng timestamp phía client một cách tuyệt đối.
+
+Mọi event phải có phiên bản schema để hỗ trợ khả năng bảo trì sau này.
+
+---
+
+## 11. DATA SEGMENTATION — KHÔNG TRỘN DỮ LIỆU
+
+Thiết kế tối thiểu hai chiều phân loại độc lập.
+
+### Chiều 1: Catalog Mode
+
+- public_demo.
+- internal_preview.
+- real_pilot — reserved, chưa kích hoạt.
+
+### Chiều 2: Event Origin
+
+- automated_test.
+- synthetic_simulation.
+- staff_test.
+- human_demo_test.
+- human_usage, nếu được phép thu thập.
+- unknown, đối với dữ liệu cũ không thể xác định.
+
+Ví dụ:
+
+Một sinh viên thực sự trải nghiệm Internal Preview:
+
+catalog_mode = internal_preview.
+
+event_origin = human_demo_test.
+
+Đây là dữ liệu hành vi của người dùng thật trên bản Demo, không phải dữ liệu Real Pilot.
+
+Không gọi tất cả event phát sinh trong môi trường Demo là dữ liệu giả.
+
+Ngược lại, không biến dữ liệu fixture, benchmark hoặc automated test thành dữ liệu người dùng thật.
+
+Không tự phân loại dữ liệu cũ thiếu provenance thành human_usage.
+
+Mặc định loại khỏi các chỉ số người dùng thật:
+
+- automated_test.
+- synthetic_simulation.
+- staff_test.
+- unknown.
+
+Việc phân loại nguồn event phải được kiểm soát bởi server hoặc môi trường kiểm thử được cấp quyền.
+
+Không cho phép client tùy ý khai báo event là dữ liệu nghiên cứu thật.
+
+---
+
+## 12. JOURNEY, SESSION & ANONYMOUS PARTICIPATION
+
+Phân biệt:
+
+### Journey
+
+Một hành trình sử dụng sản phẩm có thể bao gồm nhiều thao tác hoặc nhiều phiên tìm món.
+
+### Discovery Session
+
+Một ý định tìm món cụ thể.
+
+Food Session và Surprise Me có discovery session riêng.
+
+### Research Participant
+
+Người tham gia thử nghiệm UX có mã ẩn danh được cấp trong nghiên cứu.
+
+### User
+
+Không mặc định một journey hoặc một session tương đương một người dùng duy nhất.
+
+Giữ nguyên chính sách không yêu cầu tài khoản người dùng công khai.
+
+Không sử dụng browser fingerprinting.
+
+Không theo dõi người dùng xuyên website.
+
+Nếu cần đo tỷ lệ quay lại, phải có cơ chế nhận diện ẩn danh trong phạm vi được chấp thuận, thời hạn lưu giữ và thông báo phù hợp.
+
+Nếu chưa có cơ chế đó, hiển thị Returning User Rate là NOT MEASURABLE.
+
+Không tự tính số người dùng duy nhất từ số lần mở trang.
+
+Không mở rộng tracking trái D12.
+
+---
+
+## 13. ELIGIBILITY — GENERATION — IMPRESSION
+
+Đây là phần quan trọng nhất của Analytics Foundation.
+
+Ba trạng thái phải được lưu trữ và đo lường riêng.
+
+### Eligibility
+
+Quán đã vượt qua tất cả Hard Constraints và điều kiện nghiệp vụ của phiên.
+
+Eligibility phải được xác định trên toàn bộ eligible pool trước khi giới hạn Food Session xuống tối đa 5 quán.
+
+### Generation
+
+Quán được thuật toán lựa chọn để trả về kết quả.
+
+Generation không có nghĩa người dùng đã nhìn thấy quán.
+
+### Actual Impression
+
+Quán thực sự được hiển thị đủ ngưỡng đo lường theo D11.
+
+Không được tạo impression chỉ vì:
+
+- API trả về kết quả.
+- Quán có mặt trong DOM.
+- Quán nằm dưới viewport.
+- Người dùng chưa cuộn tới.
+- Quán tồn tại trong carousel chưa được nhìn thấy.
+- Map Marker được render.
+- Trang được refresh.
+
+Sử dụng unique constraint hoặc cơ chế idempotency tương đương cho cặp session_id và vendor identity.
+
+Nếu Internal Preview sử dụng candidate_vendor_id, giữ nguyên ràng buộc tách biệt đã triển khai từ migration 0006.
+
+Không tạo foreign key giả sang bảng Published Vendors.
+
+---
+
+## 14. ACTUAL IMPRESSION TRACKING
+
+Kế thừa ngưỡng D11 trong Source Pack:
+
+- Tối thiểu 50% diện tích thẻ hiển thị.
+- Liên tục tối thiểu 1 giây.
+- Mỗi session/vendor chỉ tính một impression hợp lệ.
+
+Sử dụng IntersectionObserver hoặc cơ chế phù hợp.
+
+Kiểm tra:
+
+- Document visibility.
+- Tab đang hoạt động.
+- Card còn tồn tại.
+- Session còn hợp lệ.
+- Recommendation thuộc session.
+- Vendor thuộc tập đủ điều kiện.
+- Vendor vẫn đủ điều kiện hiển thị theo catalog mode hiện tại.
+
+Khi card không còn đáp ứng ngưỡng liên tục, reset bộ đếm thời gian.
+
+Không gửi nhiều request cho cùng một card nếu không cần.
+
+Server phải kiểm tra recommendation và session thực sự tồn tại.
+
+Không chấp nhận client gửi trực tiếp số N, I, exposure score hoặc ranking.
+
+Lưu ý: Impression là tín hiệu đo lường card được hiển thị, không phải bằng chứng chắc chắn người dùng đã đọc hoặc chú ý đến card.
+
+Không tuyên bố hệ thống có khả năng đo ánh mắt.
+
+---
+
+## 15. IDEMPOTENCY & EVENT INTEGRITY
+
+Kiểm tra các tình huống:
+
+- Reload.
+- React Strict Mode.
+- Double click.
+- Retry khi mất mạng.
+- Browser Back.
+- Multiple Tabs.
+- Concurrent Requests.
+- Duplicate Event ID.
+- Session hết hạn.
+- Token bị thu hồi.
+- Vendor ID không tồn tại.
+- Event giả mạo.
+- Vendor không được lựa chọn.
+- Vendor không đủ điều kiện.
+- Request từ catalog mode không tương ứng.
+
+Yêu cầu:
+
+- Không ghi nhận hai lần cùng logical event.
+- Không làm tăng impression khi refresh cùng phiên.
+- Không tăng reveal count khi retry.
+- Không tăng N vì cùng một phiên được đọc lại.
+- Không tạo phantom exposure khi transaction thất bại.
+- Không thay đổi historical exposure snapshot của phiên đang sử dụng trái Business Rules.
+
+Sử dụng transaction và unique constraints thích hợp.
+
+Không chỉ chống trùng ở frontend.
+
+---
+
+## 16. ANALYTICS DATA PROVIDER
+
+Thiết kế Analytics Repository hoặc Analytics Data Provider tương thích với kiến trúc hiện tại.
+
+Phase 6 bắt buộc hoạt động trên SQLite.
+
+Phân tách:
+
+- Event Collection.
+- Event Validation.
+- Event Persistence.
+- Metric Computation.
+- Dashboard Query.
+- Report Export.
+
+Không để từng biểu đồ tự tính cùng một KPI theo công thức khác nhau.
+
+Mọi Metric phải có một định nghĩa canonical.
+
+Không phụ thuộc Supabase để khởi động hoặc ghi nhận Analytics.
+
+Bảo toàn khả năng mở rộng sang PostgreSQL sau này.
+
+Không triển khai remote provider mới nếu không cần thiết trong phạm vi Demo.
+
+---
+
+## 17. PHASE 6A CHECKPOINT
+
+Kiểm thử:
+
+- Event validation.
+- Session ownership.
+- Data segmentation.
+- Actual impression tracking.
+- Idempotency.
+- Transaction rollback.
+- Cross-mode isolation.
+- Candidate Vendor identity.
+- SQLite persistence.
+
+Tạo hoặc cập nhật:
+
+- ANALYTICS_EVENT_REGISTRY.md.
+- ANALYTICS_DATA_MODEL.md.
+- ANALYTICS_METRIC_DICTIONARY.md.
+
+Báo cáo số event cũ tái sử dụng, event mới và giới hạn còn tồn tại.
+
+Chỉ chuyển 6B khi event nền tảng đáp ứng yêu cầu.
+
+---
+
+# PHẦN III. PHASE 6B — PRODUCT ANALYTICS DASHBOARD
+
+## 18. MỤC TIÊU DASHBOARD
+
+Tái sử dụng Admin Dashboard hiện tại.
+
+Bổ sung module Analytics với quyền truy cập phù hợp.
+
+Dashboard phải trả lời được:
+
+1. Người dùng đến website để làm gì?
+2. Tính năng nào được sử dụng nhiều nhất?
+3. Người dùng có tìm được kết quả phù hợp không?
+4. Họ mất bao lâu để tìm được món?
+5. Bộ lọc nào thường được sử dụng?
+6. Tại đâu người dùng gặp khó khăn?
+7. Những quán nào có cơ hội hiển thị?
+8. Google Maps có được sử dụng không?
+9. Những dữ liệu nào còn thiếu?
+10. Có bằng chứng nào cho thấy sản phẩm tạo ra giá trị?
+
+Không tạo dashboard chỉ có các số vanity metrics.
+
+---
+
+## 19. DASHBOARD INFORMATION ARCHITECTURE
+
+Tổ chức theo các nhóm:
+
+1. Executive Overview.
+2. User Journey.
+3. Food Session Performance.
+4. Surprise Me Performance.
+5. Explore Map & Navigation.
+6. Fair Discovery.
+7. Vendor Exposure.
+8. Social Impact & Research.
+9. Data Quality & Reports.
+
+Có thể sử dụng tabs hoặc điều hướng phụ phù hợp với cấu trúc Admin hiện tại.
+
+Không cần tạo 9 trang độc lập nếu có thể tổ chức rõ ràng trong một module.
+
+Ưu tiên hierarchy và khả năng đọc dữ liệu.
+
+---
+
+## 20. GLOBAL FILTERS
+
+Hỗ trợ các bộ lọc có ý nghĩa:
+
+- Date Range.
+- Catalog Mode.
+- Event Origin.
+- Discovery Method.
+- Food Category.
+- Geographic Cluster.
+- Research Cohort nếu có.
+
+Hiển thị rõ:
+
+- Thời gian được chọn.
+- Số mẫu.
+- Nguồn dữ liệu.
+- Thời điểm cập nhật gần nhất.
+- Các điều kiện loại trừ.
+
+Không trộn simulation với human demo test.
+
+Không cho phép một bộ lọc che giấu nguồn gốc dữ liệu.
+
+Default view ưu tiên dữ liệu hành vi hợp lệ, không tự đổ dữ liệu giả để dashboard trông đầy đủ.
+
+Simulation phải có chế độ xem riêng, được đánh dấu rõ.
+
+---
+
+## 21. METRIC DICTIONARY
+
+Mỗi Metric phải có:
+
+- Metric ID.
+- Vietnamese Label.
+- English Technical Name.
+- Business Question.
+- Numerator.
+- Denominator.
+- Unit.
+- Inclusion Rules.
+- Exclusion Rules.
+- Deduplication Rules.
+- Time Window.
+- Data Source.
+- Known Limitation.
+
+Không hiển thị tỷ lệ không có mẫu số.
+
+Khi mẫu số bằng 0:
+
+- Hiển thị N/A.
+- Giải thích chưa đủ dữ liệu.
+- Không tự biến thành 0% hoặc 100%.
+
+Mọi chỉ số phải truy xuất được nguồn tính toán.
+
+---
+
+## 22. EXECUTIVE OVERVIEW
+
+Các KPI cốt lõi:
+
+### Traffic & Participation
+
+- Recorded landing views.
+- Anonymous journeys nếu đo được.
+- Discovery sessions.
+- Human demo test participants nếu có nghiên cứu.
+
+Không đồng nhất các chỉ số này với nhau.
+
+### Product Usage
+
+- Food Session submissions.
+- Food Sessions có kết quả.
+- Surprise Me sessions.
+- Explore Map opens.
+- Vendor profile opens.
+- Google Maps search clicks.
+- Directions clicks.
+
+### Product Quality
+
+- Empty result rate.
+- Error rate.
+- Median search-to-result duration.
+- Median user task completion time, nếu có nghiên cứu hợp lệ.
+- Information accuracy feedback.
+- Satisfaction score nếu có khảo sát.
+
+### Fair Discovery
+
+- Eligible Vendor Coverage.
+- Generated Recommendation Coverage.
+- Actual Impression Coverage.
+- Exposure Rate Distribution.
+- Cold-start Vendor Coverage.
+
+### Social Impact Signals
+
+- First-discovery self-reports.
+- Self-reported visits.
+- Self-reported purchases.
+- Vendor-confirmed outcomes nếu có bằng chứng thật.
+
+Không hiển thị doanh thu tạo ra nếu không có dữ liệu hợp lệ.
+
+---
+
+## 23. USER JOURNEY ANALYTICS
+
+Phân tích ba hành trình độc lập.
+
+### Journey A — Food Session
+
+Enter Food Session → Submit Filters → Results Presented → Recommendation Impression → Vendor Profile hoặc Navigation.
+
+### Journey B — Surprise Me
+
+Start Surprise → Reveal → Actual Impression → Profile hoặc Navigation.
+
+Reroll là nhánh hành vi trong phiên, không phải một phiên mới.
+
+### Journey C — Explore Map
+
+Open Explore → Search hoặc Filter → Select Marker/List → Quick Preview → Profile hoặc Navigation.
+
+Không ép mọi người dùng phải đi qua Vendor Profile trước khi chỉ đường.
+
+Một số người dùng có thể mở Navigation trực tiếp từ Vendor Card hoặc Quick Preview.
+
+Funnel phải hỗ trợ đường đi tùy chọn phù hợp, không đánh giá nhầm nhánh tắt hợp lệ thành rời bỏ website.
+
+Đối với conversion funnel:
+
+- Sử dụng cùng cohort.
+- Cùng đơn vị phân tích.
+- Cùng cửa sổ thời gian.
+- Cùng quy tắc nhận diện phiên.
+- Kiểm tra thứ tự sự kiện.
+
+Không chia tổng số event của giai đoạn sau cho số người dùng của giai đoạn trước nếu hai nhóm không liên kết được.
+
+---
+
+## 24. FOOD SESSION PERFORMANCE
+
+Phân tích:
+
+- Số phiên được submit hợp lệ.
+- Số phiên có ít nhất một kết quả.
+- Số phiên không có kết quả.
+- Số phiên lỗi.
+- Kích thước eligible pool.
+- Số quán được đề xuất.
+- Phân bố số kết quả từ 0 đến 5.
+- Bộ lọc được chọn.
+- Các tổ hợp bộ lọc phổ biến.
+- Lý do không tìm thấy kết quả.
+- Profile engagement.
+- Direction intent.
+
+Công thức:
+
+Result Success Rate = Số phiên hợp lệ có kết quả / Số phiên submit hợp lệ.
+
+Empty Result Rate = Số phiên không có kết quả / Số phiên submit hợp lệ.
+
+Phải phân biệt:
+
+- Empty result hợp lệ vì không có quán đáp ứng nhu cầu.
+- System failure do lỗi kỹ thuật.
+
+Không tính empty result là system error.
+
+Không tự nới điều kiện lọc để giảm Empty Result Rate.
+
+Đo riêng:
+
+- Server Processing Time.
+- Search-to-Result Time.
+- Human Decision Time.
+
+Không sử dụng thời gian xử lý API thay cho thời gian sinh viên ra quyết định.
+
+---
+
+## 25. SURPRISE ME ANALYTICS
+
+Phân tích:
+
+- Tổng số phiên.
+- Initial Reveal Success Rate.
+- Phiên sử dụng reroll thứ nhất.
+- Phiên sử dụng reroll thứ hai.
+- Tỷ lệ hết ứng viên.
+- Tỷ lệ đạt giới hạn reveal.
+- Profile opens.
+- Navigation intent.
+
+Công thức:
+
+Reroll Adoption Rate = Số phiên có ít nhất một reroll hợp lệ / Số phiên có reveal ban đầu hợp lệ.
+
+Second Reroll Rate phải có mẫu số được định nghĩa rõ.
+
+Không suy luận:
+
+- Reroll đồng nghĩa người dùng không hài lòng.
+- Không reroll đồng nghĩa người dùng hài lòng.
+- Reveal đồng nghĩa người dùng đã chọn quán.
+
+Nếu muốn đo mức độ hài lòng, sử dụng phản hồi tự nguyện.
+
+Không thay đổi giới hạn hai reroll.
+
+---
+
+## 26. EXPLORE MAP & NAVIGATION ANALYTICS
+
+Đo lường:
+
+- Map Open.
+- Map Ready Rate.
+- Map Search.
+- Search Result Rate.
+- Smart Filter Usage.
+- Marker Selection.
+- Shared Landmark Selection.
+- List Selection.
+- Quick Preview.
+- Vendor Profile.
+- External Maps Search.
+- Coordinate Directions.
+- Address Directions.
+- Landmark Directions.
+- Fallback Usage.
+
+Tách riêng từng loại Navigation.
+
+Không tính Search Only là Directions.
+
+Không tính marker hiển thị trên bản đồ là Fair Discovery Impression.
+
+Không tính một mốc chung là nhiều địa điểm vật lý khác nhau.
+
+Phân tích Data Coverage:
+
+- Tổng hồ sơ.
+- Hồ sơ có tọa độ.
+- Tọa độ địa lý duy nhất.
+- Số mốc dùng chung.
+- Số hồ sơ có địa chỉ tham khảo.
+- Số hồ sơ có chỉ đường.
+- Số hồ sơ chỉ mở tìm kiếm.
+- Số hồ sơ chưa đủ thông tin.
+
+Kế thừa kết quả G5D mới nhất.
+
+Không hard-code 127, 56, 122 hoặc các số liệu có thể thay đổi.
+
+---
+
+## 27. VENDOR ENGAGEMENT ANALYTICS
+
+Cho phép quản trị viên phân tích:
+
+- Eligibility Count.
+- Generated Count.
+- Actual Impression Count.
+- Profile Open Count.
+- Directions Click Count.
+- External Search Count.
+- Voluntary Feedback Count.
+- First Discovery Count.
+
+Tách chỉ số theo phương thức khám phá.
+
+Không trộn Explore Map engagement với Food Session recommendation exposure.
+
+Đối với Profile Open Rate hoặc Direction Click Rate, sử dụng các cặp session/vendor có thể liên kết hợp lệ.
+
+Nếu một lượt chỉ đường phát sinh trực tiếp từ Explore Map và không có Recommendation Impression, không được tùy tiện đưa vào mẫu số hoặc tử số của Food Session impression conversion.
+
+Không xây dựng bảng xếp hạng công khai theo độ nổi tiếng.
+
+Không biến Analytics thành hệ thống ưu tiên quán có nhiều click.
+
+---
+
+## 28. DASHBOARD VISUAL DESIGN
+
+Tuân thủ Final Design Lock:
+
+- Contemporary Saigon.
+- Deep Forest Green.
+- Warm Ivory.
+- Ochre Accent.
+- Terracotta Accent.
+- Typography đã được nghiệm thu.
+
+Dashboard cần mang tính editorial, rõ ràng và chuyên nghiệp.
+
+Ưu tiên:
+
+- KPI cards có chọn lọc.
+- Horizontal bar charts.
+- Time-series charts.
+- Journey funnels.
+- Distribution charts.
+- Comparison charts.
+- Tables có sorting và pagination.
+- Metric definitions trong tooltip hoặc popover.
+
+Không sử dụng biểu đồ 3D.
+
+Không tạo hiệu ứng chuyển động làm khó đọc số liệu.
+
+Không lạm dụng glassmorphism.
+
+Không tạo quá nhiều card giống nhau.
+
+Biểu đồ phải có:
+
+- Tiêu đề có ý nghĩa.
+- Đơn vị đo.
+- Nhãn trục.
+- Legend nếu cần.
+- Mẫu số hoặc sample size.
+- Nguồn dữ liệu.
+- Trạng thái dữ liệu.
+- Accessible contrast.
+
+---
+
+## 29. EMPTY, LOW-SAMPLE & ERROR STATES
+
+Nếu chưa có dữ liệu người dùng thật:
+
+Hiển thị:
+
+"Chưa có dữ liệu sử dụng thực tế trong khoảng thời gian này."
+
+Cung cấp khả năng:
+
+- Xem dữ liệu mô phỏng trong chế độ riêng.
+- Xem hướng dẫn thu thập dữ liệu.
+- Xem định nghĩa KPI.
+- Thay đổi bộ lọc.
+
+Không điền số liệu ngẫu nhiên vào dashboard mặc định.
+
+Khi sample size nhỏ, hiển thị cảnh báo phù hợp.
+
+Không khẳng định một xu hướng có ý nghĩa thống kê chỉ từ vài phiên.
+
+---
+
+## 30. PHASE 6B CHECKPOINT
+
+Kiểm tra:
+
+- Dashboard tải dữ liệu SQLite thực tế.
+- Filter thay đổi đúng tất cả biểu đồ liên quan.
+- KPI cards và tables dùng cùng Metric Dictionary.
+- Không có dữ liệu test trong Human Usage View.
+- Không có tỷ lệ với mẫu số sai.
+- Không lỗi responsive.
+- Không rò rỉ dữ liệu nội bộ.
+
+Tạo screenshots Desktop và Mobile.
+
+Chuyển 6C sau khi Product Analytics Foundation hoạt động ổn định.
+
+---
+
+# PHẦN IV. PHASE 6C — FAIR DISCOVERY EVALUATION LAB
+
+## 31. MỤC TIÊU
+
+Đây là hạng mục nghiên cứu cốt lõi của Phase 6.
+
+Xây dựng khả năng đánh giá Fair Discovery để trả lời:
+
+- Thuật toán có phân bổ cơ hội khám phá rộng hơn không?
+- Người bán ít được hiển thị có thêm cơ hội trong nhóm phù hợp không?
+- Chất lượng đề xuất có bị đánh đổi quá mức không?
+- Người bán mới được xử lý như thế nào?
+- Kết quả có phụ thuộc bất hợp lý vào lịch sử exposure không?
+- Sự công bằng có khác nhau giữa Food Session và Surprise Me không?
+
+Không kết luận thuật toán công bằng chỉ vì có thành phần exposure trong công thức.
+
+Phải có phương pháp đo lường và bằng chứng.
+
+---
+
+## 32. ALGORITHM LOCK
+
+Đối chiếu công thức thực tế đang được sử dụng với FAIR_DISCOVERY.md và các Decision đã phê duyệt.
+
+Công thức tham chiếu trong Source Pack V3.0:
+
+N = Số phiên khác nhau mà người bán đủ điều kiện.
+
+I = Số phiên đủ điều kiện có actual impression hợp lệ.
+
+Raw Exposure Rate = I/N, khi N > 0.
+
+Smoothed Exposure:
+
+E = (I + 2)/(N + 4).
+
+Fairness Priority:
+
+F = 1 − E.
+
+Surprise Me Weight:
+
+w = 0.2 + 0.8F.
+
+Các giá trị tham chiếu:
+
+- Rolling History Window: 28 ngày.
+- Relevance Band Width: 10 điểm.
+- New Vendor Prior Exposure: 0.5.
+- Impression Threshold: 50% trong ít nhất 1 giây liên tục.
+
+Relevance:
+
+R = 100 × Số optional preferences phù hợp / Tổng optional preferences được chọn.
+
+Nếu không chọn optional preferences, R = 100.
+
+Đây là đặc tả tham chiếu đã có trong Source Pack.
+
+Nếu repository có quyết định thay thế được phê duyệt, sử dụng quyết định mới và ghi rõ nguồn.
+
+Không ghi đè thuật toán hiện tại chỉ vì nó khác tài liệu cũ.
+
+Nếu tồn tại sai lệch không có quyết định phê duyệt, báo cáo blocker.
+
+---
+
+## 33. EXPOSURE MEASUREMENT CONTRACT
+
+Giữ nguyên:
+
+0 ≤ I ≤ N.
+
+Không âm thầm clamp dữ liệu lỗi.
+
+Nếu I > N:
+
+- Đánh dấu Data Integrity Error.
+- Truy tìm nguyên nhân.
+- Không sử dụng bản ghi lỗi cho đánh giá thuật toán.
+- Không xóa bằng chứng lỗi.
+
+Phân biệt:
+
+- N = 0: chưa có nhu cầu đủ điều kiện được ghi nhận.
+- N > 0, I = 0: có cơ hội đủ điều kiện nhưng chưa có impression.
+- N > 0, I > 0: đã có exposure quan sát được.
+
+Không coi N = 0 là bằng chứng người bán bị đối xử thiếu công bằng.
+
+Không coi mọi người bán cần đạt số lượt hiển thị bằng nhau.
+
+Một quán có nhu cầu phù hợp ít hơn có thể hợp lý khi nhận ít lượt hiển thị hơn.
+
+Đánh giá công bằng dựa trên cơ hội đủ điều kiện và mức độ phù hợp tương đương.
+
+---
+
+## 34. RELEVANCE PROTECTION AUDIT
+
+Kiểm chứng:
+
+1. Hard Constraints luôn được xử lý trước.
+2. Eligible Pool được xác định trước giới hạn kết quả.
+3. Mỗi vendor được đại diện bằng matched item hợp lệ.
+4. Relevance được tính đúng Decision.
+5. Relevance Bands được tạo đúng.
+6. Exposure Priority chỉ hoạt động trong phạm vi Business Rules.
+7. Không ưu tiên một quán không phù hợp chỉ vì ít exposure.
+
+Ví dụ kiểm thử:
+
+Người dùng chọn món chay, giá tối đa 35.000đ.
+
+Một quán không đáp ứng điều kiện chay phải bị loại ngay cả khi chưa từng xuất hiện.
+
+Không cho phép Fair Discovery vượt Hard Constraints.
+
+Không đưa tọa độ có sẵn, mức A/B/C/D, số lượt click hoặc mức độ nổi tiếng thành yếu tố ranking mới nếu chưa được duyệt.
+
+---
+
+## 35. FAIR DISCOVERY METRICS
+
+### A. Eligible Vendor Coverage
+
+Xác định số người bán khác nhau từng đủ điều kiện trong cửa sổ phân tích.
+
+Chỉ sử dụng catalog hợp lệ theo mode tương ứng.
+
+### B. Generated Recommendation Coverage
+
+Số người bán đủ điều kiện từng được tạo đề xuất chia cho tổng số người bán từng đủ điều kiện.
+
+### C. Actual Impression Coverage
+
+Số người bán đủ điều kiện từng có actual impression chia cho tổng số người bán từng đủ điều kiện.
+
+### D. Never-Exposed Eligible Vendors
+
+Số người bán có N > 0 nhưng I = 0.
+
+### E. Exposure Distribution
+
+Phân bố Raw Exposure Rate và Smoothed Exposure trong các nhóm có thể so sánh.
+
+Hiển thị N, I và sample size.
+
+### F. Cold-Start Coverage
+
+Đo cơ hội tiếp cận của người bán mới trong phạm vi các phiên đủ điều kiện.
+
+Định nghĩa new vendor phải lấy từ Business Rules hoặc được ghi nhận rõ trong cấu hình phân tích.
+
+Không tự tạo ngưỡng thời gian rồi tuyên bố đã được Product Owner phê duyệt.
+
+### G. Position Exposure
+
+Phân tích mức độ hiển thị theo vị trí thẻ.
+
+Kiểm tra hiệu quả cơ chế xoay vị trí theo session hash nếu đang được sử dụng.
+
+### H. Relevance Preservation
+
+Đo điểm relevance của kết quả được tạo và phân bố theo band.
+
+### I. Hard Constraint Violation Rate
+
+Số kết quả vi phạm Hard Constraints / Tổng kết quả được kiểm tra.
+
+Mục tiêu bắt buộc: 0 vi phạm.
+
+---
+
+## 36. ADVANCED FAIRNESS DIAGNOSTICS
+
+Có thể triển khai thêm các chỉ số nghiên cứu:
+
+- Standard Deviation của Exposure Rate.
+- Interquartile Range.
+- Top-k Exposure Concentration.
+- Gini Coefficient.
+- Jain's Fairness Index.
+
+Đây là chỉ số chẩn đoán bổ sung được đề xuất trong Phase 6, không phải thành phần thuật toán xếp hạng.
+
+Chỉ sử dụng nếu có thể giải thích đúng ý nghĩa.
+
+Không tính công bằng trên toàn bộ người bán có nhu cầu khác biệt một cách thiếu kiểm soát.
+
+Ưu tiên so sánh:
+
+- Cùng mode.
+- Cùng nhóm danh mục.
+- Cùng cửa sổ thời gian.
+- Cùng hoặc tương đương về relevance.
+- Có sample size đủ để diễn giải.
+
+Đối với Jain's Fairness Index:
+
+J = (Tổng xᵢ)² / (n × Tổng xᵢ²).
+
+Trong đó xᵢ phải là đại lượng exposure được xác định rõ cho nhóm so sánh.
+
+Nếu tất cả xᵢ bằng 0 hoặc không có quan sát hợp lệ, kết quả là N/A.
+
+Không trình bày Jain hoặc Gini như bằng chứng rằng mọi người bán có doanh thu bằng nhau.
+
+Không bắt buộc triển khai tất cả chỉ số nâng cao nếu chưa cần thiết cho MVP.
+
+---
+
+## 37. FAIR DISCOVERY COUNTERFACTUAL EXPERIMENT
+
+Xây dựng Offline Evaluation Lab.
+
+Mục tiêu so sánh:
+
+### Algorithm A — Relevance-only Baseline
+
+- Cùng Hard Constraints.
+- Cùng Eligible Pool.
+- Cùng matched item.
+- Ưu tiên relevance.
+- Tie-breaking cố định, có mô tả và có thể tái lập.
+- Không sử dụng Exposure Priority.
+
+### Algorithm B — GÓC ĂN NGON Fair Discovery
+
+- Cùng Hard Constraints.
+- Cùng Eligible Pool.
+- Cùng matched item.
+- Sử dụng Relevance Band và Exposure Policy theo thuật toán đã duyệt.
+
+Hai thuật toán phải xử lý cùng chuỗi nhu cầu.
+
+Không so sánh hai thuật toán sử dụng hai tập người bán khác nhau.
+
+Không mô phỏng baseline cố tình vi phạm Hard Constraints.
+
+Không tạo baseline yếu một cách phi lý nhằm làm đẹp kết quả Fair Discovery.
+
+Bổ sung sensitivity check với phương pháp phá hòa ngẫu nhiên có seed hoặc luân phiên nếu phù hợp để kiểm tra liệu kết quả có phụ thuộc cách thiết kế baseline hay không.
+
+Không gọi Algorithm A là thuật toán của Google Maps, GrabFood, ShopeeFood hoặc bất kỳ đối thủ nào.
+
+Đây là baseline nghiên cứu do nhóm xây dựng.
+
+---
+
+## 38. EXPERIMENT DATASET
+
+Sử dụng một trong các nguồn:
+
+- Deterministic Test Fixtures.
+- Synthetic Simulation Sessions.
+- Anonymized Human Demo Test Intents, nếu có quyền phù hợp.
+
+Tách riêng từng dataset.
+
+Không trộn và báo cáo thành một nhóm người dùng thực tế.
+
+Có thể benchmark với 100, 500 và 1.000 phiên mô phỏng như các cấu hình thử nghiệm được đề xuất.
+
+Các kịch bản phải bao phủ:
+
+- Nhu cầu phổ biến.
+- Nhu cầu hiếm.
+- Tập ứng viên ít hơn 5.
+- Tập ứng viên lớn hơn 5.
+- Không có ứng viên.
+- Các quán có relevance bằng nhau.
+- Các quán thuộc nhiều relevance bands.
+- Người bán mới.
+- Người bán có historical exposure cao.
+- Người bán có historical exposure thấp.
+- Sự thay đổi nhu cầu theo danh mục.
+
+Không nhân bản một phiên duy nhất thành 1.000 phiên rồi tuyên bố tập kiểm thử đa dạng.
+
+Ghi rõ seed, cấu hình, nguồn dữ liệu và số phiên thực tế đã chạy.
+
+---
+
+## 39. SIMULATION EXPOSURE POLICY
+
+Offline simulation không có hành vi nhìn thấy card thật.
+
+Do đó, cần phân biệt:
+
+- Simulated Generation.
+- Simulated Impression.
+- Observed Human Impression.
+
+Nếu giả định tất cả card được generate đều được nhìn thấy, ghi rõ đây là giả định của simulation.
+
+Nếu sử dụng mô hình visibility theo vị trí, áp dụng cùng mô hình cho cả hai thuật toán.
+
+Không mô tả simulated impression là hành vi người dùng thật.
+
+Mỗi thuật toán phải có exposure history riêng trong simulation.
+
+Không dùng lịch sử exposure của Algorithm B để điều khiển Algorithm A.
+
+Không cập nhật kết quả simulation vào exposure ledger đang phục vụ người dùng thật.
+
+Không làm thay đổi kết quả Food Session của bản Demo sau khi chạy experiment.
+
+Sử dụng database hoặc namespace biệt lập.
+
+---
+
+## 40. SURPRISE ME COUNTERFACTUAL
+
+Đánh giá Surprise Me riêng với Food Session.
+
+Baseline phù hợp có thể là lựa chọn đồng đều trong cùng relevance band.
+
+Fair Discovery sử dụng weighted selection đã được duyệt.
+
+Cả hai phải giữ nguyên:
+
+- Hard Constraints.
+- Candidate Pool.
+- Relevance Protection.
+- Không lặp vendor.
+- Tối đa 3 reveal mỗi phiên.
+- Revalidation.
+- Session isolation.
+
+Sử dụng deterministic random seeds để kết quả có thể tái lập.
+
+So sánh:
+
+- Vendor Coverage.
+- Exposure Distribution.
+- Repeat Violation.
+- Hard Constraint Violation.
+- Relevance Distribution.
+- Cold-start Opportunity.
+
+Không tuyên bố Surprise Me tối ưu tuyệt đối.
+
+---
+
+## 41. EXPERIMENT RESULTS
+
+Dashboard Evaluation Lab phải hiển thị kết quả được tính từ quá trình chạy thực tế.
+
+Bảng so sánh tối thiểu:
+
+| Metric | Baseline | Fair Discovery | Difference |
+|---|---|---|---|
+| Sessions processed | Actual | Actual | — |
+| Eligible vendors | Actual | Actual | — |
+| Generated coverage | Actual | Actual | Computed |
+| Simulated impression coverage | Actual | Actual | Computed |
+| Never-exposed eligible vendors | Actual | Actual | Computed |
+| Mean generated relevance | Actual | Actual | Computed |
+| Hard constraint violations | Actual | Actual | Computed |
+| Average results per session | Actual | Actual | Computed |
+| Exposure dispersion | Actual | Actual | Computed |
+
+Không điền sẵn con số mong muốn.
+
+Nếu Fair Discovery không vượt baseline ở một chỉ số, trình bày trung thực.
+
+Phân tích các tình huống:
+
+- Fairness tăng nhưng relevance thay đổi.
+- Coverage tăng nhưng một số nhóm người bán vẫn ít exposure.
+- Nhu cầu quá tập trung.
+- Eligible Pool quá nhỏ.
+- Cold-start chưa đủ dữ liệu.
+- Kết quả khác nhau giữa các seed.
+
+Không tự chỉnh thuật toán để đảo ngược một kết quả bất lợi.
+
+Nếu đề xuất thay đổi công thức, ghi vào Improvement Backlog để Product Owner quyết định.
+
+---
+
+## 42. REPRODUCIBILITY
+
+Mỗi experiment phải lưu:
+
+- Experiment ID.
+- Dataset Identifier.
+- Dataset Hash nếu phù hợp.
+- Algorithm Version.
+- Business Rule Version.
+- Random Seed.
+- Parameters.
+- Session Count.
+- Run Time.
+- Result Summary.
+- Environment.
+- Known Assumptions.
+
+Cho phép chạy lại bằng script hoặc giao diện quản trị có quyền phù hợp.
+
+Không yêu cầu chạy 1.000 phiên simulation ngay trên frontend.
+
+Không làm chậm website người dùng khi mở Analytics Dashboard.
+
+---
+
+## 43. FAIR DISCOVERY PRESENTATION OUTPUT
+
+Chuẩn bị các biểu đồ có thể sử dụng trong bài thuyết trình:
+
+1. Exposure Distribution Comparison.
+2. Vendor Coverage Comparison.
+3. Never-Exposed Vendor Comparison.
+4. Relevance Preservation Comparison.
+5. Cold-start Opportunity.
+6. Hard Constraint Validation.
+
+Cho phép xuất dữ liệu hoặc hình biểu đồ phù hợp.
+
+Mỗi biểu đồ phải ghi:
+
+- Simulation hoặc observed data.
+- Số phiên.
+- Số người bán đủ điều kiện.
+- Phương pháp baseline.
+- Cửa sổ hoặc kịch bản kiểm thử.
+
+Không sử dụng tiêu đề như:
+
+"Fair Discovery giúp tăng doanh thu 50%".
+
+Chỉ sử dụng kết luận đúng với dữ liệu, ví dụ:
+
+"Trong kịch bản mô phỏng X, Fair Discovery phân bổ lượt đề xuất đến nhiều người bán đủ điều kiện hơn so với baseline Y."
+
+Chỉ dùng câu trên nếu kết quả thực tế hỗ trợ.
+
+---
+
+## 44. PHASE 6C CHECKPOINT
+
+Yêu cầu:
+
+- Thuật toán gốc được bảo toàn.
+- N/I có thể đối soát.
+- Simulation không ảnh hưởng dữ liệu thật.
+- Counterfactual có thể tái lập.
+- Baseline hợp lý.
+- Kết quả không bị hard-code.
+- Không có claim vượt quá bằng chứng.
+
+Tạo hoặc cập nhật:
+
+- FAIR_DISCOVERY_EVALUATION.md.
+- FAIR_DISCOVERY_EXPERIMENT_PROTOCOL.md.
+- FAIR_DISCOVERY_EXPERIMENT_RESULTS.md.
+
+Tiếp tục Phase 6D sau khi hệ thống đánh giá hoạt động.
+
+---
+
+# PHẦN V. PHASE 6D — SOCIAL IMPACT & USER RESEARCH
+
+## 45. SOCIAL IMPACT THEORY OF CHANGE
+
+Xây dựng mô hình đánh giá tác động xã hội của GÓC ĂN NGON.
+
+### Problem
+
+Sinh viên gặp khó khăn trong việc lựa chọn món ăn phù hợp.
+
+Người bán nhỏ có thể bị hạn chế về khả năng hiện diện và tiếp cận khách hàng trên không gian số.
+
+Đây là vấn đề nghiên cứu của dự án, không tự trình bày như một kết luận đã được khảo sát chứng minh.
+
+### Intervention
+
+- Smart Filtering.
+- Fair Discovery.
+- Surprise Me.
+- Explore Map.
+- Vendor Profile.
+- Navigation.
+
+### Outputs
+
+- Kết quả đề xuất.
+- Hồ sơ được hiển thị.
+- Cơ hội khám phá.
+- Lượt mở hồ sơ.
+- Lượt yêu cầu tra cứu vị trí.
+
+### Short-term Outcomes
+
+- Giảm khó khăn khi ra quyết định.
+- Khám phá thêm hàng quán.
+- Tăng khả năng tiếp cận thông tin địa điểm.
+
+### Potential Longer-term Outcomes
+
+- Hỗ trợ hiện diện số.
+- Tăng cơ hội tiếp cận khách hàng.
+- Tiềm năng hỗ trợ sinh kế địa phương.
+
+Không đánh đồng Outputs với Outcomes hoặc Impact đã được chứng minh.
+
+---
+
+## 46. PRODUCT KPI — SOURCE RECONCILIATION
+
+Đọc KPI thực tế từ:
+
+- PRODUCT_KPI.md.
+- PROJECT_SPEC.md.
+- Kế hoạch triển khai V2.1.
+- Vision & Objectives.
+- IMC Plan.
+- Các quyết định Product Owner mới nhất.
+
+Kế hoạch V2.1 từng đề xuất:
+
+- 40–60 người sử dụng thật.
+- Giảm thời gian tìm món trung vị tối thiểu 30%.
+- Tỷ lệ hoàn thành tác vụ tối thiểu 80%.
+- Hài lòng trung bình tối thiểu 4/5.
+- 10 hồ sơ người bán đồng thuận và được sàng lọc.
+- Hướng đến 20 lượt mua được ghi nhận.
+
+Các mục tiêu trên thuộc kế hoạch trước khi điều chỉnh phạm vi Demo và cần được phân loại lại.
+
+Không tự xem chúng là kết quả đã đạt.
+
+Không dùng 127 Candidate Records thay thế 10 hồ sơ đã đồng thuận.
+
+Các KPI phụ thuộc Real Pilot hoặc sự đồng thuận người bán được đánh dấu DEFERRED nếu chưa đáp ứng.
+
+Nếu tồn tại KPI khác trong tài liệu team, thực hiện reconciliation:
+
+- Source.
+- Original Target.
+- Latest Approved Target.
+- Metric Definition.
+- Applicable Scope.
+- Measurement Readiness.
+
+Không tự chọn mục tiêu thuận lợi nhất.
+
+Dashboard phải phân biệt:
+
+- Target.
+- Actual.
+- Gap.
+- Measurement Status.
+
+---
+
+## 47. USER RESEARCH WORKSPACE
+
+Xây dựng khả năng ghi nhận hoặc nhập kết quả nghiên cứu UX có kiểm soát.
+
+Không cần xây dựng một nền tảng khảo sát phức tạp.
+
+Có thể sử dụng biểu mẫu nghiên cứu nội bộ hoặc CSV import được xác thực.
+
+Dữ liệu tối thiểu:
+
+- Anonymous Participant Code.
+- Research Task ID.
+- Method.
+- Task Order.
+- Start Time hoặc duration.
+- Completion Status.
+- Constraint Satisfaction.
+- Perceived Ease of Use.
+- Confidence.
+- Satisfaction.
+- Optional Feedback.
+
+Không yêu cầu tên thật, mã sinh viên, email hoặc số điện thoại nếu không cần thiết.
+
+Không coi một lần sử dụng website là một người tham gia nghiên cứu độc lập.
+
+---
+
+## 48. COMPARATIVE UX EXPERIMENT
+
+Thiết kế protocol so sánh hai phương thức tìm món.
+
+### Method A — Current Behavior
+
+Người tham gia sử dụng cách tìm món thông thường của họ.
+
+### Method B — GÓC ĂN NGON
+
+Người tham gia sử dụng website với nhiệm vụ tương đương.
+
+Nhiệm vụ mẫu:
+
+"Tìm một lựa chọn ăn uống có giá không quá 35.000đ, phù hợp nhu cầu và khu vực quanh FTU CSII."
+
+Có thể xây dựng nhiều nhiệm vụ tương đương về mức độ khó.
+
+Không dùng cùng một địa điểm đã biết cho phương thức thứ hai nếu điều đó tạo hiệu ứng học.
+
+Phân bổ thứ tự thử nghiệm:
+
+- Nhóm AB: phương thức thông thường trước.
+- Nhóm BA: GÓC ĂN NGON trước.
+
+Nếu có nhiều nhiệm vụ, xoay vòng thứ tự phù hợp.
+
+Giữ cùng:
+
+- Tiêu chí hoàn thành.
+- Mức độ khó.
+- Giới hạn thời gian.
+- Quy tắc hỗ trợ.
+- Cách ghi nhận thất bại.
+
+Không cố tình chọn nhiệm vụ khiến phương thức thông thường gặp bất lợi.
+
+---
+
+## 49. TASK SUCCESS DEFINITION
+
+Một tác vụ được xem là hoàn thành khi đáp ứng tiêu chí được xác định trước.
+
+Ví dụ:
+
+- Chọn được một quán hoặc món.
+- Phù hợp mức giá.
+- Phù hợp danh mục hoặc yêu cầu ăn uống.
+- Phù hợp khu vực.
+- Có phương án tra cứu vị trí đủ rõ theo nhiệm vụ.
+
+Đối với nhiệm vụ cần xác định quán có thật, phải có bước đối chiếu phù hợp.
+
+Không tính quán chưa xác định danh tính là một kết quả chắc chắn đúng.
+
+Không sử dụng dữ liệu mô phỏng như bằng chứng người tham gia đã tìm được một quán ngoài đời thực.
+
+Bấm nút chỉ đường không đồng nghĩa đã tới quán.
+
+Không bắt buộc người tham gia mua hoặc ăn món để hoàn thành nghiên cứu UX.
+
+---
+
+## 50. USER RESEARCH METRICS
+
+### A. Task Completion Rate
+
+Số tác vụ hoàn thành / Tổng tác vụ hợp lệ được giao.
+
+### B. Median Task Completion Time
+
+Trung vị thời gian của các tác vụ hoàn thành theo protocol.
+
+Báo cáo riêng các tác vụ thất bại hoặc timeout.
+
+Không âm thầm loại timeout rồi kết luận website nhanh hơn.
+
+### C. Time Reduction
+
+Time Reduction (%) = (Median Baseline Time − Median GÓC ĂN NGON Time) / Median Baseline Time × 100.
+
+Báo cáo số mẫu và phương pháp xử lý task thất bại.
+
+Nếu dữ liệu paired đầy đủ, có thể báo cáo thêm chênh lệch trong từng người tham gia.
+
+### D. Constraint Satisfaction Rate
+
+Tỷ lệ kết quả đáp ứng toàn bộ tiêu chí bắt buộc của nhiệm vụ.
+
+### E. Confidence Score
+
+Mức độ tự tin của người tham gia với lựa chọn, dựa trên câu hỏi nghiên cứu được định nghĩa rõ.
+
+### F. Satisfaction Score
+
+Điểm hài lòng từ khảo sát thực tế.
+
+### G. First Discovery Rate
+
+Tỷ lệ người phản hồi cho biết họ mới biết đến quán thông qua trải nghiệm này.
+
+Phải ghi mẫu số là số người hoặc lượt phản hồi hợp lệ tương ứng.
+
+Không mặc định mọi profile open là một lần khám phá quán mới.
+
+---
+
+## 51. VOLUNTARY FEEDBACK
+
+Tái sử dụng Feedback System hiện có.
+
+Có thể hỗ trợ câu hỏi:
+
+- Bạn có tìm được món phù hợp không?
+- Bạn mất bao lâu để chọn được món?
+- Bạn có biết đến quán này trước đó không?
+- Thông tin quán có hữu ích không?
+- Bạn có mở Google Maps để tra cứu không?
+- Bạn đã ghé quán chưa?
+- Bạn đã mua món chưa?
+
+Các câu hỏi liên quan đến ghé quán và mua hàng phải:
+
+- Tự nguyện.
+- Có lựa chọn chưa hoặc không muốn trả lời.
+- Không yêu cầu cung cấp bằng chứng mua hàng nếu không cần thiết.
+- Không tự động ghi nhận từ direction click.
+- Không gây áp lực phải mua hàng.
+
+Feedback giữ riêng tư theo D18.
+
+Không chuyển thành public star leaderboard.
+
+Không tự công bố nhận xét tiêu cực về người bán.
+
+---
+
+## 52. VENDOR IMPACT MEASUREMENT
+
+Xây dựng hệ thống chỉ số cho phía người bán.
+
+### Digital Presence
+
+- Hồ sơ người bán tồn tại.
+- Hồ sơ đủ thông tin.
+- Hồ sơ có thông tin vị trí.
+- Hồ sơ có nội dung được chấp thuận.
+
+Candidate record và hồ sơ đã đồng thuận phải được báo cáo riêng.
+
+### Discovery Opportunity
+
+- Eligible Sessions.
+- Generated Recommendations.
+- Actual Impressions.
+- Coverage.
+
+### Engagement
+
+- Profile Opens.
+- External Maps Searches.
+- Directions Clicks.
+
+### Behavioral Outcomes
+
+- Self-reported Visits.
+- Self-reported Purchases.
+- Vendor-confirmed Visits/Purchases nếu có dữ liệu hợp lệ.
+
+### Social Outcomes
+
+- Khả năng tiếp cận khách hàng mới.
+- Nhận diện số.
+- Phản hồi của người bán về tính hữu ích.
+
+Không tự tính doanh thu hoặc lợi nhuận từ lượt click.
+
+Không suy luận doanh số gia tăng do website nếu chưa có thiết kế nghiên cứu thích hợp.
+
+Nếu chưa có người bán đồng thuận tham gia đánh giá:
+
+Hiển thị trạng thái NOT MEASURED hoặc DEFERRED.
+
+---
+
+## 53. SOCIAL IMPACT EVIDENCE LEVELS
+
+Phân loại bằng chứng:
+
+### E0 — Product Capability
+
+Website có chức năng hỗ trợ khám phá hàng quán.
+
+### E1 — Simulation Evidence
+
+Thuật toán có kết quả trong môi trường mô phỏng có kiểm soát.
+
+### E2 — Observed Usage
+
+Người dùng thật tương tác với website trong phạm vi Demo.
+
+### E3 — Self-reported Outcome
+
+Người dùng tự nguyện xác nhận đã khám phá, ghé hoặc mua.
+
+### E4 — Independently Corroborated Outcome
+
+Kết quả được đối chiếu bổ sung với bằng chứng phù hợp hoặc người bán đồng thuận xác nhận.
+
+### E5 — Causal Impact
+
+Có phương pháp nghiên cứu đủ mạnh để đánh giá tác động do sản phẩm tạo ra.
+
+Các mức E0–E5 là khung phân loại bằng chứng được đề xuất cho Phase 6.
+
+Không phải hệ thống xếp hạng người bán.
+
+Không gán E5 chỉ vì website có nhiều người dùng.
+
+Trong phạm vi Functional MVP Demo, chấp nhận các mức bằng chứng phù hợp với dữ liệu thực tế.
+
+Không yêu cầu đạt E5 để nghiệm thu.
+
+---
+
+## 54. SOCIAL IMPACT DASHBOARD
+
+Hiển thị theo bốn nhóm:
+
+### Smart Choice
+
+- Task Completion.
+- Time Reduction.
+- Constraint Satisfaction.
+- User Confidence.
+
+### Fair Discovery
+
+- Eligible Vendor Coverage.
+- Actual Impression Coverage.
+- Exposure Distribution.
+- Relevance Preservation.
+
+### Local Discovery
+
+- Profile Engagement.
+- First Discovery.
+- Map Search.
+- Navigation Intent.
+
+### Social Outcomes
+
+- Self-reported Visit.
+- Self-reported Purchase.
+- Vendor Feedback.
+- Verified Outcomes nếu có.
+
+Mỗi nhóm phải thể hiện:
+
+- Mục tiêu.
+- Chỉ số.
+- Bằng chứng.
+- Số mẫu.
+- Giới hạn.
+- Trạng thái đo lường.
+
+Không tạo một Social Impact Score tổng hợp nếu chưa có phương pháp và trọng số được phê duyệt.
+
+---
+
+## 55. PHASE 6D CHECKPOINT
+
+Cung cấp:
+
+- User Research Protocol.
+- KPI Dictionary.
+- Research Data Template.
+- Social Impact Measurement Framework.
+- Dashboard.
+- Feedback Collection.
+- Limitations.
+
+Tài liệu tham chiếu:
+
+- USER_RESEARCH_PROTOCOL.md.
+- SOCIAL_IMPACT_MEASUREMENT.md.
+- PRODUCT_KPI.md.
+- USER_TEST_DATA_DICTIONARY.md.
+
+Không tạo bản khảo sát đã hoàn thành giả.
+
+Không tự khai báo đã khảo sát 40–60 sinh viên.
+
+Phase 6D có thể hoàn thành về khả năng thu thập và đo lường dù chưa có dữ liệu nghiên cứu thật.
+
+Kết quả nghiên cứu thực tế là một hạng mục riêng, có thể tiếp tục trong Phase 7.
+
+---
+
+# PHẦN VI. PHASE 6E — PRIVACY, SECURITY & REPORT MANAGEMENT
+
+## 56. ANALYTICS ACCESS CONTROL
+
+Tái sử dụng các vai trò RBAC hiện có.
+
+Không tự mở rộng role matrix.
+
+Phân biệt:
+
+- Quyền xem Analytics tổng hợp.
+- Quyền xem Event Logs chi tiết.
+- Quyền xuất báo cáo.
+- Quyền xem phản hồi riêng tư.
+- Quyền quản lý Community Reports.
+- Quyền chỉnh sửa dữ liệu người bán.
+
+Nếu role analyst chưa tồn tại, không tự tạo role chỉ vì Source Pack có đề cập.
+
+Ánh xạ chức năng xem Analytics vào quyền đã được phê duyệt hoặc đề xuất thay đổi để Product Owner xem xét.
+
+Mọi quyền phải được kiểm tra server-side.
+
+Không chỉ ẩn tab Analytics trên frontend.
+
+---
+
+## 57. ADMIN & INTERNAL PREVIEW SECURITY
+
+Kiểm tra:
+
+- Anonymous Access.
+- Expired Session.
+- Revoked Token.
+- Direct API Access.
+- Privilege Escalation.
+- IDOR.
+- Owner Bootstrap.
+- Cross-mode Access.
+- Candidate Database Leakage.
+- Analytics Export Authorization.
+
+Public Demo không được truy cập dữ liệu chi tiết của 127 Candidate Records thông qua Analytics endpoints.
+
+Không cho phép export làm lộ dữ liệu nội bộ.
+
+Không lưu token quản trị vào localStorage hoặc sessionStorage trái chính sách.
+
+Giữ nguyên Cache-Control: no-store cho dữ liệu nhạy cảm.
+
+---
+
+## 58. PRIVACY BY DESIGN
+
+Chỉ thu thập dữ liệu cần thiết.
+
+Không xây dựng:
+
+- Cross-site tracking.
+- Device fingerprinting.
+- Heatmap ghi lại nội dung người dùng nhập.
+- Session recording có thể chứa dữ liệu nhạy cảm.
+- Continuous GPS tracking.
+- Quảng cáo theo hồ sơ hành vi.
+- User profiling không thuộc phạm vi.
+
+Nếu cần thông báo hoặc sự đồng thuận cho Analytics và nghiên cứu, triển khai microcopy rõ ràng, dễ hiểu theo phạm vi phù hợp.
+
+Không làm giảm khả năng sử dụng các tính năng cốt lõi chỉ vì người dùng từ chối cung cấp phản hồi nghiên cứu tự nguyện.
+
+Không gửi dữ liệu nghiên cứu cho dịch vụ Analytics bên thứ ba nếu chưa được Product Owner phê duyệt.
+
+---
+
+## 59. DATA RETENTION & DELETION
+
+Đọc chính sách lưu giữ dữ liệu đã có.
+
+Phân biệt:
+
+- Discovery Session.
+- Anonymous Interaction Events.
+- Aggregated Analytics.
+- Research Responses.
+- Community Reports.
+- Consent Evidence.
+- Audit Logs.
+- Simulation Data.
+
+Nếu retention chưa được phê duyệt, lập đề xuất riêng cho từng nhóm dữ liệu.
+
+Không tự đặt thời hạn xóa vĩnh viễn rồi thực hiện trên dữ liệu hiện có.
+
+Thiết kế khả năng xóa hoặc ẩn danh hóa phù hợp.
+
+Đối với dữ liệu nghiên cứu có mã người tham gia, hỗ trợ quy trình xử lý yêu cầu rút khỏi nghiên cứu trong phạm vi cam kết.
+
+Không xóa bằng chứng kiểm toán hoặc dữ liệu gốc ngoài quyền được cấp.
+
+Không sử dụng việc xóa dữ liệu để thay đổi kết quả nghiên cứu.
+
+---
+
+## 60. REPORT MANAGEMENT
+
+Tái sử dụng Community Reports và cơ chế moderation Phase 5.
+
+Kiểm tra:
+
+- Incorrect Location.
+- Vendor Moved.
+- Closed Business.
+- Incorrect Price.
+- Incorrect Menu.
+- Incorrect Schedule.
+- Duplicate Listing.
+- Safety Concern.
+- Other Information Issue.
+
+Cho phép phân loại severity theo chính sách hiện có.
+
+Bảo toàn D13 và BR11/20 đối với Real Pilot và Published Vendor.
+
+Đối với Candidate Records trong Internal Preview, áp dụng cơ chế chặn hoặc cảnh báo phù hợp đã được phê duyệt; không tự chuyển candidate sang published hoặc trạng thái thực địa.
+
+Phản ánh nghiêm trọng phải được đưa vào quy trình ưu tiên xử lý phù hợp.
+
+Không tự động kết luận quán vi phạm chỉ từ một phản ánh chưa xác minh.
+
+Không đăng cáo buộc công khai.
+
+Không tạo Food Safety Score.
+
+Không tự khôi phục hồ sơ bị chặn nếu chưa qua quy trình review cần thiết.
+
+---
+
+## 61. REPORT ANALYTICS
+
+Đo lường:
+
+- Số phản ánh được gửi.
+- Phản ánh hợp lệ.
+- Phản ánh đang xử lý.
+- Phản ánh đã giải quyết.
+- Phân loại vấn đề.
+- Time to First Review nếu đủ dữ liệu.
+- Time to Resolution.
+- Số lần chỉnh sửa vị trí.
+- Số hồ sơ cần bổ sung dữ liệu.
+
+Không gọi tất cả phản ánh là lỗi đã được xác minh.
+
+Không dùng số phản ánh thô để xếp hạng tiêu cực người bán.
+
+Nếu không có báo cáo thật, hiển thị empty state.
+
+---
+
+## 62. ANALYTICS API SECURITY
+
+Kiểm tra:
+
+- Schema Validation.
+- Parameterized SQL.
+- Rate Limiting.
+- Session Ownership.
+- Mode Enforcement.
+- Request Size Limits.
+- Query Date Range Limits.
+- Authorization.
+- Error Handling.
+- Cache Isolation.
+
+Không nhận:
+
+- Client-supplied aggregate counts.
+- Client-computed ranking.
+- Raw SQL từ query parameters.
+- Vendor ID không hợp lệ.
+- Event Origin không được phép.
+- Arbitrary filter expressions.
+
+Không trả stack trace hoặc secret về client.
+
+Nếu hệ thống Analytics lỗi:
+
+- Ghi log kỹ thuật tối thiểu.
+- Không làm hỏng toàn bộ giao diện người dùng.
+- Không tuyên bố event đã được lưu nếu ghi nhận thất bại.
+- Giữ atomicity đối với dữ liệu ảnh hưởng Fair Discovery.
+- Không tự tạo exposure thay thế khi có lỗi.
+
+---
+
+## 63. CSV & REPORT EXPORT
+
+Cho phép xuất báo cáo tổng hợp theo quyền phù hợp.
+
+Các export đề xuất:
+
+- Product KPI Summary.
+- Food Session Performance.
+- Surprise Me Performance.
+- Map & Navigation Summary.
+- Vendor Exposure Summary.
+- Fair Discovery Evaluation.
+- Social Impact Summary.
+- Research Aggregate Results.
+
+Mỗi export phải có:
+
+- Exported At.
+- Date Range.
+- Catalog Mode.
+- Event Origin.
+- Metric Version.
+- Sample Size.
+- Filters.
+- Data Source.
+- Known Limitations.
+
+CSV phải:
+
+- Hỗ trợ tiếng Việt UTF-8.
+- Escape dấu phẩy và dấu ngoặc kép đúng cách.
+- Chống CSV Formula Injection.
+- Không lộ secret.
+- Không lộ token.
+- Không chứa private contact.
+- Không chứa tài liệu đồng thuận.
+- Không xuất tọa độ cá nhân người dùng.
+
+Giá trị text bắt đầu bằng các ký tự công thức nguy hiểm phải được xử lý an toàn theo chính sách export.
+
+Không nhầm giá trị số âm hợp lệ với text có khả năng thực thi công thức.
+
+Mặc định ưu tiên export dữ liệu tổng hợp.
+
+---
+
+## 64. DEMO PRESENTATION VIEW
+
+Bổ sung khả năng xem Analytics phục vụ thuyết trình.
+
+Đây là chế độ trình bày báo cáo, không phải một hệ thống dữ liệu khác.
+
+Có thể hỗ trợ:
+
+- Executive Summary.
+- Fair Discovery Experiment Results.
+- Product Usage Metrics.
+- Location Coverage.
+- Social Impact Evidence.
+- Export biểu đồ hoặc snapshot.
+
+Nếu dùng Simulation Dataset:
+
+Hiển thị rõ "Dữ liệu mô phỏng".
+
+Nếu dùng Human Demo Test:
+
+Hiển thị rõ "Dữ liệu kiểm thử người dùng trên bản Demo".
+
+Nếu chưa có số liệu:
+
+Hiển thị trạng thái chưa đo lường.
+
+Không tạo nút randomize KPI để làm đẹp khi thuyết trình.
+
+Không cho phép chỉnh sửa trực tiếp Actual Metrics trên dashboard.
+
+Nếu xây dựng chế độ presentation có thể chia sẻ, chỉ cung cấp dữ liệu tổng hợp đã được phép; không cấp quyền Internal Preview hoặc Admin thông qua presentation URL.
+
+Không xây dựng slide thuyết trình hoàn chỉnh trong Phase 6 nếu không được yêu cầu.
+
+---
+
+## 65. PHASE 6E CHECKPOINT
+
+Kiểm tra:
+
+- RBAC.
+- API Security.
+- Report Privacy.
+- Candidate Isolation.
+- CSV Injection.
+- Secret Leakage.
+- Session Security.
+- Data Segmentation.
+- Research Data Privacy.
+- Owner Bootstrap.
+- Publication Gate.
+- Real Pilot Disable.
+
+Không yêu cầu live Supabase RLS test.
+
+Các bài kiểm thử Remote Supabase tiếp tục được ghi nhận DEFERRED.
+
+Bổ sung Security Test Report trong phạm vi SQLite Demo.
+
+---
+
+# PHẦN VII. PHASE 6F — FULL QA & DATA RECONCILIATION
+
+## 66. ANALYTICS DATA INTEGRITY TESTS
+
+Xây dựng deterministic test cases.
+
+Tối thiểu bao phủ:
+
+1. Một phiên đủ điều kiện nhưng không có recommendation.
+2. Recommendation được generate nhưng card chưa xuất hiện.
+3. Card xuất hiện dưới 50%.
+4. Card xuất hiện đủ 50% nhưng dưới một giây.
+5. Card đáp ứng đầy đủ impression threshold.
+6. Card bị ẩn giữa thời gian đo.
+7. Card xuất hiện khi tab bị ẩn.
+8. Refresh cùng phiên.
+9. Retry cùng event.
+10. Hai request trùng đồng thời.
+11. Vendor không thuộc recommendation.
+12. Vendor không thuộc Eligible Pool.
+13. Session không tồn tại.
+14. Session hết hạn.
+15. Vendor không còn đủ điều kiện hiển thị.
+16. Internal Preview candidate event.
+17. Synthetic Demo event.
+18. Simulation event.
+19. Human Demo Test event.
+20. Cross-mode event tampering.
+21. I > N.
+22. N = 0.
+23. Dashboard có mẫu số bằng 0.
+24. SQLite transaction rollback.
+25. Restart và truy xuất dữ liệu đã lưu.
+
+Expected Result phải được định nghĩa trước khi chạy.
+
+Không viết test chỉ để khớp kết quả đang có.
+
+---
+
+## 67. METRIC RECONCILIATION
+
+Sử dụng fixture có số liệu xác định được bằng tính toán thủ công.
+
+Ví dụ minh họa:
+
+- 10 phiên hợp lệ.
+- Quán A đủ điều kiện trong 8 phiên.
+- Quán A được generate trong 5 phiên.
+- Quán A có impression trong 3 phiên.
+
+Expected:
+
+N = 8.
+
+I = 3.
+
+Raw Exposure = 3/8 = 37.5%.
+
+Smoothed Exposure = (3 + 2)/(8 + 4) = 5/12.
+
+Generation Rate = 5/8 = 62.5%, nếu dùng cùng tập phiên đủ điều kiện.
+
+Thực hiện đối chiếu:
+
+- Raw database records.
+- Analytics Repository.
+- API Response.
+- Dashboard.
+- CSV Export.
+
+Tất cả phải khớp nhau theo Metric Definition.
+
+Không chấp nhận KPI Card và CSV có hai giá trị khác nhau mà không giải thích được.
+
+Fixture chỉ được dùng cho tests, không được trộn vào Human Usage Analytics.
+
+---
+
+## 68. FAIR DISCOVERY REGRESSION
+
+Chạy các bài kiểm thử thuật toán gốc.
+
+Xác minh:
+
+- Không thay đổi Hard Constraints.
+- Không thay đổi Food Session cap.
+- Không thay đổi Relevance Band Policy.
+- Không thay đổi Surprise Me weight trái quyết định.
+- Không thay đổi reroll limit.
+- Không thay đổi historical snapshot trong cùng phiên.
+- Không thay đổi tie-breaking trái đặc tả.
+- Không lặp vendor.
+- Không tạo phantom impression.
+- Không lấy Map Click thay Impression.
+
+Kiểm tra simulation không ghi vào exposure ledger phục vụ sản phẩm.
+
+Đối chiếu kết quả benchmark trước và sau Phase 6 trên cùng fixtures.
+
+---
+
+## 69. FULL PRODUCT REGRESSION
+
+Kiểm tra lại:
+
+- Homepage.
+- Food Session.
+- Smart Filtering.
+- Fair Discovery.
+- Surprise Me.
+- Explore Map.
+- Vendor Profile.
+- Google Maps Navigation.
+- Shared Landmark.
+- Smart Local Search.
+- Admin Dashboard.
+- Location Workspace.
+- Internal Preview.
+- Public Demo.
+- Authentication.
+- RBAC.
+- Publication Gate.
+- Pilot Kill Switch.
+- SQLite Backup & Recovery.
+
+Chạy toàn bộ bài kiểm thử đã có sau G5D.
+
+Không xóa test cũ.
+
+Không làm yếu assertion.
+
+Không sửa Business Rules để test PASS.
+
+---
+
+## 70. PERFORMANCE QA
+
+Đo trên production build của bản Demo khi có thể.
+
+Kiểm tra:
+
+- Event Recording Latency.
+- Analytics Query Latency.
+- Dashboard Initial Load.
+- Filter Response.
+- Chart Rendering.
+- CSV Export.
+- Database Growth.
+- Simulation Runtime.
+- Website Interaction Performance.
+
+Event Tracking không được chặn quá trình tìm món nếu đó là sự kiện analytics phụ trợ.
+
+Các event ảnh hưởng Fair Discovery vẫn phải tuân thủ transaction và integrity contract.
+
+Không thực hiện full-table scan không cần thiết khi dashboard mở nếu có thể sử dụng index hoặc query phù hợp.
+
+Không tải toàn bộ raw event ledger lên frontend.
+
+Nếu cần aggregate table, kiểm tra đồng bộ và khả năng rebuild.
+
+Không thêm caching làm lộ dữ liệu giữa các vai trò hoặc catalog modes.
+
+---
+
+## 71. VISUAL & RESPONSIVE QA
+
+Kiểm tra các viewport:
+
+- 1440px.
+- 1280px.
+- 1024px.
+- 768px.
+- 390px.
+- 360px.
+
+Kiểm tra:
+
+- KPI Cards.
+- Chart Labels.
+- Chart Legend.
+- Date Filters.
+- Data Tables.
+- Tooltips.
+- Export Actions.
+- Empty States.
+- Error States.
+- Dashboard Navigation.
+
+Không tràn ngang toàn trang ngoài thành phần bảng có vùng scroll chủ đích.
+
+Không cắt mất giá trị KPI.
+
+Không che các bộ lọc.
+
+Không tạo màu biểu đồ khó phân biệt.
+
+Kiểm tra keyboard navigation và reduced-motion phù hợp.
+
+Cung cấp bằng chứng screenshot thật.
+
+---
+
+## 72. FAILURE & RECOVERY TESTING
+
+Kiểm tra:
+
+- SQLite unavailable.
+- Event write failed.
+- Dashboard query failed.
+- Experiment interrupted.
+- CSV generation failed.
+- Browser mất kết nối.
+- Duplicate events sau reconnect.
+- Restart backend.
+- Session hết hạn giữa tác vụ.
+- Map provider unavailable.
+
+Hệ thống phải có trạng thái lỗi rõ ràng.
+
+Không hiển thị giá trị cached cũ như dữ liệu vừa được cập nhật.
+
+Không tạo số liệu giả thay thế khi truy vấn thất bại.
+
+Nếu SQLite mất dữ liệu sau redeploy do giới hạn môi trường, báo cáo đúng giới hạn và chuẩn bị cơ chế backup/recovery phù hợp Phase 7.
+
+Không tuyên bố đã có persistent cloud storage.
+
+---
+
+# PHẦN VIII. GATE 6 — ACCEPTANCE CRITERIA
+
+## 73. MA TRẬN NGHIỆM THU
+
+| ID | Acceptance Criterion |
+|---|---|
+| G6-01 | G5D đã được phê duyệt hợp lệ |
+| G6-02 | Baseline và checkpoint được bảo toàn |
+| G6-03 | Event Registry có định nghĩa rõ |
+| G6-04 | Event persistence hoạt động trên SQLite |
+| G6-05 | Catalog modes được phân tách |
+| G6-06 | Event origins được phân tách |
+| G6-07 | Eligibility và Generation được ghi riêng |
+| G6-08 | Actual Impression đúng D11 |
+| G6-09 | Refresh và retry không đếm trùng |
+| G6-10 | Concurrent requests bảo toàn dữ liệu |
+| G6-11 | N/I có thể đối soát, I không vượt N |
+| G6-12 | Metric Dictionary hoàn chỉnh |
+| G6-13 | Dashboard lấy dữ liệu thực tế |
+| G6-14 | Global Filters hoạt động chính xác |
+| G6-15 | Food Session Analytics chính xác |
+| G6-16 | Surprise Me Analytics chính xác |
+| G6-17 | Map & Navigation Analytics chính xác |
+| G6-18 | Search, Directions, Visit và Purchase được phân biệt |
+| G6-19 | Funnel dùng cohort và mẫu số phù hợp |
+| G6-20 | Công thức Fair Discovery được bảo toàn |
+| G6-21 | Relevance Protection được bảo toàn |
+| G6-22 | Counterfactual Baseline hợp lý |
+| G6-23 | Simulation có thể tái lập |
+| G6-24 | Simulation không làm nhiễm exposure ledger |
+| G6-25 | Fairness Metrics có sample size và định nghĩa |
+| G6-26 | Không có Hard Constraint Violation trong test |
+| G6-27 | Social Impact Framework hoàn chỉnh |
+| G6-28 | User Research Protocol có thể sử dụng |
+| G6-29 | Feedback thu thập đúng nguyên tắc tự nguyện |
+| G6-30 | KPI Targets và Actual Results tách biệt |
+| G6-31 | Không tạo claim tác động xã hội giả |
+| G6-32 | Analytics RBAC hoạt động |
+| G6-33 | Candidate Database Isolation được bảo toàn |
+| G6-34 | Community Reports được bảo vệ |
+| G6-35 | CSV Export an toàn |
+| G6-36 | Không rò rỉ secret hoặc dữ liệu cá nhân |
+| G6-37 | Privacy và retention policy được ghi nhận |
+| G6-38 | Responsive Dashboard đạt yêu cầu |
+| G6-39 | Performance phù hợp phạm vi Demo |
+| G6-40 | Full Product Regression đạt yêu cầu |
+| G6-41 | Build và TypeScript Check PASS |
+| G6-42 | Không yêu cầu Supabase |
+| G6-43 | Real Pilot tiếp tục khóa |
+| G6-44 | Không còn P0/P1 thuộc phạm vi Phase 6 |
+| G6-45 | Có đầy đủ tài liệu bàn giao Phase 7 |
+
+Đây là Acceptance Matrix bổ sung cho Phase 6.
+
+Không thay thế các Acceptance Criteria trước đó.
+
+Mỗi tiêu chí phải có:
+
+- Expected Result.
+- Actual Result.
+- Evidence.
+- Environment.
+- Status.
+- Remaining Limitation.
+
+Trạng thái cho phép:
+
+PASS / PARTIAL / FAIL / BLOCKED / NOT VERIFIED / DEFERRED.
+
+Không quy đổi NOT VERIFIED thành PASS.
+
+Không tự đánh dấu PASS chỉ vì đã có mã nguồn.
+
+---
+
+## 74. ACCEPTANCE INTERPRETATION
+
+Phân biệt ba nhóm nghiệm thu:
+
+### Engineering Readiness
+
+Khả năng hệ thống thu thập, lưu trữ, tính toán và hiển thị Analytics.
+
+### Experiment Readiness
+
+Khả năng thực hiện Fair Discovery Evaluation và User Research.
+
+### Empirical Evidence
+
+Dữ liệu người dùng và bằng chứng tác động thực tế đã thu thập.
+
+Một hệ thống có thể đạt Engineering Readiness dù chưa có nhiều dữ liệu người dùng.
+
+Không bắt buộc nhóm phải đạt toàn bộ KPI nghiên cứu thật trong Phase 6 nếu chưa tiến hành User Testing.
+
+Tuy nhiên, không được trình bày Empirical Evidence là đã hoàn thành nếu chưa có dữ liệu.
+
+Không phê duyệt Phase 6 khi có lỗi nghiêm trọng ảnh hưởng tính chính xác của event ledger hoặc bảo mật.
+
+---
+
+## 75. DEFECT MANAGEMENT
+
+Phân loại:
+
+P0 — Mất dữ liệu, rò rỉ dữ liệu, chiếm quyền hoặc hệ thống không thể hoạt động.
+
+P1 — Sai lệch dữ liệu nghiêm trọng, nhiễm simulation vào dữ liệu người dùng, vi phạm Business Rules hoặc chức năng cốt lõi không hoạt động.
+
+P2 — Lỗi UX, biểu đồ, performance hoặc chức năng thứ cấp.
+
+P3 — Cải tiến không thiết yếu.
+
+Khắc phục P0/P1 trong phạm vi Phase 6.
+
+Khắc phục P2 nếu cần đáp ứng Acceptance Criteria.
+
+Không mở rộng MVP để xử lý toàn bộ P3.
+
+Báo cáo root cause, fix và regression evidence.
+
+---
+
+# PHẦN IX. DOCUMENTATION & HANDOFF
+
+## 76. TÀI LIỆU BẮT BUỘC
+
+Ưu tiên tái sử dụng và cập nhật tài liệu hiện có.
+
+Các nội dung cần có:
+
+### Analytics
+
+- ANALYTICS_EVENT_REGISTRY.md.
+- ANALYTICS_DATA_MODEL.md.
+- ANALYTICS_METRIC_DICTIONARY.md.
+- PRODUCT_ANALYTICS_SPEC.md.
+
+### Fair Discovery
+
+- FAIR_DISCOVERY_EVALUATION.md.
+- FAIR_DISCOVERY_EXPERIMENT_PROTOCOL.md.
+- FAIR_DISCOVERY_EXPERIMENT_RESULTS.md.
+
+### Social Impact
+
+- SOCIAL_IMPACT_MEASUREMENT.md.
+- USER_RESEARCH_PROTOCOL.md.
+- USER_TEST_DATA_DICTIONARY.md.
+- PRODUCT_KPI.md.
+
+### Security & Acceptance
+
+- PHASE_6_SECURITY_TEST_REPORT.md.
+- PHASE_6_COMPLETION_REPORT.md.
+- GATE_6_ACCEPTANCE_REPORT.md.
+
+Không bắt buộc tạo mỗi nội dung thành một file riêng nếu có thể tích hợp hợp lý vào tài liệu hiện có.
+
+Không tạo báo cáo trùng lặp.
+
+Cập nhật:
+
+- DATABASE_SCHEMA.md.
+- API_CONTRACT.md hoặc tài liệu mapping.
+- ACCEPTANCE_CRITERIA.md.
+- IMPLEMENTATION_PLAN.md.
+- DECISIONS.md.
+- CHANGELOG.md.
+
+Mọi quyết định mới sử dụng Decision ID và revision tiếp theo thực tế.
+
+Không sửa lịch sử.
+
+---
+
+## 77. PRESENTATION EVIDENCE PACK
+
+Chuẩn bị một Evidence Pack phục vụ bài thuyết trình.
+
+Bao gồm các dữ liệu và biểu đồ có căn cứ:
+
+1. Core Product Usage.
+2. Food Session Funnel.
+3. Surprise Me Engagement.
+4. Map & Navigation Coverage.
+5. Fair Discovery vs Relevance-only Baseline.
+6. Relevance Preservation.
+7. Vendor Exposure Distribution.
+8. User Task Completion.
+9. Time Reduction nếu đã đo.
+10. Social Impact Evidence Ladder.
+
+Đối với dữ liệu chưa có:
+
+- Ghi NOT MEASURED.
+- Nêu cách đo.
+- Không tạo kết quả giả.
+
+Cho phép Product Owner truy cập các biểu đồ và số liệu phù hợp để sử dụng trong slide.
+
+Đề xuất câu diễn giải đúng phạm vi cho từng biểu đồ.
+
+Ví dụ:
+
+- Kết quả mô phỏng.
+- Kết quả kiểm thử người dùng trên Demo.
+- Dữ liệu tự báo cáo.
+- Định hướng kỳ vọng.
+
+Không nhầm lẫn giữa bốn loại bằng chứng.
+
+---
+
+## 78. PHASE 7 HANDOFF
+
+Chuẩn bị các đầu vào cần thiết cho Phase 7:
+
+- Stable Demo Build.
+- Analytics Enabled.
+- User Testing Protocol.
+- Research Data Templates.
+- Fair Discovery Experiment Results.
+- Product KPI Dashboard.
+- Social Impact Measurement.
+- Demo Presentation Evidence.
+- Backup & Recovery.
+- Security Test Results.
+- Known Limitations.
+- Remaining Defects.
+
+Liệt kê các công việc còn lại:
+
+- Human UX Testing.
+- Thu thập dữ liệu trải nghiệm thực tế.
+- Kiểm định Google Maps bằng thiết bị thực tế.
+- Product Owner Manual QA.
+- Production Build Optimization trong phạm vi Demo.
+- Demo Deployment.
+- Demo Rehearsal.
+- Final Presentation Readiness.
+- Final Documentation.
+
+Không tự kích hoạt Production hoặc Real Pilot.
+
+Không bắt đầu Phase 7 trong lượt Phase 6 nếu chưa được Product Owner phê duyệt.
+
+---
+
+## 79. BÁO CÁO KẾT QUẢ
+
+Báo cáo bằng tiếng Việt theo cấu trúc:
+
+### A. Executive Summary
+
+### B. G5D Preflight & Baseline
+
+### C. Analytics Architecture
+
+### D. Event Registry & Data Integrity
+
+### E. Product Analytics Dashboard
+
+### F. Food Session & Surprise Me Analytics
+
+### G. Explore Map & Navigation Analytics
+
+### H. Fair Discovery Algorithm Preservation
+
+### I. Fair Discovery Experiment Methodology
+
+### J. Actual Experiment Results
+
+### K. Social Impact Measurement
+
+### L. User Research Readiness & Actual Evidence
+
+### M. Security, Privacy & Reports
+
+### N. Performance & Responsive QA
+
+### O. Full Regression Results
+
+### P. Defect Register
+
+### Q. G6 Acceptance Matrix
+
+### R. Remaining Limitations & Deferred Scope
+
+### S. Product Owner Acceptance Checklist
+
+### T. Phase 7 Readiness
+
+Cung cấp:
+
+- Số test thực tế đã chạy.
+- Số test PASS.
+- Số test FAIL.
+- Số test NOT RUN.
+- Lệnh kiểm thử.
+- File thay đổi.
+- Database schema changes.
+- Screenshot thật.
+- Experiment configuration.
+- Kết quả đối soát KPI.
+
+Không chỉ báo cáo tổng số bài kiểm thử PASS mà bỏ qua các nhóm chưa được kiểm chứng.
+
+---
+
+## 80. GATE 6 FINAL VERDICT
+
+Sử dụng một trong ba trạng thái:
+
+### G6 — NOT READY
+
+Khi Analytics không đáng tin cậy, còn lỗi P0/P1 hoặc vi phạm các nguyên tắc dữ liệu.
+
+### G6 — CONDITIONAL ACCEPTANCE REVIEW
+
+Khi hệ thống cơ bản hoạt động nhưng còn giới hạn cần Product Owner trực tiếp kiểm tra hoặc chấp nhận.
+
+### G6 — READY FOR PRODUCT OWNER APPROVAL
+
+Khi Engineering Readiness và Experiment Readiness đã được kiểm chứng, không còn P0/P1 trong phạm vi Demo và các giới hạn Empirical Evidence được trình bày trung thực.
+
+Không tự phê duyệt thay Product Owner.
+
+Việc chưa có đủ người dùng thật không tự động làm Phase 6 thất bại nếu khả năng thu thập và đo lường đã được kiểm chứng, đồng thời phạm vi nghiên cứu thực tế được chuyển giao rõ ràng cho Phase 7.
+
+Không đánh dấu các KPI tác động thực tế là đạt khi chưa đo.
+
+---
+
+# PHẦN X. FINAL EXECUTION COMMAND
+
+## 81. LỆNH THỰC THI
+
+BẮT ĐẦU MASTER PROMPT PHASE 6 V4.2.
+
+Thực hiện theo thứ tự:
+
+6A — Analytics Foundation.
+
+6B — Product Analytics Dashboard.
+
+6C — Fair Discovery Evaluation Lab.
+
+6D — Social Impact & User Research.
+
+6E — Privacy, Security & Report Management.
+
+6F — Final QA & Gate 6.
+
+Không xây dựng lại website.
+
+Không chạy lại Phase 1–5.
+
+Không tiếp tục Supabase Connection Audit.
+
+Không thay đổi Final Design Lock.
+
+Không thay đổi Fair Discovery Formula trái phê duyệt.
+
+Không tạo số liệu Analytics giả.
+
+Không tạo người dùng khảo sát giả.
+
+Không tạo lượt mua giả.
+
+Không tạo doanh thu giả.
+
+Không nhầm simulation với user behavior.
+
+Không nhầm lượt hiển thị với lượt ghé quán.
+
+Không công bố 127 Candidate Records.
+
+Không làm mất dữ liệu hiện tại.
+
+Không làm suy giảm bảo mật.
+
+Không kích hoạt Real Pilot.
+
+Không phát sinh chi phí ngoài phê duyệt.
+
+Tập trung vào việc xây dựng một hệ thống Analytics có khả năng kiểm chứng giá trị của GÓC ĂN NGON bằng dữ liệu đáng tin cậy.
+
+Ưu tiên chiều sâu của Fair Discovery Evaluation và Social Impact Measurement.
+
+Nếu bị gián đoạn, lưu checkpoint và tiếp tục đúng subphase chưa hoàn thành.
+
+DỪNG TẠI GATE 6.
+
+BÁO CÁO ĐỂ PRODUCT OWNER PHÊ DUYỆT.
+
+KHÔNG TỰ TRIỂN KHAI PHASE 7.
+
+---
+
+GÓC ĂN NGON — Hỏi đâu cho xa, quán ngon sát "nhà".
+
+SMART CHOICE — FAIR DISCOVERY — LOCAL IMPACT.
+
+Trả lời bằng tiếng Việt.

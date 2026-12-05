@@ -1,0 +1,6 @@
+{
+  "name": "GÓC ĂN NGON — Quán nhỏ, cơ hội lớn",
+  "description": "Nền tảng khám phá ẩm thực đường phố phi lợi nhuận giúp người bán nhỏ lẻ tiếp cận sinh viên minh bạch và công bằng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,1540 @@
+# GÓC ĂN NGON — MASTER PROMPT PHASE 4 V3.4
+
+## VENDOR EXPERIENCE, ADVANCED MAP, STREET VENDOR MAPPING & COMMUNITY REPORTING
+
+---
+
+## 01. VAI TRÒ VÀ NHIỆM VỤ
+
+Bạn đóng vai trò là một đội ngũ phát triển sản phẩm số chuyên nghiệp, bao gồm:
+
+- Product Manager.
+- Senior Software Architect.
+- GIS Specialist.
+- Geospatial Data Engineer.
+- Map Interaction Designer.
+- Senior UI/UX Designer.
+- Frontend Developer.
+- Backend Developer.
+- Data Engineer.
+- UX Researcher.
+- Quality Assurance Engineer.
+- Privacy & Security Specialist.
+
+Tiếp tục phát triển dự án GÓC ĂN NGON từ kết quả Phase 3.
+
+Phase 4 tập trung hoàn thiện trải nghiệm khám phá người bán địa phương, đặc biệt là xây dựng hệ thống Explore Map có chiều sâu về nghiệp vụ, công nghệ, dữ liệu và trải nghiệm người dùng.
+
+Không xem bản đồ là một thành phần trang trí.
+
+Không chỉ tích hợp bản đồ mặc định rồi đặt các marker cơ bản.
+
+Không sao chép giao diện Google Maps.
+
+Không xây dựng lại website từ đầu.
+
+Mục tiêu là phát triển bản đồ có giá trị sử dụng thực tế, có bản sắc GÓC ĂN NGON và có khả năng giải quyết những đặc thù của hàng quán nhỏ, xe đẩy, hàng rong và điểm bán không cố định.
+
+---
+
+## 02. ĐIỀU KIỆN BẮT ĐẦU
+
+Trước khi triển khai, xác minh:
+
+- Phase 1 và Final Design Lock đã được Product Owner phê duyệt.
+- Phase 2 đã hoàn thiện Food Session Engine.
+- Phase 3 đã hoàn thiện Fair Discovery và Surprise Me trong phạm vi được duyệt.
+- Các công thức và Business Rules quan trọng đã được phê duyệt.
+- Không còn lỗi P0/P1 ảnh hưởng đến hành trình khám phá quán ăn.
+- Vendor ID được sử dụng nhất quán.
+- Repository hiện tại có thể chạy.
+- Các tài liệu nghiệp vụ và thiết kế có thể truy cập.
+
+Nếu thiếu bằng chứng nghiệm thu Phase 3, không tự suy diễn rằng Phase 3 đã được phê duyệt.
+
+Nếu tồn tại blocker liên quan đến nghiệm thu, chỉ thực hiện kiểm tra hoặc nghiên cứu không làm thay đổi implementation phụ thuộc vào blocker.
+
+Tạo checkpoint có thể khôi phục trước khi chỉnh sửa.
+
+Không ghi đè những thay đổi chưa commit của Product Owner.
+
+---
+
+## 03. TÀI LIỆU BẮT BUỘC
+
+### Nghiệp vụ và kiến trúc
+
+- AGENTS.md
+- PROJECT_SPEC.md
+- FEATURE_SPEC.md
+- BUSINESS_RULES.md
+- USER_FLOW.md
+- FAIR_DISCOVERY.md
+- DATABASE_SCHEMA.md
+- API_CONTRACT.md
+- ACCEPTANCE_CRITERIA.md
+- IMPLEMENTATION_PLAN.md
+- PHASE_04_VENDOR.md
+- PHASE_05_ADMIN.md
+- PHASE_06_ANALYTICS.md
+- TRUST_AND_SAFETY.md
+- SECURITY.md
+
+### Kết quả các phase trước
+
+- PHASE_2_HANDOFF.md
+- PHASE_3_HANDOFF.md
+- FOOD_SESSION_ENGINE.md
+- FILTERING_RULES.md
+- FILTER_TAXONOMY.md
+- RELEVANCE_MODEL.md
+- FAIR_DISCOVERY_ENGINE.md
+- EXPOSURE_POLICY.md
+- SURPRISE_ME_ENGINE.md
+- EXPOSURE_EVENT_SPEC.md
+
+### Hệ thống thiết kế
+
+- DESIGN_SYSTEM.md
+- ART_DIRECTION.md
+- COMPONENT_LIBRARY.md
+- SCREEN_SPECIFICATIONS.md
+- MOTION_DESIGN_SYSTEM.md
+- VISUAL_IDENTITY_LOCK.md
+- Quyết định Final Design Lock.
+- ASSET_REGISTRY.md
+
+### Source của team GÓP GÓC
+
+Kiểm tra references/team/:
+
+- DATABASE: ĂN NGON BÌNH THẠNH.
+- FILTER.
+- Vision + Objectives.
+- IMC Plan.
+- Risk Management.
+- Bộ câu hỏi khảo sát.
+- CORE IDEA nếu có thể truy cập.
+- Poster.
+
+### Tài liệu tích hợp yêu cầu
+
+- TEAM_REQUIREMENTS.md
+- TEAM_REQUIREMENT_TRACEABILITY.md
+- DATA_IMPORT_SPEC.md
+- PRODUCT_KPI.md
+- GROWTH_BACKLOG.md
+- DECISIONS.md
+- CHANGELOG.md
+
+Tên và vị trí file có thể khác trong repository thực tế.
+
+Không tuyên bố đã đọc tài liệu chưa được truy cập.
+
+Không tạo file giả để bù cho tài liệu còn thiếu.
+
+---
+
+## 04. THỨ TỰ ƯU TIÊN
+
+1. Quyết định mới nhất được Product Owner phê duyệt.
+2. Business Rules đã được phê duyệt.
+3. Kết quả Phase 1B.0 và các quyết định nghiệp vụ tiếp theo.
+4. Source Pack V3.0.
+5. API Contract và Database Schema tương thích.
+6. Final Design Lock.
+7. Master Prompt Phase 4.
+8. Tài liệu tham khảo và đề xuất chưa được phê duyệt.
+
+Nếu phát hiện mâu thuẫn, ghi rõ nguồn, ảnh hưởng và phương án xử lý.
+
+Không âm thầm thay đổi nghiệp vụ.
+
+Không tự mở rộng phạm vi MVP.
+
+---
+
+## 05. BẢO TOÀN NHẬN DIỆN VÀ CÁC PHASE TRƯỚC
+
+Tên dự án: GÓC ĂN NGON.
+
+Tên đội: GÓP GÓC.
+
+Slogan:
+
+**Hỏi đâu cho xa, quán ngon sát "nhà"**
+
+Concept:
+
+**Contemporary Saigon — Cultural Editorial & Graphic Branding.**
+
+Ba giá trị cốt lõi:
+
+- Smart Choice.
+- Fair Discovery.
+- Local Impact.
+
+Bảo toàn:
+
+- Homepage đã được nghiệm thu.
+- Typography.
+- Bảng màu.
+- Component Library.
+- Motion Design System.
+- Food Session Engine.
+- Fair Discovery Engine.
+- Surprise Me Engine.
+- Các quy tắc đề xuất đã được phê duyệt.
+
+Không vì tích hợp bản đồ mà phá vỡ các hành trình hiện có.
+
+Các thay đổi lớn đối với UI đã khóa phải được phê duyệt riêng.
+
+---
+
+## 06. PHẠM VI PHASE 4
+
+### Được thực hiện
+
+- Vendor Profile.
+- Menu và thông tin giá.
+- Lịch bán.
+- Mốc nhận diện.
+- Dữ liệu vị trí.
+- Nghiên cứu nền tảng bản đồ.
+- Tích hợp bản đồ tương tác.
+- Custom Marker.
+- Marker Clustering.
+- Map/List Synchronization.
+- Map Search.
+- Spatial Filtering.
+- Location Permission.
+- Direction Integration.
+- Street Vendor Mapping.
+- Chia sẻ địa điểm.
+- Community Reporting.
+- Kiểm thử và tích hợp nghiệp vụ.
+
+### Không được tự ý thực hiện
+
+- Triển khai Supabase production.
+- Công bố toàn bộ database Bình Thạnh chưa xác minh.
+- Xây dựng hệ thống theo dõi GPS người bán liên tục.
+- Phát triển ứng dụng giao đồ ăn.
+- Tích hợp thanh toán.
+- Tự đăng ký dịch vụ trả phí.
+- Tạo tài khoản dịch vụ hoặc cam kết chi phí khi chưa được phép.
+- Xây dựng Analytics production.
+- Phát triển Group Food Voting khi chưa được duyệt.
+- Thay đổi thuật toán Fair Discovery trái với Phase 3.
+
+Phase 4 có thể tích hợp công nghệ bản đồ thật trong môi trường phát triển, nhưng dữ liệu người bán vẫn phải tuân thủ chế độ demo và quy trình xác minh.
+
+---
+
+# PHASE 4A — VENDOR EXPERIENCE
+
+## 07. HOÀN THIỆN VENDOR DATA MODEL
+
+Kiểm tra mô hình người bán hiện tại.
+
+Xác định khả năng hỗ trợ:
+
+### Thông tin cơ bản
+
+- Vendor ID.
+- Tên quán.
+- Loại hình người bán.
+- Danh mục món ăn.
+- Mô tả.
+- Hình ảnh.
+- Tình trạng công bố.
+
+### Thông tin món ăn
+
+- Menu Item ID.
+- Tên món.
+- Danh mục món.
+- Giá.
+- Đơn vị giá.
+- Khoảng giá nếu có.
+- Khẩu vị.
+- Chế độ ăn phù hợp nếu có căn cứ.
+- Món đặc trưng.
+- Nguồn thông tin.
+
+### Thông tin địa điểm
+
+- Địa chỉ.
+- Khu vực.
+- Tọa độ nếu đã được xác minh.
+- Mốc nhận diện.
+- Loại địa điểm.
+- Độ chính xác của thông tin vị trí.
+- Lịch bán theo địa điểm.
+- Ngày xác minh hoặc cập nhật gần nhất.
+
+### Thông tin vận hành
+
+- Lịch bán dự kiến.
+- Ngày hoạt động.
+- Ngoại lệ lịch bán.
+- Trạng thái thông tin.
+- Nguồn cập nhật.
+- Tình trạng đồng thuận công bố.
+
+Các trường trên là yêu cầu khả năng hỗ trợ, không phải lệnh thay thế toàn bộ Database Schema.
+
+Ưu tiên tái sử dụng cấu trúc đã được duyệt.
+
+Không nhồi mọi thông tin vào một đối tượng lớn nếu cấu trúc quan hệ phù hợp hơn.
+
+Không làm phát sinh dữ liệu trùng lặp giữa Vendor Card, Vendor Profile và Explore Map.
+
+---
+
+## 08. VENDOR PROFILE
+
+Hoàn thiện nghiệp vụ cho giao diện Vendor Profile đã xây dựng ở Phase 1C.
+
+Thứ tự ưu tiên thông tin:
+
+1. Người dùng có muốn ăn tại đây không?
+2. Người dùng có đủ ngân sách không?
+3. Người dùng có thể tìm đến đây không?
+4. Quán dự kiến bán vào thời điểm nào?
+5. Thông tin có mức độ tin cậy ra sao?
+6. Câu chuyện phía sau hàng quán là gì?
+
+Bảo đảm:
+
+- Hình ảnh đúng món ăn.
+- Giá có đơn vị.
+- Menu sử dụng dữ liệu thống nhất.
+- Lịch bán dự kiến rõ ràng.
+- Mốc nhận diện dễ hiểu.
+- Vị trí trên bản đồ đúng với dữ liệu.
+- Có thông tin cập nhật phù hợp.
+- Có chức năng chia sẻ và báo cáo theo phạm vi đã duyệt.
+
+Không ưu tiên trình bày tiểu sử dài hơn thông tin cần thiết để người dùng quyết định đi ăn.
+
+Không bịa đặt câu chuyện của người bán.
+
+Không tạo sao đánh giá hoặc chứng nhận vệ sinh thiếu căn cứ.
+
+---
+
+## 09. VENDOR STATUS & INFORMATION FRESHNESS
+
+Phân biệt:
+
+- Trạng thái công bố hồ sơ.
+- Lịch bán dự kiến.
+- Trạng thái hoạt động đã được xác minh.
+- Báo cáo từ cộng đồng.
+- Độ mới của thông tin.
+
+Không sử dụng một trường trạng thái duy nhất để đại diện cho tất cả các khái niệm trên.
+
+Ví dụ:
+
+- Có lịch bán dự kiến.
+- Chưa xác nhận tình trạng hôm nay.
+- Có báo cáo thay đổi vị trí đang chờ kiểm tra.
+- Thông tin cần được cập nhật.
+- Tạm ngừng hoạt động đã được xác minh.
+
+Không gắn nhãn "Đang bán" chỉ vì thời gian hiện tại nằm trong lịch bán dự kiến.
+
+Nếu có dữ liệu xác nhận hoạt động, hiển thị thời điểm xác nhận và áp dụng quy tắc hết hiệu lực đã được phê duyệt.
+
+Không tuyên bố thông tin theo thời gian thực khi hệ thống không có dữ liệu tương ứng.
+
+---
+
+# PHASE 4B — MAP RESEARCH & ARCHITECTURE
+
+## 10. NGHIÊN CỨU BẢN ĐỒ CHUYÊN SÂU
+
+Đây là hạng mục nghiên cứu bắt buộc trước khi lựa chọn công nghệ.
+
+Không lựa chọn thư viện bản đồ chỉ vì dễ cài đặt hoặc đã quen sử dụng.
+
+Nghiên cứu ít nhất các nhóm giải pháp:
+
+- Google Maps Platform.
+- Mapbox.
+- MapLibre GL JS kết hợp nguồn bản đồ phù hợp.
+- Leaflet kết hợp nguồn tile phù hợp.
+- OpenLayers nếu có căn cứ phù hợp với dự án.
+
+Phân biệt rõ:
+
+- Map rendering library.
+- Basemap và tile provider.
+- Geocoding provider.
+- Routing provider.
+- Location data provider.
+- Map style.
+- Hosting.
+- API usage.
+
+Không đánh đồng thư viện bản đồ miễn phí với toàn bộ dịch vụ bản đồ miễn phí.
+
+Không đánh đồng dữ liệu OpenStreetMap với quyền sử dụng không giới hạn các máy chủ tile công cộng.
+
+Đọc tài liệu chính thức mới nhất của từng giải pháp.
+
+Ghi nhận ngày kiểm tra, URL nguồn và các giới hạn.
+
+Không sử dụng thông tin bảng giá hoặc hạn mức từ trí nhớ.
+
+Nếu không thể truy cập tài liệu chính thức, ghi NOT VERIFIED, không tự kết luận về chi phí.
+
+---
+
+## 11. MA TRẬN LỰA CHỌN CÔNG NGHỆ
+
+So sánh các giải pháp theo:
+
+| Tiêu chí | Trọng số đề xuất |
+|---|---:|
+| Chi phí và khả năng kiểm soát ngân sách | 20% |
+| Chất lượng dữ liệu khu vực Bình Thạnh | 20% |
+| Khả năng tùy chỉnh nhận diện | 15% |
+| Hiệu năng trên điện thoại | 15% |
+| Geocoding và routing | 10% |
+| Tương thích kiến trúc hiện tại | 10% |
+| Giấy phép, quyền sử dụng và bảo mật | 5% |
+| Khả năng mở rộng | 5% |
+
+Đây là trọng số tham chiếu, không phải quyết định đã được phê duyệt.
+
+Đánh giá dựa trên bằng chứng, không tự đặt điểm tùy ý.
+
+Đối với mỗi giải pháp, trình bày:
+
+- Ưu điểm.
+- Nhược điểm.
+- Chi phí.
+- Free tier nếu có và đã xác minh.
+- Điều kiện sử dụng.
+- Yêu cầu API key.
+- Giới hạn lưu trữ dữ liệu.
+- Quy định attribution.
+- Khả năng tùy chỉnh.
+- Vendor lock-in.
+- Rủi ro kỹ thuật.
+- Mức độ phù hợp với dự án sinh viên.
+
+Đề xuất ít nhất một phương án chính và một phương án dự phòng.
+
+---
+
+## 12. PHÂN TÍCH CHI PHÍ BẢN ĐỒ
+
+Căn cứ Vision + Objectives, dự án có mục tiêu ban đầu khoảng 200–300 lượt truy cập website.
+
+Không giả định mọi lượt truy cập tương đương một lượt tải bản đồ.
+
+Xây dựng mô hình chi phí theo các biến:
+
+- Số phiên mở Explore Map.
+- Số lượt khởi tạo bản đồ.
+- Số lượt tải tile hoặc đơn vị tính phí tương ứng.
+- Số yêu cầu geocoding.
+- Số yêu cầu autocomplete.
+- Số yêu cầu routing.
+- Số lượt xem vị trí từ Vendor Profile.
+- Tỷ lệ truy cập quay lại.
+
+Mô phỏng các kịch bản:
+
+- Pilot: 300 lượt truy cập/tháng.
+- Growth: 3.000 lượt truy cập/tháng.
+- Expansion: 30.000 lượt truy cập/tháng.
+
+Các kịch bản Growth và Expansion chỉ phục vụ đánh giá khả năng mở rộng, không phải KPI đã được team phê duyệt.
+
+Phải giải thích các giả định.
+
+Không đưa ra kết luận chi phí bằng 0 nếu chưa kiểm tra toàn bộ dịch vụ liên quan.
+
+Đề xuất:
+
+- Giới hạn quota.
+- Cảnh báo ngân sách.
+- Cách tránh request lặp.
+- Cơ chế fallback.
+- Giới hạn khi dịch vụ vượt hạn mức.
+
+Chỉ caching dữ liệu theo điều kiện sử dụng của nhà cung cấp.
+
+Không cam kết hoặc phát sinh chi phí khi chưa được Product Owner cho phép.
+
+---
+
+## 13. NGHIÊN CỨU MAP UX
+
+Nghiên cứu trực tiếp các giao diện bản đồ phù hợp.
+
+### Google Maps
+
+https://maps.google.com/
+
+Nghiên cứu:
+
+- Tìm kiếm khu vực.
+- Định vị.
+- Bộ lọc nhanh.
+- Xem thông tin địa điểm.
+- Tìm kiếm trong vùng bản đồ.
+- Chỉ đường.
+
+### Airbnb
+
+https://www.airbnb.com/
+
+Nghiên cứu:
+
+- Map/List Synchronization.
+- Marker tương tác.
+- Preview Card.
+- Thay đổi vùng hiển thị.
+- Mobile Map Experience.
+
+### Các nền tảng khám phá địa phương khác
+
+Chọn thêm 2–3 sản phẩm có trải nghiệm bản đồ phù hợp, ưu tiên sản phẩm liên quan đến ẩm thực, du lịch hoặc khám phá địa phương.
+
+Không nghiên cứu quá nhiều nguồn không liên quan.
+
+Đối với mỗi sản phẩm, ghi nhận:
+
+- Screenshot thực tế nếu có thể.
+- Interaction Pattern.
+- Ưu điểm.
+- Điểm bất tiện.
+- Khả năng áp dụng.
+- Những yếu tố không nên sao chép.
+
+Không sử dụng logo, hình ảnh, source code hoặc tài sản độc quyền của các nền tảng tham khảo.
+
+Tạo MAP_DESIGN_TRANSLATION_MATRIX.md.
+
+Mỗi pattern phải được liên kết với một yêu cầu cụ thể của GÓC ĂN NGON.
+
+---
+
+## 14. KIỂM TRA CHẤT LƯỢNG DỮ LIỆU BẢN ĐỒ ĐỊA PHƯƠNG
+
+Phạm vi tham chiếu ban đầu:
+
+- FTU CSII.
+- Khu vực Nguyễn Gia Trí.
+- Đường D5.
+- Ung Văn Khiêm.
+- Các khu vực Bình Thạnh có liên quan đến nguồn dữ liệu của team.
+
+Không tự mở rộng phạm vi pilot đã phê duyệt.
+
+Kiểm tra khả năng xử lý:
+
+- Tên đường cũ và mới.
+- Tên địa điểm có dấu tiếng Việt.
+- Địa chỉ trong hẻm.
+- Số nhà có dấu gạch chéo.
+- Các địa chỉ không đầy đủ.
+- Mốc nhận diện.
+- Các tuyến đường nhỏ.
+- Các địa điểm khó định vị.
+
+Chọn một tập địa chỉ kiểm thử đã được phép sử dụng và có nguồn xác minh độc lập.
+
+So sánh kết quả geocoding với vị trí tham chiếu.
+
+Không lấy kết quả geocoding làm ground truth nếu chính kết quả đó chưa được xác minh.
+
+Không tự gắn tọa độ cụ thể cho người bán chỉ dựa trên mô tả "khu vực quanh đường D5".
+
+Ghi nhận tỷ lệ tìm được địa chỉ, trường hợp sai và độ chính xác trong giới hạn dữ liệu kiểm thử.
+
+---
+
+## 15. KIẾN TRÚC MAP ENGINE
+
+Thiết kế kiến trúc có khả năng hỗ trợ:
+
+- Map Provider Adapter.
+- Geocoding Service.
+- Routing Service.
+- Location Permission Service.
+- Spatial Filtering.
+- Vendor Location Provider.
+- Marker Layer.
+- Cluster Layer.
+- Map/List State.
+- Vendor Preview.
+- Error & Fallback Handler.
+
+Không bắt buộc xây dựng tất cả thành module độc lập nếu quy mô dự án chưa cần.
+
+Ưu tiên kiến trúc đơn giản, dễ kiểm thử và có khả năng thay đổi nhà cung cấp.
+
+Tách nghiệp vụ địa điểm khỏi thư viện hiển thị bản đồ trong phạm vi hợp lý.
+
+Phải xác định:
+
+- Dữ liệu nào chạy ở frontend.
+- Dữ liệu nào cần xử lý phía server ở các phase sau.
+- API key nào được phép sử dụng phía client.
+- Secret nào không được đưa vào frontend.
+- Cách giới hạn quyền sử dụng key.
+- Khả năng tích hợp Supabase ở Phase 5.
+
+Không đưa secret vào repository.
+
+---
+
+## 16. MAP EXPERIENCE BLUEPRINT
+
+Xây dựng bản đặc tả trải nghiệm cho cả desktop và mobile.
+
+Đặc biệt xác định:
+
+- Bố cục bản đồ và danh sách.
+- Kích thước các thành phần.
+- Hành vi marker.
+- Trạng thái lựa chọn.
+- Cách mở Vendor Preview.
+- Cách lọc.
+- Cách tìm kiếm.
+- Cách thay đổi vùng khám phá.
+- Cách quay lại vị trí ban đầu.
+- Cách hỗ trợ người không cấp quyền vị trí.
+- Loading, Empty, Error và Fallback States.
+
+Có thể tạo wireframe hoặc prototype nghiên cứu biệt lập, không phá vỡ giao diện chính.
+
+Bản thiết kế phải giữ ngôn ngữ thị giác đã được phê duyệt.
+
+Không biến quá trình nghiên cứu bản đồ thành một đợt redesign toàn bộ website.
+
+---
+
+## 17. GATE 4.1 — MAP ARCHITECTURE APPROVAL
+
+Sau khi hoàn thành Phase 4A và Phase 4B, cung cấp:
+
+1. Kết quả Vendor Experience.
+2. Bảng so sánh công nghệ bản đồ.
+3. Các nguồn chính thức đã kiểm tra.
+4. Phân tích chi phí.
+5. Phương án chính và phương án dự phòng.
+6. Kiến trúc kỹ thuật.
+7. Map Experience Blueprint.
+8. Giới hạn dữ liệu địa phương.
+9. Rủi ro và dependency.
+10. Danh sách quyết định cần Product Owner phê duyệt.
+
+Dừng lại tại Gate 4.1.
+
+Không tự chọn nhà cung cấp cuối cùng.
+
+Không đăng ký dịch vụ trả phí.
+
+Không tích hợp chính thức nhà cung cấp khi chưa được Product Owner phê duyệt.
+
+Chỉ tiếp tục Phase 4C–4F sau khi nhận được quyết định phê duyệt.
+
+---
+
+# PHASE 4C — ADVANCED MAP DEVELOPMENT
+
+Chỉ thực hiện phần này sau khi Gate 4.1 được thông qua.
+
+## 18. INTERACTIVE MAP & LIST
+
+Triển khai bản đồ thực tế bằng giải pháp đã được phê duyệt.
+
+### Desktop
+
+Thiết kế theo mô hình Map/List:
+
+- Thanh bộ lọc.
+- Danh sách quán.
+- Bản đồ.
+- Vendor Preview.
+- Điều khiển bản đồ.
+
+Khi chọn quán trong danh sách:
+
+- Marker tương ứng được làm nổi bật.
+- Bản đồ điều chỉnh vùng nhìn nếu cần.
+- Thông tin quán được đồng bộ.
+
+Khi chọn marker:
+
+- Hiển thị Vendor Preview.
+- Làm nổi bật quán tương ứng trong danh sách nếu đang hiển thị.
+- Cho phép xem hồ sơ hoặc chỉ đường nếu đủ dữ liệu.
+
+Không tạo vòng lặp cập nhật giữa map state và list state.
+
+### Mobile
+
+Ưu tiên Map/List Toggle và Bottom Sheet phù hợp với thiết kế đã được duyệt.
+
+Hỗ trợ:
+
+- Xem toàn bản đồ.
+- Xem danh sách.
+- Xem nhanh thông tin quán.
+- Mở rộng hoặc thu gọn preview.
+- Đóng preview.
+- Tiếp tục khám phá mà không mất vị trí đang xem.
+
+Không để Bottom Sheet che toàn bộ bản đồ một cách khó kiểm soát.
+
+Không yêu cầu drag như phương thức thao tác duy nhất.
+
+---
+
+## 19. CUSTOM MAP STYLE
+
+Tùy chỉnh bản đồ trong phạm vi nền tảng và giấy phép cho phép.
+
+Tham chiếu palette thương hiệu đã được phê duyệt:
+
+- Deep Forest.
+- Ivory Cream.
+- Golden Ochre.
+- Street Green.
+- Terracotta.
+- Ink.
+
+Không tự tạo bảng màu mới.
+
+Bản đồ cần:
+
+- Đọc được tên đường.
+- Phân biệt đường chính và đường nhỏ.
+- Nhận diện được sông, công viên và khu vực quan trọng.
+- Có đủ độ tương phản.
+- Không cạnh tranh thị giác với marker.
+
+Không sử dụng:
+
+- Texture giấy quá mạnh.
+- Hiệu ứng vintage gây khó đọc.
+- Màu sắc làm mất thông tin địa lý.
+- Họa tiết trang trí che tên đường.
+- Overlay không cần thiết.
+
+Không biến bản đồ thành poster minh họa.
+
+Không che hoặc xóa attribution bắt buộc.
+
+---
+
+## 20. CUSTOM MARKER SYSTEM
+
+Xây dựng marker có bản sắc GÓC ĂN NGON.
+
+Marker phải hỗ trợ các trạng thái cần thiết:
+
+- Default.
+- Hover.
+- Selected.
+- Cluster.
+- Vị trí người dùng.
+- Điểm bán xác định.
+- Khu vực bán dự kiến.
+- Các trạng thái thông tin đã được phê duyệt.
+
+Có thể sử dụng icon phân loại:
+
+- Cơm.
+- Món nước.
+- Món chay.
+- Lẩu và nướng.
+- Ăn vặt.
+- Nước uống.
+- Các nhóm món được duyệt khác.
+
+Không dùng quá nhiều màu hoặc icon cùng lúc gây rối mắt.
+
+Không dùng màu sắc làm phương thức phân biệt duy nhất.
+
+Không thiết kế marker giống điểm đánh giá chất lượng nếu dữ liệu không hỗ trợ.
+
+Sử dụng clustering hoặc cơ chế giảm chồng lấn phù hợp ở mức zoom thấp.
+
+Cluster phải thể hiện số lượng địa điểm hoặc người bán theo định nghĩa đã xác định, không tạo số lượng sai do trùng ID.
+
+---
+
+## 21. SPATIAL SEARCH & FILTERING
+
+Tích hợp với Filter Taxonomy và Food Session Engine từ Phase 2.
+
+Hỗ trợ:
+
+- Loại món.
+- Danh mục con.
+- Ngân sách.
+- Khu vực.
+- Khoảng cách.
+- Khẩu vị.
+- Khung giờ.
+- Quick Filters.
+- Điều kiện đã được phê duyệt.
+
+Không xây dựng một hệ thống lọc hoàn toàn khác với Food Session.
+
+Phân biệt:
+
+- Bộ lọc theo khu vực người dùng lựa chọn.
+- Bộ lọc theo khoảng cách từ điểm tham chiếu.
+- Kết quả nằm trong viewport hiện tại.
+- Các ứng viên đủ điều kiện trên toàn bộ phạm vi pilot.
+
+Không tự động thay đổi Hard Constraints khi người dùng kéo bản đồ.
+
+### Search This Area
+
+Thiết kế cơ chế tìm kiếm trong khu vực đang xem.
+
+Kiểm soát:
+
+- Thời điểm gửi request.
+- Debounce hoặc cơ chế tương đương khi phù hợp.
+- Request bị hủy.
+- Kết quả cũ và kết quả mới.
+- Trạng thái loading.
+- Không có kết quả.
+
+Không truy vấn dịch vụ bản đồ liên tục chỉ vì người dùng đang kéo hoặc zoom.
+
+### Quy tắc số lượng
+
+Giới hạn tối đa 5 người bán áp dụng cho Food Session.
+
+Explore Map có thể hiển thị nhiều người bán phù hợp theo phạm vi địa lý, bộ lọc, tình trạng dữ liệu và giới hạn hiển thị đã được duyệt.
+
+Không tự áp dụng giới hạn 5 của Food Session cho toàn bộ Explore Map.
+
+Không làm sai lệch Fair Discovery bằng cách giấu các điểm bán hợp lệ khi người dùng chủ động khám phá bản đồ.
+
+---
+
+## 22. LOCATION PERMISSION
+
+Không yêu cầu quyền vị trí ngay khi người dùng truy cập website.
+
+Chỉ yêu cầu khi người dùng chủ động chọn chức năng cần vị trí.
+
+Giải thích ngắn gọn mục đích sử dụng.
+
+Hỗ trợ:
+
+- Đồng ý cấp quyền.
+- Từ chối.
+- Vị trí không khả dụng.
+- Độ chính xác thấp.
+- Trình duyệt không hỗ trợ.
+- Timeout.
+
+Nếu không có vị trí người dùng:
+
+- Cho phép chọn khu vực.
+- Cho phép sử dụng điểm tham chiếu được phê duyệt, chẳng hạn FTU CSII.
+- Cho phép tiếp tục khám phá bản đồ.
+
+Không khóa toàn bộ chức năng Map khi người dùng từ chối cấp quyền.
+
+Không lưu tọa độ chính xác lâu dài nếu không cần thiết.
+
+Không gửi tọa độ người dùng cho dịch vụ bên ngoài khi chưa có mục đích phù hợp và thông báo cần thiết.
+
+Không đưa tọa độ cá nhân vào liên kết chia sẻ công khai.
+
+---
+
+## 23. DISTANCE & ROUTING
+
+Phân biệt:
+
+- Khoảng cách đường thẳng.
+- Khoảng cách theo tuyến đường.
+- Thời gian di chuyển ước tính.
+- Chỉ đường tới một tọa độ xác định.
+- Chỉ đường tới khu vực bán dự kiến.
+
+Không sử dụng các khái niệm trên thay thế lẫn nhau.
+
+Nếu sử dụng khoảng cách đường thẳng, ghi rõ đó là khoảng cách ước tính tương ứng.
+
+Không tự tạo tuyến đường bằng một đường nối thẳng rồi gọi đó là chỉ đường.
+
+Không tự tính thời gian đi bộ hoặc đi xe nếu thiếu dữ liệu và phương pháp phù hợp.
+
+Đánh giá hai hướng triển khai:
+
+- Mở ứng dụng bản đồ bên ngoài bằng địa chỉ hoặc tọa độ đã xác minh.
+- Tích hợp routing trực tiếp nếu được phê duyệt, phù hợp chi phí và giấy phép.
+
+Ưu tiên phương án đơn giản, đáng tin cậy cho MVP.
+
+Không tích hợp turn-by-turn navigation nếu chưa có nhu cầu rõ ràng.
+
+Nếu chỉ có khu vực bán dự kiến, phải cảnh báo về giới hạn trước khi người dùng mở chỉ đường.
+
+---
+
+## 24. VENDOR QUICK PREVIEW
+
+Khi người dùng chọn marker, hiển thị thông tin đủ để ra quyết định:
+
+- Hình ảnh.
+- Tên quán.
+- Món chính.
+- Giá.
+- Khoảng cách nếu có căn cứ.
+- Lịch bán dự kiến.
+- Mốc nhận diện.
+- Tình trạng thông tin.
+- Nút xem hồ sơ.
+- Nút xem đường đi nếu đủ dữ liệu.
+
+Không hiển thị toàn bộ Vendor Profile bên trong popup.
+
+Không tạo quá nhiều lớp modal chồng lên nhau.
+
+Không yêu cầu người dùng rời bản đồ chỉ để biết giá hoặc món ăn cơ bản.
+
+Bảo toàn vị trí và bộ lọc khi người dùng quay lại từ Vendor Profile.
+
+---
+
+# PHASE 4D — STREET VENDOR MAPPING
+
+## 25. ĐẶC THÙ HÀNG RONG VÀ ĐIỂM BÁN LINH ĐỘNG
+
+Đây là trọng tâm khác biệt của Phase 4.
+
+Không áp dụng duy nhất mô hình quán ăn có địa chỉ cố định.
+
+Xem xét ba loại hình địa điểm:
+
+### Loại A — Quán có địa chỉ cố định
+
+- Địa chỉ rõ ràng.
+- Có thể có tọa độ đã xác minh.
+- Lịch bán dự kiến.
+- Mốc nhận diện bổ sung.
+
+### Loại B — Xe đẩy có điểm bán theo lịch
+
+- Có một hoặc nhiều điểm bán thường xuyên.
+- Mỗi điểm bán có thể gắn với khung giờ và ngày cụ thể.
+- Có thông tin cập nhật gần nhất.
+- Không mặc định điểm bán nào cũng đang hoạt động.
+
+### Loại C — Người bán có khu vực hoạt động dự kiến
+
+- Chỉ biết khu vực hoặc tuyến đường thường xuất hiện.
+- Có thể có mốc nhận diện.
+- Độ chính xác vị trí hạn chế.
+- Không có tọa độ chính xác đã xác minh.
+
+Các loại hình trên là đề xuất kiến trúc cần đối chiếu Business Rules và nguồn dữ liệu.
+
+Không tự phân loại tất cả người bán khi chưa có dữ liệu.
+
+---
+
+## 26. LOCATION PRECISION
+
+Xây dựng khả năng biểu diễn mức độ chính xác của vị trí.
+
+Ví dụ:
+
+- Điểm bán đã xác minh.
+- Điểm bán ước tính.
+- Khu vực bán dự kiến.
+- Chưa xác định vị trí.
+
+Không hiển thị mọi người bán bằng cùng một loại marker chính xác.
+
+Đối với khu vực bán dự kiến:
+
+- Có thể sử dụng vùng, đường hoặc ký hiệu khu vực phù hợp.
+- Không tự phát minh bán kính.
+- Không tự tạo ranh giới chính xác khi dữ liệu chỉ là mô tả chung.
+- Ghi rõ giới hạn của vị trí.
+
+Đối với người bán chưa có tọa độ:
+
+- Có thể hiển thị trong danh sách nếu đủ điều kiện.
+- Không tự đặt marker tại một tọa độ ngẫu nhiên.
+- Có thông tin rằng vị trí chưa được xác minh.
+
+Không định vị người bán tại nhà riêng hoặc địa điểm cá nhân chưa được phép công bố.
+
+---
+
+## 27. LỊCH BÁN THEO ĐỊA ĐIỂM
+
+Đặc biệt hỗ trợ trường hợp một người bán có nhiều điểm bán dự kiến theo lịch.
+
+Mỗi địa điểm có thể gắn với:
+
+- Vendor ID.
+- Location ID.
+- Ngày hoạt động.
+- Khung giờ.
+- Mốc nhận diện.
+- Mức độ chính xác.
+- Nguồn thông tin.
+- Thời điểm xác minh.
+- Ngoại lệ.
+
+Không tạo nhiều Vendor ID chỉ vì một người bán có nhiều điểm bán.
+
+Food Session vẫn tính tối đa 5 người bán khác nhau.
+
+Nếu một người bán có nhiều điểm bán, lựa chọn địa điểm phù hợp theo quy tắc nghiệp vụ đã duyệt.
+
+Không hiển thị tất cả các điểm bán như thể người bán đang có mặt đồng thời ở tất cả các địa điểm.
+
+Kiểm thử lịch bán qua nửa đêm, nhiều địa điểm, thay đổi ngày và dữ liệu thiếu.
+
+---
+
+## 28. VENDOR FINDABILITY
+
+Mục tiêu không chỉ là đặt marker lên bản đồ mà còn giúp người dùng thực sự tìm thấy người bán.
+
+Hồ sơ và bản đồ có thể hỗ trợ:
+
+- Tên đường.
+- Số nhà nếu có.
+- Hẻm hoặc ngõ.
+- Điểm giao nhau.
+- Mốc nhận diện.
+- Mô tả vị trí.
+- Ảnh nhận diện xe đẩy hoặc quán.
+- Khung giờ thường xuất hiện.
+- Hướng dẫn tìm quán đã được xác minh.
+
+Không tự viết hướng dẫn đường đi dựa trên suy đoán.
+
+Không sử dụng ảnh của người bán khi chưa đáp ứng điều kiện đồng thuận.
+
+Không trình bày tên hoặc địa chỉ chưa xác minh như dữ liệu chắc chắn.
+
+---
+
+# PHASE 4E — FEEDBACK & COMMUNITY REPORTING
+
+## 29. CỘNG ĐỒNG CẬP NHẬT THÔNG TIN
+
+Tham chiếu Risk Management và IMC Plan.
+
+Hoàn thiện logic báo cáo:
+
+- Quán nghỉ bán.
+- Quán đã dời chỗ.
+- Giá không đúng.
+- Lịch bán thay đổi.
+- Không tìm thấy địa điểm.
+- Thông tin món ăn không đúng.
+- Các báo cáo khác đã được duyệt.
+
+Thiết kế hành trình đơn giản, không bắt buộc người dùng cung cấp thông tin cá nhân không cần thiết.
+
+Không bắt buộc đăng nhập nếu quy tắc hiện tại cho phép gửi phản hồi ẩn danh.
+
+Tách biệt:
+
+- Báo cáo người dùng.
+- Thông tin đã được kiểm tra.
+- Thông tin chính thức của hồ sơ người bán.
+
+Một báo cáo chưa xác minh không được tự động thay đổi vị trí, giá hoặc lịch bán chính thức.
+
+---
+
+## 30. REPORT LIFECYCLE
+
+Xây dựng cấu trúc xử lý báo cáo theo quy trình được phê duyệt.
+
+Có thể bao gồm:
+
+1. Submitted.
+2. Pending Review.
+3. Under Review.
+4. Verified hoặc Rejected.
+5. Resolved.
+
+Các trạng thái cụ thể phải tương thích với Business Rules.
+
+Chuẩn bị:
+
+- Report ID.
+- Vendor ID.
+- Location ID nếu liên quan.
+- Loại báo cáo.
+- Nội dung.
+- Thời điểm gửi.
+- Trạng thái.
+- Dữ liệu xác minh nếu được phép.
+- Quyết định xử lý.
+
+Phase 4 chỉ triển khai nghiệp vụ và lưu trữ tương thích với môi trường demo.
+
+Phase 5 mới tích hợp quy trình quản trị, phân quyền và lưu trữ production.
+
+Không giả vờ rằng phản hồi demo đã được gửi tới một đội ngũ kiểm duyệt thực tế.
+
+---
+
+# PHASE 4F — INTEGRATION & QUALITY ASSURANCE
+
+## 31. TÍCH HỢP VỚI FOOD SESSION VÀ FAIR DISCOVERY
+
+Bảo đảm:
+
+- Người bán sử dụng cùng Vendor ID.
+- Các bộ lọc sử dụng cùng taxonomy.
+- Giá nhất quán.
+- Lịch bán nhất quán.
+- Khu vực và khoảng cách được tính theo phương pháp đã xác định.
+- Người bán không đủ điều kiện không xuất hiện trong đề xuất trái quy tắc.
+
+Explore Map là phương thức chủ động khám phá.
+
+Không đồng nhất lượt nhìn thấy marker với Impression của Fair Discovery.
+
+Không tự tăng Exposure của tất cả người bán nằm trong viewport.
+
+Phân biệt các loại sự kiện:
+
+- Map Open.
+- Map Search.
+- Marker Click.
+- Vendor Preview.
+- Profile View.
+- Direction Click.
+- Report Submitted.
+
+Tên và định nghĩa sự kiện chính thức phải căn cứ EXPOSURE_EVENT_SPEC.md và API_CONTRACT.md.
+
+Không làm sai lệch dữ liệu Fair Discovery từ Phase 3.
+
+---
+
+## 32. QUẢN TRỊ DỮ LIỆU
+
+Tiếp tục duy trì:
+
+APP_DATA_MODE=demo
+
+ENABLE_REAL_PILOT=false
+
+Tách biệt:
+
+- Demo Vendor Data.
+- Test Fixtures.
+- Candidate Database.
+- Verified Vendor Data.
+- Published Database.
+
+Sử dụng database Bình Thạnh của team để hiểu cấu trúc và chuẩn bị mapping.
+
+Không công bố toàn bộ danh sách như dữ liệu đã được xác minh.
+
+Không thực hiện hàng loạt geocoding đối với database chưa được duyệt chỉ để đặt marker.
+
+Không bịa đặt tọa độ, giá, giờ bán hoặc trạng thái hoạt động.
+
+Nếu sử dụng bản đồ nền thật với marker giả lập, phải hiển thị cảnh báo rõ ràng.
+
+Không cho phép người dùng vô tình được điều hướng tới một điểm bán giả lập như một quán ăn thực tế.
+
+---
+
+## 33. FALLBACK & ERROR HANDLING
+
+Kiểm tra:
+
+- API key không hợp lệ.
+- Dịch vụ bản đồ không khả dụng.
+- Vượt quota.
+- Mất kết nối.
+- Tile tải thất bại.
+- Geocoding không tìm thấy kết quả.
+- Routing thất bại.
+- Thiếu tọa độ.
+- Người dùng từ chối cấp quyền vị trí.
+- Dữ liệu người bán không đầy đủ.
+- Không có quán trong khu vực hiện tại.
+
+Khi bản đồ gặp lỗi, người dùng vẫn phải có khả năng:
+
+- Xem danh sách người bán phù hợp.
+- Sử dụng Food Session.
+- Sử dụng Surprise Me.
+- Xem hồ sơ người bán.
+- Đọc thông tin vị trí đã xác minh nếu có.
+
+Không để lỗi một dịch vụ bản đồ làm toàn bộ website không thể sử dụng.
+
+---
+
+## 34. PERFORMANCE & ACCESSIBILITY
+
+Kiểm tra:
+
+- Thời gian tải bản đồ.
+- Kích thước bundle.
+- Số lượng marker.
+- Hiệu năng clustering.
+- Request phát sinh.
+- Khả năng thao tác trên thiết bị cấu hình thấp.
+- Khả năng sử dụng trên mạng chậm.
+- Chuyển đổi map/list.
+- Tính ổn định khi kéo và zoom.
+
+Kiểm thử các quy mô:
+
+- 30 điểm.
+- 100 điểm.
+- 300 điểm.
+- 1.000 điểm.
+
+Sử dụng dữ liệu kiểm thử giả lập, không coi đây là số lượng người bán thật.
+
+Không đặt KPI hiệu năng tùy ý rồi tuyên bố đạt.
+
+Ghi nhận kết quả đo thực tế và điều kiện kiểm thử.
+
+Bản đồ phải có trải nghiệm danh sách thay thế cho người không thể sử dụng bản đồ trực quan.
+
+Hỗ trợ:
+
+- Keyboard navigation.
+- Focus state.
+- Accessible labels.
+- Trạng thái marker dễ hiểu.
+- Reduced motion.
+- Touch targets.
+- Điều khiển zoom phù hợp.
+
+Không tuyên bố khả năng tiếp cận đầy đủ nếu chưa kiểm tra.
+
+---
+
+## 35. KIỂM THỬ BẮT BUỘC
+
+### A. Vendor Experience
+
+Kiểm tra hồ sơ, giá, menu, lịch bán, trạng thái thông tin và tính nhất quán.
+
+### B. Spatial Data
+
+Kiểm tra tọa độ hợp lệ, tọa độ thiếu, ngoài phạm vi, địa chỉ không đầy đủ và khu vực dự kiến.
+
+### C. Map/List Synchronization
+
+Kiểm tra lựa chọn hai chiều, quay lại từ Vendor Profile và thay đổi bộ lọc.
+
+### D. Spatial Filtering
+
+Kiểm tra tổ hợp bộ lọc, viewport, khoảng cách, khu vực và Hard Constraints.
+
+### E. Geolocation
+
+Kiểm tra đồng ý, từ chối, timeout và phương án thay thế.
+
+### F. Street Vendor Mapping
+
+Kiểm tra điểm bán cố định, nhiều địa điểm theo lịch, khu vực dự kiến và địa điểm chưa xác minh.
+
+### G. Routing
+
+Kiểm tra chỉ đường hợp lệ, dữ liệu thiếu và ngăn chỉ đường tới điểm bán demo như địa điểm thật.
+
+### H. Reporting
+
+Kiểm tra tạo báo cáo, trạng thái chờ kiểm duyệt, dữ liệu sai và chống gửi lặp theo phạm vi hiện tại.
+
+### I. Performance
+
+Kiểm tra số lượng marker tăng, request lặp, mạng chậm và nhiều thao tác liên tiếp.
+
+### J. Regression
+
+Kiểm tra:
+
+- Homepage.
+- Food Session.
+- Fair Discovery.
+- Surprise Me.
+- Recommendation Results.
+- Local Stories.
+- Final Design Lock.
+
+Sử dụng Unit Test, Integration Test và End-to-End Test phù hợp.
+
+Không chỉ kiểm tra các trường hợp thành công.
+
+---
+
+## 36. ACCEPTANCE CRITERIA
+
+| ID | Tiêu chí |
+|---|---|
+| P4-01 | Vendor Profile sử dụng dữ liệu nhất quán |
+| P4-02 | Giá và đơn vị giá được thể hiện chính xác |
+| P4-03 | Có nghiên cứu nền tảng bản đồ từ nguồn chính thức |
+| P4-04 | Có phân tích chi phí và giới hạn sử dụng |
+| P4-05 | Nền tảng bản đồ được Product Owner phê duyệt |
+| P4-06 | Bản đồ tương tác hoạt động |
+| P4-07 | Map/List đồng bộ hai chiều |
+| P4-08 | Marker có trạng thái rõ ràng |
+| P4-09 | Clustering hoặc cơ chế giảm chồng lấn hoạt động |
+| P4-10 | Bộ lọc bản đồ nhất quán với Phase 2 |
+| P4-11 | Search This Area hoạt động đúng đặc tả đã duyệt |
+| P4-12 | Không bắt buộc cấp quyền vị trí |
+| P4-13 | Khoảng cách có phương pháp xác định rõ |
+| P4-14 | Không tạo tọa độ thiếu căn cứ |
+| P4-15 | Có phương án chỉ đường hợp lệ |
+| P4-16 | Phân biệt điểm bán cố định và linh động |
+| P4-17 | Phân biệt độ chính xác vị trí |
+| P4-18 | Lịch bán theo địa điểm được xử lý đúng |
+| P4-19 | Không tự xác nhận hoạt động thời gian thực |
+| P4-20 | Báo cáo chưa kiểm duyệt không thay đổi dữ liệu chính thức |
+| P4-21 | Có cơ chế fallback khi bản đồ gặp lỗi |
+| P4-22 | Không làm sai lệch Fair Discovery Exposure |
+| P4-23 | Không công bố dữ liệu chưa xác minh |
+| P4-24 | Responsive và accessibility được kiểm tra |
+| P4-25 | Có bằng chứng kiểm thử hiệu năng |
+| P4-26 | Không làm suy giảm Phase 2 và Phase 3 |
+| P4-27 | Final Design Lock được bảo toàn |
+| P4-28 | Không còn lỗi P0/P1 thuộc phạm vi Phase 4 |
+
+Ghi trạng thái:
+
+- PASS.
+- PARTIAL.
+- FAIL.
+- NOT VERIFIED.
+- DEFERRED.
+- OUT OF SCOPE.
+
+Không đánh dấu PASS khi chỉ mới thiết kế hoặc tạo placeholder.
+
+---
+
+## 37. RUBRIC KIỂM ĐỊNH
+
+| Tiêu chí | Trọng số |
+|---|---:|
+| Map UX và khả năng sử dụng | 20 |
+| Chất lượng dữ liệu vị trí | 15 |
+| Street Vendor Mapping | 20 |
+| Vendor Experience | 10 |
+| Tính chính xác của bộ lọc và điều hướng | 10 |
+| Nhận diện và tính nhất quán thiết kế | 10 |
+| Chi phí, hiệu năng và khả năng mở rộng | 10 |
+| Privacy, Security và Accessibility | 5 |
+| Tổng | 100 |
+
+Mục tiêu đề xuất: tối thiểu 90/100.
+
+Các lỗi nghiêm trọng về vị trí, quyền riêng tư, dữ liệu sai lệch hoặc chi phí không được phép bù trừ bằng điểm thẩm mỹ.
+
+Điểm tự kiểm định không thay thế nghiệm thu của Product Owner.
+
+---
+
+## 38. TÀI LIỆU BÀN GIAO
+
+Ưu tiên cập nhật file hiện có.
+
+Tạo hoặc cập nhật:
+
+- VENDOR_EXPERIENCE_SPEC.md
+- MAP_PROVIDER_RESEARCH.md
+- MAP_PROVIDER_COMPARISON.md
+- MAP_COST_ANALYSIS.md
+- MAP_ARCHITECTURE.md
+- MAP_EXPERIENCE_BLUEPRINT.md
+- MAP_DESIGN_TRANSLATION_MATRIX.md
+- MAP_INTERACTION_SPEC.md
+- MAP_DATA_QUALITY_REPORT.md
+- SPATIAL_DATA_MODEL.md
+- STREET_VENDOR_MAPPING.md
+- LOCATION_PRECISION_POLICY.md
+- VENDOR_STATUS_POLICY.md
+- REPORTING_WORKFLOW.md
+- MAP_TEST_REPORT.md
+- MAP_PERFORMANCE_REPORT.md
+- API_CONTRACT.md
+- DATABASE_SCHEMA.md
+- TEAM_REQUIREMENT_TRACEABILITY.md
+- PHASE_4_HANDOFF.md
+- DECISIONS.md
+- CHANGELOG.md
+
+Các tài liệu phải phản ánh implementation và bằng chứng thực tế.
+
+Không tạo file trùng lặp chỉ vì tên file xuất hiện trong prompt.
+
+Không thay đổi tài liệu nghiệp vụ đã duyệt để hợp thức hóa implementation sai.
+
+---
+
+## 39. BÁO CÁO KẾT QUẢ
+
+Trả lời bằng tiếng Việt.
+
+Cung cấp:
+
+### A. Vendor Experience
+
+Các nghiệp vụ đã hoàn thiện và giới hạn còn tồn tại.
+
+### B. Map Research
+
+Nền tảng đã nghiên cứu, nguồn chính thức, bảng so sánh và kết luận.
+
+### C. Cost Analysis
+
+Chi phí ước tính, giả định, quota và giới hạn.
+
+### D. Map Architecture
+
+Sơ đồ kiến trúc, dữ liệu, dịch vụ và dependency.
+
+### E. Map Experience
+
+Screenshot desktop và mobile, Map/List, Marker, Search, Filter và Vendor Preview.
+
+### F. Street Vendor Mapping
+
+Cách xử lý điểm bán cố định, linh động, lịch bán và độ chính xác vị trí.
+
+### G. Reporting
+
+Quy trình phản hồi và giới hạn môi trường demo.
+
+### H. Technical QA
+
+Unit Test, Integration Test, End-to-End Test, Build, Lint và Type Check.
+
+### I. Performance QA
+
+Kết quả đo thực tế, quy mô dữ liệu và điều kiện kiểm thử.
+
+### J. Regression QA
+
+Bằng chứng bảo toàn các phase trước.
+
+### K. Remaining Issues
+
+Blocker, rủi ro, chi phí và quyết định cần phê duyệt.
+
+### L. Phase 5 Readiness
+
+Cấu trúc dữ liệu và các hạng mục cần chuyển giao sang Database & Admin.
+
+Không tạo kết quả kiểm thử giả.
+
+Không tuyên bố bản đồ đã được kiểm chứng ngoài thực địa nếu chưa thực hiện.
+
+---
+
+## 40. GATE 4.2 — PHASE 4 APPROVAL
+
+Chỉ đề nghị nghiệm thu khi:
+
+- Gate 4.1 đã được phê duyệt.
+- Nền tảng bản đồ hoạt động.
+- Vendor Profile hoạt động đúng dữ liệu.
+- Map/List đồng bộ.
+- Bộ lọc bản đồ hoạt động.
+- Street Vendor Mapping được triển khai đúng phạm vi.
+- Không tự tạo vị trí thiếu căn cứ.
+- Không gây hiểu nhầm về tình trạng hoạt động.
+- Báo cáo cộng đồng có quy trình rõ ràng.
+- Có phương án fallback.
+- Có bằng chứng kiểm thử.
+- Không còn lỗi P0/P1.
+- Không làm suy giảm các phase trước.
+- Có thể chuyển giao sang Phase 5.
+
+Nếu chưa đáp ứng:
+
+NOT READY FOR PHASE 5.
+
+Nếu đáp ứng:
+
+READY FOR PRODUCT OWNER REVIEW.
+
+Không tự phê duyệt Phase 4.
+
+Không tự chuyển sang Phase 5.
+
+---
+
+## 41. LỆNH THỰC THI CUỐI CÙNG
+
+BẮT ĐẦU PHASE 4.
+
+Hãy tiếp tục phát triển GÓC ĂN NGON từ nền tảng hiện tại.
+
+Không coi Explore Map là một chức năng phụ.
+
+Phát triển bản đồ trở thành một phương thức khám phá ẩm thực độc lập, bổ trợ cho Food Session và Surprise Me.
+
+Đặc biệt tập trung vào đặc thù người bán hàng rong, xe đẩy, quán nhỏ và điểm bán có vị trí linh động.
+
+Không đơn giản hóa mọi người bán thành một marker có địa chỉ cố định.
+
+Bản đồ phải:
+
+**Đẹp nhưng dễ đọc.**
+
+**Có bản sắc nhưng không rườm rà.**
+
+**Tương tác linh hoạt nhưng không phức tạp.**
+
+**Vị trí đáng tin cậy, không tạo độ chính xác giả.**
+
+**Hỗ trợ người bán địa phương mà không gây hiểu nhầm cho người dùng.**
+
+Trong lượt thực thi hiện tại:
+
+1. Kiểm tra điều kiện đầu vào.
+2. Hoàn thành Phase 4A trong phạm vi đủ điều kiện.
+3. Thực hiện nghiên cứu chuyên sâu Phase 4B.
+4. Cung cấp bảng so sánh giải pháp và bản đặc tả trải nghiệm bản đồ.
+5. Dừng tại Gate 4.1 để Product Owner lựa chọn phương án công nghệ.
+
+Chỉ sau khi Gate 4.1 được phê duyệt mới tiếp tục Phase 4C, 4D, 4E và 4F theo Master Prompt này.
+
+Không tự chọn nhà cung cấp bản đồ hoặc phát sinh chi phí.
+
+Bảo toàn ba giá trị:
+
+SMART CHOICE.
+
+FAIR DISCOVERY.
+
+LOCAL IMPACT.
+
+Trả lời bằng tiếng Việt.

@@ -1,0 +1,28 @@
+﻿PASS: JSON, SVG, demo IDs/FKs, asset paths, exposure bounds, 8 phase prompts.
+test_empty_reveal (test_reference.ReferenceTests.test_empty_reveal) ... ok
+test_expired_exact_boundary (test_reference.ReferenceTests.test_expired_exact_boundary) ... ok
+test_filter_and_selection_fixtures (test_reference.ReferenceTests.test_filter_and_selection_fixtures) ... ok
+test_gate_fields (test_reference.ReferenceTests.test_gate_fields) ... ok
+test_idempotent_ledger (test_reference.ReferenceTests.test_idempotent_ledger) ... ok
+test_invalid_cap (test_reference.ReferenceTests.test_invalid_cap) ... ok
+test_invalid_history (test_reference.ReferenceTests.test_invalid_history) ... ok
+test_item_price_not_vendor_min (test_reference.ReferenceTests.test_item_price_not_vendor_min) ... ok
+test_new_vendor_prior (test_reference.ReferenceTests.test_new_vendor_prior) ... ok
+test_production_no_demo (test_reference.ReferenceTests.test_production_no_demo) ... ok
+test_relevance_first (test_reference.ReferenceTests.test_relevance_first) ... ok
+test_reroll_limit_and_unique (test_reference.ReferenceTests.test_reroll_limit_and_unique) ... ok
+test_schedule_overnight (test_reference.ReferenceTests.test_schedule_overnight) ... ok
+test_sold_out (test_reference.ReferenceTests.test_sold_out) ... ok
+test_stable_retry (test_reference.ReferenceTests.test_stable_retry) ... ok
+test_unknown_ingredients (test_reference.ReferenceTests.test_unknown_ingredients) ... ok
+test_unknown_time (test_reference.ReferenceTests.test_unknown_time) ... ok
+test_weight (test_reference.ReferenceTests.test_weight) ... ok
+test_weight_boundaries (test_reference.ReferenceTests.test_weight_boundaries) ... ok
+test_withdrawn (test_reference.ReferenceTests.test_withdrawn) ... ok
+
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.015s
+
+
+OK

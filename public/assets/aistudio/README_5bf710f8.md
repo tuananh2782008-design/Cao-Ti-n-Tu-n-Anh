@@ -1,0 +1,2 @@
+﻿Historical inputs (internal only)
+Original user-provided V2.1 Word and course PDF copied unchanged for context. Do not upload them to public repositories or redistribute without permission. V2.1's 3-result rule is superseded by V3.0 maximum 5. Use docs/ as working source of truth. No private vendor evidence in this pack.

@@ -1,0 +1,2988 @@
+[
+  {
+    "id": "bt-001",
+    "slug": "com-chay-dieu-huong",
+    "name": "Cơm chay Diệu Hương",
+    "rawCategory": "Chay",
+    "categories": [
+      "chay"
+    ],
+    "subcategories": [
+      "com_chay"
+    ],
+    "mustTry": null,
+    "mainDishes": "Cơm chay",
+    "address": "40 D5",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": true,
+    "priceText": "25.000 – 45.000đ",
+    "minPriceVnd": 25000,
+    "maxPriceVnd": 45000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v06"
+  },
+  {
+    "id": "bt-002",
+    "slug": "quan-chay-chon-lac",
+    "name": "Quán Chay Chơn Lạc",
+    "rawCategory": "Chay",
+    "categories": [
+      "chay"
+    ],
+    "subcategories": [
+      "com_chay",
+      "mon_nuoc_chay"
+    ],
+    "mustTry": "Buffet chay",
+    "mainDishes": "Cơm chay, món nước, buffet",
+    "address": "154 Quốc lộ 13",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "25.000 – 50.000đ",
+    "minPriceVnd": 25000,
+    "maxPriceVnd": 50000,
+    "parking": "Rộng",
+    "taste": "Thiên mặn",
+    "photoKey": "v04"
+  },
+  {
+    "id": "bt-003",
+    "slug": "sala-buffet-chay",
+    "name": "Sala Buffet Chay",
+    "rawCategory": "Chay",
+    "categories": [
+      "chay"
+    ],
+    "subcategories": [
+      "com_chay",
+      "mon_nuoc_chay"
+    ],
+    "mustTry": "Buffet chay",
+    "mainDishes": "Cơm chay tự chọn, bún, hủ tiếu",
+    "address": "16 Lê Quang Định",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "70.000 – 100.000đ",
+    "minPriceVnd": 70000,
+    "maxPriceVnd": 100000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v04"
+  },
+  {
+    "id": "bt-004",
+    "slug": "bep-chay-tue-my",
+    "name": "Bếp Chay Tuệ My",
+    "rawCategory": "Chay",
+    "categories": [
+      "chay"
+    ],
+    "subcategories": [
+      "com_chay",
+      "mon_nuoc_chay"
+    ],
+    "mustTry": null,
+    "mainDishes": "Cơm chay, món nước",
+    "address": "337C Đinh Bộ Lĩnh",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": true,
+    "priceText": "45.000 – 65.000đ",
+    "minPriceVnd": 45000,
+    "maxPriceVnd": 65000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v04"
+  },
+  {
+    "id": "bt-005",
+    "slug": "lau-chay-hang-thien",
+    "name": "Lẩu Chay Hằng Thiện",
+    "rawCategory": "Chay",
+    "categories": [
+      "chay"
+    ],
+    "subcategories": [
+      "lau_chay"
+    ],
+    "mustTry": "Lẩu chay",
+    "mainDishes": "Lẩu chay, món chay gọi riêng",
+    "address": "Hẻm 168 Nguyễn Gia Trí",
+    "locationType": "trong_hem",
+    "isNearCampusCenter": true,
+    "priceText": "119.000 – 389.000đ",
+    "minPriceVnd": 119000,
+    "maxPriceVnd": 389000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v04"
+  },
+  {
+    "id": "bt-006",
+    "slug": "hu-tieu-chay-co-hanh",
+    "name": "Hủ Tiếu Chay Cô Hạnh",
+    "rawCategory": "Chay",
+    "categories": [
+      "chay"
+    ],
+    "subcategories": [
+      "mon_nuoc_chay"
+    ],
+    "mustTry": "Hủ tiếu chay",
+    "mainDishes": "Hủ tiếu chay",
+    "address": "353 Phan Văn Trị",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "25.000 – 35.000đ",
+    "minPriceVnd": 25000,
+    "maxPriceVnd": 35000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v04"
+  },
+  {
+    "id": "bt-007",
+    "slug": "com-chay-binh-an",
+    "name": "Cơm Chay Bình An",
+    "rawCategory": "Chay",
+    "categories": [
+      "chay"
+    ],
+    "subcategories": [
+      "com_chay"
+    ],
+    "mustTry": "Cơm chay thập cẩm",
+    "mainDishes": "Cơm phần chay, món ăn kèm",
+    "address": "230 Nguyễn Xí",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "15.000 – 30.000đ",
+    "minPriceVnd": 15000,
+    "maxPriceVnd": 30000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v06"
+  },
+  {
+    "id": "bt-008",
+    "slug": "bep-chay-cafe-nha-may-di",
+    "name": "Bếp Chay & Cafe NHÀ MẤY DÌ",
+    "rawCategory": "Chay",
+    "categories": [
+      "chay"
+    ],
+    "subcategories": [
+      "com_chay",
+      "mon_nuoc_chay"
+    ],
+    "mustTry": "Cơm tấm chay",
+    "mainDishes": "Cơm tấm, hủ tiếu, đậu hũ sốt me, nấm chiên",
+    "address": "80 Xô Viết Nghệ Tĩnh",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": true,
+    "priceText": "30.000 – 150.000đ",
+    "minPriceVnd": 30000,
+    "maxPriceVnd": 150000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v04"
+  },
+  {
+    "id": "bt-009",
+    "slug": "quan-com-chay-thien-chau",
+    "name": "Quán Cơm Chay Thiên Châu",
+    "rawCategory": "Chay",
+    "categories": [
+      "chay"
+    ],
+    "subcategories": [
+      "com_chay",
+      "mon_nuoc_chay"
+    ],
+    "mustTry": null,
+    "mainDishes": "Cơm chay, món nước",
+    "address": "140/11B Bình Quới",
+    "locationType": "trong_hem",
+    "isNearCampusCenter": false,
+    "priceText": "30.000 – 35.000đ",
+    "minPriceVnd": 30000,
+    "maxPriceVnd": 35000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v04"
+  },
+  {
+    "id": "bt-010",
+    "slug": "quan-chay-tam-tu",
+    "name": "Quán chay Tâm Từ",
+    "rawCategory": "Chay",
+    "categories": [
+      "chay"
+    ],
+    "subcategories": [
+      "com_chay",
+      "lau_chay",
+      "mon_nuoc_chay"
+    ],
+    "mustTry": null,
+    "mainDishes": "Cơm chay, phở, bún, lẩu",
+    "address": "128 Bình Lợi",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "100.000 – 200.000đ",
+    "minPriceVnd": 100000,
+    "maxPriceVnd": 200000,
+    "parking": "Rộng",
+    "taste": "Thiên mặn",
+    "photoKey": "v04"
+  },
+  {
+    "id": "bt-011",
+    "slug": "lau-chay-tinh-y",
+    "name": "Lẩu chay Tịnh Ý",
+    "rawCategory": "Chay",
+    "categories": [
+      "chay"
+    ],
+    "subcategories": [
+      "lau_chay"
+    ],
+    "mustTry": "Lẩu chay",
+    "mainDishes": "Lẩu chay, món chay",
+    "address": "43 Bùi Đình Túy",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "100.000 – 200.000đ",
+    "minPriceVnd": 100000,
+    "maxPriceVnd": 200000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v04"
+  },
+  {
+    "id": "bt-012",
+    "slug": "hu-tieu-mi-chay",
+    "name": "Hủ Tiếu Mì chay",
+    "rawCategory": "Chay",
+    "categories": [
+      "chay"
+    ],
+    "subcategories": [
+      "mon_nuoc_chay"
+    ],
+    "mustTry": "Hủ tiếu mì chay",
+    "mainDishes": "Hủ tiếu, mì chay",
+    "address": "148 Phan Văn Trị",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "20.000 – 35.000đ",
+    "minPriceVnd": 20000,
+    "maxPriceVnd": 35000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v04"
+  },
+  {
+    "id": "bt-013",
+    "slug": "com-chay-ma-ke",
+    "name": "Cơm Chay Má Kệ",
+    "rawCategory": "Chay",
+    "categories": [
+      "chay"
+    ],
+    "subcategories": [
+      "com_chay"
+    ],
+    "mustTry": null,
+    "mainDishes": "Cơm chay",
+    "address": "288A Ung Văn Khiêm",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": true,
+    "priceText": "25.000 – 45.000đ",
+    "minPriceVnd": 25000,
+    "maxPriceVnd": 45000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v06"
+  },
+  {
+    "id": "bt-014",
+    "slug": "banh-mi-chay-chon-lac",
+    "name": "Bánh Mì Chay Chơn Lạc",
+    "rawCategory": "Chay",
+    "categories": [
+      "chay"
+    ],
+    "subcategories": [
+      "banh_mi_chay",
+      "mon_nuoc_chay"
+    ],
+    "mustTry": "Bánh mì chay",
+    "mainDishes": "Bánh mì chay",
+    "address": "369 Đinh Bộ Lĩnh",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": true,
+    "priceText": "15.000 – 25.000đ",
+    "minPriceVnd": 15000,
+    "maxPriceVnd": 25000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v02"
+  },
+  {
+    "id": "bt-015",
+    "slug": "quan-chay-hoa-dam",
+    "name": "Quán Chay Hoa Đàm",
+    "rawCategory": "Chay",
+    "categories": [
+      "chay"
+    ],
+    "subcategories": [
+      "com_chay"
+    ],
+    "mustTry": null,
+    "mainDishes": "Món chay Việt",
+    "address": "Hẻm 125/77 Bùi Đình Túy",
+    "locationType": "trong_hem",
+    "isNearCampusCenter": false,
+    "priceText": "30.000 – 35.000đ",
+    "minPriceVnd": 30000,
+    "maxPriceVnd": 35000,
+    "parking": "Hẹp",
+    "taste": "Hài hòa",
+    "photoKey": "v06"
+  },
+  {
+    "id": "bt-016",
+    "slug": "lau-que",
+    "name": "Lẩu Quê",
+    "rawCategory": "Lẩu",
+    "categories": [
+      "lau_nuong"
+    ],
+    "subcategories": [
+      "lau"
+    ],
+    "mustTry": "Lẩu gà lá é",
+    "mainDishes": "Lẩu gà lá é, lẩu gà ớt hiểm, lẩu ếch măng cay",
+    "address": "183 Đường Số 1, Cư xá Chu Văn An",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "159.000đ",
+    "minPriceVnd": 159000,
+    "maxPriceVnd": 159000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "story"
+  },
+  {
+    "id": "bt-017",
+    "slug": "quan-lau-cua-cha",
+    "name": "Quán Lẩu Của Cha",
+    "rawCategory": "Lẩu",
+    "categories": [
+      "lau_nuong"
+    ],
+    "subcategories": [
+      "lau"
+    ],
+    "mustTry": "Lẩu cá",
+    "mainDishes": "Lẩu cá, lẩu cá đuối, lẩu măng chua",
+    "address": "232 Bùi Đình Túy",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "99.000 – 189.000đ",
+    "minPriceVnd": 99000,
+    "maxPriceVnd": 189000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "story"
+  },
+  {
+    "id": "bt-018",
+    "slug": "lau-mi-thu",
+    "name": "Lẩu Mi Thứ",
+    "rawCategory": "Lẩu",
+    "categories": [
+      "lau_nuong"
+    ],
+    "subcategories": [
+      "lau"
+    ],
+    "mustTry": "Lẩu Thái",
+    "mainDishes": "Lẩu Thái, bún, món ăn nhẹ",
+    "address": "03 Bình Lợi",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "150.000 – 250.000đ",
+    "minPriceVnd": 150000,
+    "maxPriceVnd": 250000,
+    "parking": "Rộng",
+    "taste": "Thiên mặn",
+    "photoKey": "story"
+  },
+  {
+    "id": "bt-019",
+    "slug": "lau-mini-39k-king-hotpot",
+    "name": "Lẩu Mini 39k King HotPot",
+    "rawCategory": "Lẩu",
+    "categories": [
+      "lau_nuong"
+    ],
+    "subcategories": [
+      "lau"
+    ],
+    "mustTry": "Lẩu mini",
+    "mainDishes": "Lẩu kim chi, lẩu Thái, bò viên, ba chỉ bò",
+    "address": "13 Bùi Đình Túy",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "39.000 – 69.000đ",
+    "minPriceVnd": 39000,
+    "maxPriceVnd": 69000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "story"
+  },
+  {
+    "id": "bt-020",
+    "slug": "lau-xi-quach-kho-qua-rung",
+    "name": "Lẩu xí quách – khổ qua rừng",
+    "rawCategory": "Lẩu",
+    "categories": [
+      "lau_nuong"
+    ],
+    "subcategories": [
+      "lau"
+    ],
+    "mustTry": "Lẩu xí quách khổ qua rừng",
+    "mainDishes": "Lẩu xí quách, khổ qua rừng",
+    "address": "240 Chu Văn An",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "150.000 – 220.000đ",
+    "minPriceVnd": 150000,
+    "maxPriceVnd": 220000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "story"
+  },
+  {
+    "id": "bt-021",
+    "slug": "van-quan-lau-ga-la-e",
+    "name": "Vạn Quán – Lẩu gà lá é",
+    "rawCategory": "Lẩu",
+    "categories": [
+      "lau_nuong"
+    ],
+    "subcategories": [
+      "lau"
+    ],
+    "mustTry": "Lẩu gà lá é",
+    "mainDishes": "Lẩu gà lá é, lẩu gà ớt hiểm",
+    "address": "123/17C Nguyễn Xí",
+    "locationType": "trong_hem",
+    "isNearCampusCenter": false,
+    "priceText": "180.000 – 300.000đ",
+    "minPriceVnd": 180000,
+    "maxPriceVnd": 300000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "story"
+  },
+  {
+    "id": "bt-022",
+    "slug": "lau-mam-ngon-ben-song",
+    "name": "Lẩu Mắm Ngon Bên Sông",
+    "rawCategory": "Lẩu",
+    "categories": [
+      "lau_nuong"
+    ],
+    "subcategories": [
+      "lau"
+    ],
+    "mustTry": "Lẩu mắm",
+    "mainDishes": "Lẩu mắm, món ăn miền Tây",
+    "address": "401/32 Bình Lợi",
+    "locationType": "trong_hem",
+    "isNearCampusCenter": false,
+    "priceText": "293.000 – 416.000đ",
+    "minPriceVnd": 293000,
+    "maxPriceVnd": 416000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "story"
+  },
+  {
+    "id": "bt-023",
+    "slug": "lau-mam-lau-ca-hong-bang",
+    "name": "Lẩu Mắm – Lẩu Cá Hồng Bàng",
+    "rawCategory": "Lẩu",
+    "categories": [
+      "lau_nuong"
+    ],
+    "subcategories": [
+      "lau"
+    ],
+    "mustTry": "Lẩu mắm",
+    "mainDishes": "Lẩu mắm, lẩu cá",
+    "address": "197 Điện Biên Phủ",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "250.000 – 320.000đ",
+    "minPriceVnd": 250000,
+    "maxPriceVnd": 320000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "story"
+  },
+  {
+    "id": "bt-024",
+    "slug": "chi-em-quan-lau-ca-69k",
+    "name": "Chị Em Quán – Lẩu cá 69k",
+    "rawCategory": "Lẩu",
+    "categories": [
+      "lau_nuong"
+    ],
+    "subcategories": [
+      "lau"
+    ],
+    "mustTry": "Lẩu cá",
+    "mainDishes": "Lẩu cá, món ăn kèm",
+    "address": "118 Chu Văn An",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "69.000 – 79.000đ",
+    "minPriceVnd": 69000,
+    "maxPriceVnd": 79000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "story"
+  },
+  {
+    "id": "bt-025",
+    "slug": "lau-bo-444",
+    "name": "Lẩu Bò 444",
+    "rawCategory": "Lẩu",
+    "categories": [
+      "lau_nuong"
+    ],
+    "subcategories": [
+      "lau"
+    ],
+    "mustTry": "Lẩu bò",
+    "mainDishes": "Lẩu bò",
+    "address": "444 Điện Biên Phủ",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "150.000 – 250.000đ",
+    "minPriceVnd": 150000,
+    "maxPriceVnd": 250000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "story"
+  },
+  {
+    "id": "bt-026",
+    "slug": "lau-bo-62",
+    "name": "Lẩu Bò 62",
+    "rawCategory": "Lẩu",
+    "categories": [
+      "lau_nuong"
+    ],
+    "subcategories": [
+      "lau"
+    ],
+    "mustTry": "Lẩu bò",
+    "mainDishes": "Lẩu bò, món nhậu",
+    "address": "422 Phạm Văn Đồng",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "169.000đ",
+    "minPriceVnd": 169000,
+    "maxPriceVnd": 169000,
+    "parking": "Rộng",
+    "taste": "Thiên mặn",
+    "photoKey": "story"
+  },
+  {
+    "id": "bt-027",
+    "slug": "lau-cu-lao",
+    "name": "Lẩu Cù Lao",
+    "rawCategory": "Lẩu",
+    "categories": [
+      "lau_nuong"
+    ],
+    "subcategories": [
+      "lau"
+    ],
+    "mustTry": "Lẩu Cù Lao",
+    "mainDishes": "Lẩu Cù Lao, lẩu mắm, lẩu Thái",
+    "address": "410 Nguyễn Xí",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "159.000 – 179.000đ",
+    "minPriceVnd": 159000,
+    "maxPriceVnd": 179000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "story"
+  },
+  {
+    "id": "bt-028",
+    "slug": "lau-bo-subin",
+    "name": "Lẩu Bò SuBin",
+    "rawCategory": "Lẩu",
+    "categories": [
+      "lau_nuong"
+    ],
+    "subcategories": [
+      "lau"
+    ],
+    "mustTry": "Lẩu bò",
+    "mainDishes": "Lẩu bò, món bò",
+    "address": "149 Bình Quới, Thanh Đa",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "200.000 – 400.000đ",
+    "minPriceVnd": 200000,
+    "maxPriceVnd": 400000,
+    "parking": "Rộng",
+    "taste": "Thiên mặn",
+    "photoKey": "story"
+  },
+  {
+    "id": "bt-029",
+    "slug": "lau-de-tai-ky",
+    "name": "Lẩu dê Tài Ký",
+    "rawCategory": "Lẩu",
+    "categories": [
+      "lau_nuong"
+    ],
+    "subcategories": [
+      "lau",
+      "nuong"
+    ],
+    "mustTry": "Lẩu dê",
+    "mainDishes": "Lẩu dê, dê nướng",
+    "address": "57A Ung Văn Khiêm",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": true,
+    "priceText": "150.000 – 300.000đ",
+    "minPriceVnd": 150000,
+    "maxPriceVnd": 300000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "story"
+  },
+  {
+    "id": "bt-030",
+    "slug": "lau-ga-la-e-phu-yen",
+    "name": "Lẩu gà lá é Phú Yên",
+    "rawCategory": "Lẩu",
+    "categories": [
+      "lau_nuong"
+    ],
+    "subcategories": [
+      "lau"
+    ],
+    "mustTry": "Lẩu gà lá é",
+    "mainDishes": "Lẩu gà lá é",
+    "address": "479 Phạm Văn Đồng",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "150.000 – 250.000đ",
+    "minPriceVnd": 150000,
+    "maxPriceVnd": 250000,
+    "parking": "Rộng",
+    "taste": "Thiên mặn",
+    "photoKey": "story"
+  },
+  {
+    "id": "bt-031",
+    "slug": "pho-gia-han",
+    "name": "Phở Gia Hân",
+    "rawCategory": "Bún, phở",
+    "categories": [
+      "bun_pho"
+    ],
+    "subcategories": [
+      "pho"
+    ],
+    "mustTry": "Phở tái gân",
+    "mainDishes": "Phở bò, phở gà, bò kho",
+    "address": "390 Chu Văn An",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "25.000 – 45.000đ",
+    "minPriceVnd": 25000,
+    "maxPriceVnd": 45000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v08"
+  },
+  {
+    "id": "bt-032",
+    "slug": "bun-rieu-canh-bun-di-8",
+    "name": "Bún Riêu – Canh Bún Dì 8",
+    "rawCategory": "Bún, phở",
+    "categories": [
+      "bun_pho"
+    ],
+    "subcategories": [
+      "bun"
+    ],
+    "mustTry": "Bún riêu đầy đủ",
+    "mainDishes": "Bún riêu, canh bún",
+    "address": "374 Điện Biên Phủ",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "25.000 – 40.000đ",
+    "minPriceVnd": 25000,
+    "maxPriceVnd": 40000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v04"
+  },
+  {
+    "id": "bt-033",
+    "slug": "bun-bo-hue-kim-huong",
+    "name": "Bún Bò Huế Kim Hương",
+    "rawCategory": "Bún, phở",
+    "categories": [
+      "bun_pho"
+    ],
+    "subcategories": [
+      "bun"
+    ],
+    "mustTry": "Bún bò đặc biệt",
+    "mainDishes": "Bún bò Huế, bún bò tái nạm, bún bò gân",
+    "address": "118 Phan Văn Trị",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "42.000 – 60.000đ",
+    "minPriceVnd": 42000,
+    "maxPriceVnd": 60000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v04"
+  },
+  {
+    "id": "bt-034",
+    "slug": "pho-gom",
+    "name": "Phở Gốm",
+    "rawCategory": "Bún, phở",
+    "categories": [
+      "bun_pho"
+    ],
+    "subcategories": [
+      "pho"
+    ],
+    "mustTry": "Phở trộn",
+    "mainDishes": "Phở nước, phở trộn",
+    "address": "Đường Nguyễn Xí",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "45.000 – 65.000đ",
+    "minPriceVnd": 45000,
+    "maxPriceVnd": 65000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v08"
+  },
+  {
+    "id": "bt-035",
+    "slug": "bun-bo-hue-kim-huong-2",
+    "name": "Bún Bò Huế Kim Hương",
+    "rawCategory": "Bún, phở",
+    "categories": [
+      "bun_pho"
+    ],
+    "subcategories": [
+      "bun"
+    ],
+    "mustTry": "Bún bò Huế",
+    "mainDishes": "Bún bò Huế, bún bò giò, bún bò nạm",
+    "address": "82 Hoàng Hoa Thám",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "40.000 – 58.000đ",
+    "minPriceVnd": 40000,
+    "maxPriceVnd": 58000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v04"
+  },
+  {
+    "id": "bt-036",
+    "slug": "bun-bo-ma-nau",
+    "name": "Bún Bò Má Nấu",
+    "rawCategory": "Bún, phở",
+    "categories": [
+      "bun_pho"
+    ],
+    "subcategories": [
+      "bun"
+    ],
+    "mustTry": "Bún bò Huế",
+    "mainDishes": "Bún bò Huế",
+    "address": "42/45 Hoàng Hoa Thám",
+    "locationType": "trong_hem",
+    "isNearCampusCenter": false,
+    "priceText": "35.000 – 55.000đ",
+    "minPriceVnd": 35000,
+    "maxPriceVnd": 55000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v04"
+  },
+  {
+    "id": "bt-037",
+    "slug": "bun-bo-hue-dong-ba",
+    "name": "Bún Bò Huế Đông Ba",
+    "rawCategory": "Bún, phở",
+    "categories": [
+      "bun_pho"
+    ],
+    "subcategories": [
+      "bun"
+    ],
+    "mustTry": "Bún bò Huế",
+    "mainDishes": "Bún bò Huế, bò kho",
+    "address": "140 Nguyễn Gia Trí",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": true,
+    "priceText": "40.000 – 60.000đ",
+    "minPriceVnd": 40000,
+    "maxPriceVnd": 60000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v04"
+  },
+  {
+    "id": "bt-038",
+    "slug": "bun-bo-hue-o-be",
+    "name": "Bún Bò Huế O Bé",
+    "rawCategory": "Bún, phở",
+    "categories": [
+      "bun_pho"
+    ],
+    "subcategories": [
+      "bun"
+    ],
+    "mustTry": "Bún bò Huế",
+    "mainDishes": "Bún bò Huế",
+    "address": "47B Bùi Đình Túy",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "35.000 – 50.000đ",
+    "minPriceVnd": 35000,
+    "maxPriceVnd": 50000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v04"
+  },
+  {
+    "id": "bt-039",
+    "slug": "quan-bun-rieu-sau-tam-vu",
+    "name": "Quán Bún Riêu Sáu Tầm Vu",
+    "rawCategory": "Bún, phở",
+    "categories": [
+      "bun_pho"
+    ],
+    "subcategories": [
+      "bun"
+    ],
+    "mustTry": "Bún riêu",
+    "mainDishes": "Bún riêu",
+    "address": "801/5 Xô Viết Nghệ Tĩnh",
+    "locationType": "trong_hem",
+    "isNearCampusCenter": true,
+    "priceText": "25.000 – 35.000đ",
+    "minPriceVnd": 25000,
+    "maxPriceVnd": 35000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v04"
+  },
+  {
+    "id": "bt-040",
+    "slug": "bun-bo-an-ly",
+    "name": "Bún Bò An Lý",
+    "rawCategory": "Bún, phở",
+    "categories": [
+      "bun_pho"
+    ],
+    "subcategories": [
+      "bun"
+    ],
+    "mustTry": "Bún bò Huế",
+    "mainDishes": "Bún bò Huế",
+    "address": "14/46 Ngô Tất Tố",
+    "locationType": "trong_hem",
+    "isNearCampusCenter": false,
+    "priceText": "35.000 – 50.000đ",
+    "minPriceVnd": 35000,
+    "maxPriceVnd": 50000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v04"
+  },
+  {
+    "id": "bt-041",
+    "slug": "pho-huong-binh-xua",
+    "name": "Phở Hương Bình Xưa",
+    "rawCategory": "Bún, phở",
+    "categories": [
+      "bun_pho"
+    ],
+    "subcategories": [
+      "pho"
+    ],
+    "mustTry": "Phở đuôi bò",
+    "mainDishes": "Phở bò, phở đuôi bò, phở lòng",
+    "address": "329/2E Chu Văn An",
+    "locationType": "trong_hem",
+    "isNearCampusCenter": false,
+    "priceText": "45.000 – 75.000đ",
+    "minPriceVnd": 45000,
+    "maxPriceVnd": 75000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v08"
+  },
+  {
+    "id": "bt-042",
+    "slug": "pho-cay-queo",
+    "name": "Phở Cây Quéo",
+    "rawCategory": "Bún, phở",
+    "categories": [
+      "bun_pho"
+    ],
+    "subcategories": [
+      "hu_tieu_mi",
+      "pho"
+    ],
+    "mustTry": "Phở bò",
+    "mainDishes": "Phở bò, hủ tiếu",
+    "address": "148 Hoàng Hoa Thám",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "25.000 – 45.000đ",
+    "minPriceVnd": 25000,
+    "maxPriceVnd": 45000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v08"
+  },
+  {
+    "id": "bt-043",
+    "slug": "pho-saigon-huong-vi-viet",
+    "name": "Phở SaiGon – Hương Vị Việt",
+    "rawCategory": "Bún, phở",
+    "categories": [
+      "bun_pho"
+    ],
+    "subcategories": [
+      "pho"
+    ],
+    "mustTry": "Phở bò",
+    "mainDishes": "Phở bò",
+    "address": "42 Nguyễn Gia Trí",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": true,
+    "priceText": "35.000 – 65.000đ",
+    "minPriceVnd": 35000,
+    "maxPriceVnd": 65000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v08"
+  },
+  {
+    "id": "bt-044",
+    "slug": "pho-thanh-da",
+    "name": "Phở Thanh Đa",
+    "rawCategory": "Bún, phở",
+    "categories": [
+      "bun_pho"
+    ],
+    "subcategories": [
+      "pho"
+    ],
+    "mustTry": "Phở tái, nạm",
+    "mainDishes": "Phở bò, bò kho",
+    "address": "61D Bình Quới",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "33.000 – 45.000đ",
+    "minPriceVnd": 33000,
+    "maxPriceVnd": 45000,
+    "parking": "Rộng",
+    "taste": "Thiên mặn",
+    "photoKey": "v08"
+  },
+  {
+    "id": "bt-045",
+    "slug": "pho-hung-pho-van-kiep-91",
+    "name": "Phở Hùng – Phở Vạn Kiếp 91",
+    "rawCategory": "Bún, phở",
+    "categories": [
+      "bun_pho"
+    ],
+    "subcategories": [
+      "hu_tieu_mi",
+      "pho"
+    ],
+    "mustTry": "Phở bò",
+    "mainDishes": "Phở bò, hủ tiếu bò viên, bò kho",
+    "address": "91 Vạn Kiếp",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "25.000 – 42.000đ",
+    "minPriceVnd": 25000,
+    "maxPriceVnd": 42000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v08"
+  },
+  {
+    "id": "bt-046",
+    "slug": "24-24-bun-rieu",
+    "name": "24/24 – Bún Riêu",
+    "rawCategory": "Bún, phở",
+    "categories": [
+      "bun_pho"
+    ],
+    "subcategories": [
+      "bun"
+    ],
+    "mustTry": "Bún riêu tái chả",
+    "mainDishes": "Bún riêu",
+    "address": "160 Nguyễn Gia Trí",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": true,
+    "priceText": "30.000 – 55.000đ",
+    "minPriceVnd": 30000,
+    "maxPriceVnd": 55000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v04"
+  },
+  {
+    "id": "bt-047",
+    "slug": "bun-rieu-bun-bo-thanh-dat",
+    "name": "Bún Riêu, Bún Bò Thành Đạt",
+    "rawCategory": "Bún, phở",
+    "categories": [
+      "bun_pho"
+    ],
+    "subcategories": [
+      "bun"
+    ],
+    "mustTry": "Bún riêu",
+    "mainDishes": "Bún riêu, bún bò",
+    "address": "24 Nguyễn Gia Trí",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": true,
+    "priceText": "30.000 – 45.000đ",
+    "minPriceVnd": 30000,
+    "maxPriceVnd": 45000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v04"
+  },
+  {
+    "id": "bt-048",
+    "slug": "quan-phuong-bun-rieu-bun-bo",
+    "name": "Quán Phượng – Bún Riêu & Bún Bò",
+    "rawCategory": "Bún, phở",
+    "categories": [
+      "bun_pho"
+    ],
+    "subcategories": [
+      "bun"
+    ],
+    "mustTry": "Bún riêu",
+    "mainDishes": "Bún riêu, bún bò",
+    "address": "26 Bình Lợi",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "20.000 – 30.000đ",
+    "minPriceVnd": 20000,
+    "maxPriceVnd": 30000,
+    "parking": "Rộng",
+    "taste": "Thiên mặn",
+    "photoKey": "v04"
+  },
+  {
+    "id": "bt-049",
+    "slug": "bun-rieu-khoa-cua",
+    "name": "Bún Riêu Khoa Cua",
+    "rawCategory": "Bún, phở",
+    "categories": [
+      "bun_pho"
+    ],
+    "subcategories": [
+      "bun"
+    ],
+    "mustTry": "Bún riêu",
+    "mainDishes": "Bún riêu",
+    "address": "168/38D Nguyễn Gia Trí",
+    "locationType": "trong_hem",
+    "isNearCampusCenter": true,
+    "priceText": "30.000 – 45.000đ",
+    "minPriceVnd": 30000,
+    "maxPriceVnd": 45000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v04"
+  },
+  {
+    "id": "bt-050",
+    "slug": "keng-bbq-cn-binh-thanh-lau-nuong-29k",
+    "name": "Kẻng BBQ - CN Bình Thạnh - Lẩu Nướng 29k",
+    "rawCategory": "Nướng",
+    "categories": [
+      "lau_nuong"
+    ],
+    "subcategories": [
+      "lau",
+      "nuong"
+    ],
+    "mustTry": "Lẩu nướng 29k",
+    "mainDishes": "Lẩu, món nướng bình dân",
+    "address": "390 Xô Viết Nghệ Tĩnh, Thạnh Mỹ Tây, Bình Thạnh",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": true,
+    "priceText": "29.000 – 79.000đ",
+    "minPriceVnd": 29000,
+    "maxPriceVnd": 79000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "story"
+  },
+  {
+    "id": "bt-051",
+    "slug": "khe-nuong-binh-thanh",
+    "name": "Khế Nướng - Bình Thạnh",
+    "rawCategory": "Nướng",
+    "categories": [
+      "lau_nuong"
+    ],
+    "subcategories": [
+      "nuong"
+    ],
+    "mustTry": "Gà nhồi nấm, thịt heo nướng",
+    "mainDishes": "Thịt nướng, gà nướng, món ăn kèm",
+    "address": "Điện Biên Phủ, Gia Định, Bình Thạnh",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "100.000 – 200.000đ",
+    "minPriceVnd": 100000,
+    "maxPriceVnd": 200000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v01"
+  },
+  {
+    "id": "bt-052",
+    "slug": "the-chill-buffet-chi-nhanh-1-buffet-nuong-139k",
+    "name": "The Chill Buffet (Chi Nhánh 1) - Buffet nướng 139K",
+    "rawCategory": "Nướng",
+    "categories": [
+      "lau_nuong"
+    ],
+    "subcategories": [
+      "nuong"
+    ],
+    "mustTry": "Tôm sú, ba chỉ heo, bò cuộn nấm kim châm, sốt xanh",
+    "mainDishes": "Buffet nướng, hải sản, thịt nướng, đồ ăn kèm",
+    "address": "585 Điện Biên Phủ, Thạnh Mỹ Tây, Bình Thạnh",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "139.000 – 199.000đ",
+    "minPriceVnd": 139000,
+    "maxPriceVnd": 199000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v01"
+  },
+  {
+    "id": "bt-053",
+    "slug": "tiem-nuong-tren-lau",
+    "name": "Tiệm Nướng Trên Lầu",
+    "rawCategory": "Nướng",
+    "categories": [
+      "lau_nuong"
+    ],
+    "subcategories": [
+      "nuong"
+    ],
+    "mustTry": "Món nướng trên lầu",
+    "mainDishes": "Thịt nướng, xiên nướng, đồ ăn kèm",
+    "address": "168/35 Nguyễn Gia Trí, Thạnh Mỹ Tây, Bình Thạnh",
+    "locationType": "trong_hem",
+    "isNearCampusCenter": true,
+    "priceText": "80.000 – 160.000đ",
+    "minPriceVnd": 80000,
+    "maxPriceVnd": 160000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v01"
+  },
+  {
+    "id": "bt-054",
+    "slug": "lau-bo-nhung-giam-huong-vi-xua-pong-quan",
+    "name": "Lẩu Bò Nhúng Giấm Hương Vị Xưa - Pong quán",
+    "rawCategory": "Nướng",
+    "categories": [
+      "lau_nuong"
+    ],
+    "subcategories": [
+      "lau",
+      "nuong"
+    ],
+    "mustTry": "Lẩu bò nhúng giấm",
+    "mainDishes": "Lẩu bò, món bò nướng/nhúng, món Phan Rang",
+    "address": "168/73 Nguyễn Gia Trí, Thạnh Mỹ Tây, Bình Thạnh",
+    "locationType": "trong_hem",
+    "isNearCampusCenter": true,
+    "priceText": "100.000 – 180.000đ",
+    "minPriceVnd": 100000,
+    "maxPriceVnd": 180000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "story"
+  },
+  {
+    "id": "bt-055",
+    "slug": "bo-leo-thang-bo-song-binh-loi",
+    "name": "BÒ LEO THANG - Bờ sông Bình Lợi",
+    "rawCategory": "Nướng",
+    "categories": [
+      "lau_nuong"
+    ],
+    "subcategories": [
+      "nuong"
+    ],
+    "mustTry": "Bò leo thang",
+    "mainDishes": "Bò nướng, món nhậu bờ sông",
+    "address": "401 Bình Lợi, Bình Lợi Trung, Bình Thạnh",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "120.000 – 220.000đ",
+    "minPriceVnd": 120000,
+    "maxPriceVnd": 220000,
+    "parking": "Rộng",
+    "taste": "Thiên mặn",
+    "photoKey": "v01"
+  },
+  {
+    "id": "bt-056",
+    "slug": "xien-nuong-tiem-nuong-hai-nguoi",
+    "name": "Xiên Nướng - Tiệm Nướng Hai Người",
+    "rawCategory": "Nướng",
+    "categories": [
+      "lau_nuong"
+    ],
+    "subcategories": [
+      "nuong"
+    ],
+    "mustTry": "Xiên nướng",
+    "mainDishes": "Xiên nướng, đồ nướng gọi món",
+    "address": "79 Lê Quang Định, Bình Thạnh",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "15.000 – 45.000đ",
+    "minPriceVnd": 15000,
+    "maxPriceVnd": 45000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v01"
+  },
+  {
+    "id": "bt-057",
+    "slug": "nuong-jumbo-bbq",
+    "name": "NƯỚNG JUMBO BBQ",
+    "rawCategory": "Nướng",
+    "categories": [
+      "lau_nuong"
+    ],
+    "subcategories": [
+      "nuong"
+    ],
+    "mustTry": "Món nướng BBQ",
+    "mainDishes": "Thịt nướng, hải sản nướng, món nhậu",
+    "address": "Đường Số 8/12 Chu Văn An, Bình Thạnh",
+    "locationType": "trong_hem",
+    "isNearCampusCenter": false,
+    "priceText": "100.000 – 200.000đ",
+    "minPriceVnd": 100000,
+    "maxPriceVnd": 200000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v01"
+  },
+  {
+    "id": "bt-058",
+    "slug": "xien-nuong-quang",
+    "name": "Xiên nướng Quang",
+    "rawCategory": "Nướng",
+    "categories": [
+      "lau_nuong"
+    ],
+    "subcategories": [
+      "nuong"
+    ],
+    "mustTry": "Xiên nướng",
+    "mainDishes": "Xiên nướng bình dân",
+    "address": "62A Trần Bình Trọng, Bình Lợi Trung, Bình Thạnh",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "10.000 – 25.000đ",
+    "minPriceVnd": 10000,
+    "maxPriceVnd": 25000,
+    "parking": "Rộng",
+    "taste": "Thiên mặn",
+    "photoKey": "v01"
+  },
+  {
+    "id": "bt-059",
+    "slug": "ga-nuong-anh-tu",
+    "name": "Gà Nướng Anh Tư",
+    "rawCategory": "Nướng",
+    "categories": [
+      "lau_nuong"
+    ],
+    "subcategories": [
+      "nuong"
+    ],
+    "mustTry": "Gà nướng kèm dưa chua/đu đủ",
+    "mainDishes": "Gà nướng nguyên con/phần, cơm tỏi, món ăn kèm",
+    "address": "449 Lê Quang Định, Bình Lợi Trung, Bình Thạnh",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "145.000 – 175.000đ",
+    "minPriceVnd": 145000,
+    "maxPriceVnd": 175000,
+    "parking": "Rộng",
+    "taste": "Thiên mặn",
+    "photoKey": "v01"
+  },
+  {
+    "id": "bt-060",
+    "slug": "bo-sot-hau-lau-nuong-corgi-cn-2",
+    "name": "BÒ SỐT HÀU - LẨU NƯỚNG CORGI - CN 2",
+    "rawCategory": "Nướng",
+    "categories": [
+      "lau_nuong"
+    ],
+    "subcategories": [
+      "lau",
+      "nuong"
+    ],
+    "mustTry": "Bò sốt hàu",
+    "mainDishes": "Bò nướng, lẩu nướng",
+    "address": "575 Điện Biên Phủ, Bình Thạnh",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "120.000 – 200.000đ",
+    "minPriceVnd": 120000,
+    "maxPriceVnd": 200000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "story"
+  },
+  {
+    "id": "bt-061",
+    "slug": "quan-hai-san-hung",
+    "name": "Quán Hải Sản Hùng",
+    "rawCategory": "Nướng",
+    "categories": [
+      "lau_nuong"
+    ],
+    "subcategories": [
+      "nuong"
+    ],
+    "mustTry": "Hải sản nướng",
+    "mainDishes": "Hải sản nướng, món nhậu",
+    "address": "17 Đ. Phan Văn Trị, Bình Thạnh",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "150.000 – 300.000đ",
+    "minPriceVnd": 150000,
+    "maxPriceVnd": 300000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v01"
+  },
+  {
+    "id": "bt-062",
+    "slug": "vu-heo-nuong-nga-tu-thanh-da",
+    "name": "Vú Heo Nướng - Ngã Tư Thanh Đa",
+    "rawCategory": "Nướng",
+    "categories": [
+      "lau_nuong"
+    ],
+    "subcategories": [
+      "nuong"
+    ],
+    "mustTry": "Vú heo nướng",
+    "mainDishes": "Vú heo nướng, món nướng",
+    "address": "81 Bình Quới, Cư xá Thanh Đa, Bình Thạnh",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "70.000 – 150.000đ",
+    "minPriceVnd": 70000,
+    "maxPriceVnd": 150000,
+    "parking": "Rộng",
+    "taste": "Thiên mặn",
+    "photoKey": "v01"
+  },
+  {
+    "id": "bt-063",
+    "slug": "nem-nuong-nha-trang-hung-viet-cn-34",
+    "name": "Nem Nướng Nha Trang Hùng Việt CN 34",
+    "rawCategory": "Nướng",
+    "categories": [
+      "lau_nuong"
+    ],
+    "subcategories": [
+      "nuong"
+    ],
+    "mustTry": "Nem nướng Nha Trang",
+    "mainDishes": "Nem nướng, cuốn ăn kèm",
+    "address": "31/18 Đ. Ung Văn Khiêm, Thạnh Mỹ Tây, Bình Thạnh",
+    "locationType": "trong_hem",
+    "isNearCampusCenter": true,
+    "priceText": "35.000 – 55.000đ",
+    "minPriceVnd": 35000,
+    "maxPriceVnd": 55000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v01"
+  },
+  {
+    "id": "bt-064",
+    "slug": "am-thuc-nem-nuong-co-thu",
+    "name": "Ẩm Thực Nem Nướng Cô Thu",
+    "rawCategory": "Nướng",
+    "categories": [
+      "lau_nuong"
+    ],
+    "subcategories": [
+      "nuong"
+    ],
+    "mustTry": "Nem nướng",
+    "mainDishes": "Nem nướng, món cuốn/ăn kèm",
+    "address": "223 Phan Văn Trị, Bình Lợi Trung, Bình Thạnh",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "35.000 – 55.000đ",
+    "minPriceVnd": 35000,
+    "maxPriceVnd": 55000,
+    "parking": "Rộng",
+    "taste": "Thiên mặn",
+    "photoKey": "v01"
+  },
+  {
+    "id": "bt-065",
+    "slug": "oc-trung-muoi-21-binh-thanh",
+    "name": "ỐC TRỨNG MUỐI 21 - BÌNH THẠNH",
+    "rawCategory": "Nướng",
+    "categories": [
+      "lau_nuong"
+    ],
+    "subcategories": [
+      "nuong"
+    ],
+    "mustTry": "Ốc nướng/chế biến",
+    "mainDishes": "Ốc, hải sản nướng/xào",
+    "address": "295 Nguyễn Gia Trí, Thạnh Mỹ Tây, Bình Thạnh",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": true,
+    "priceText": "35.000 – 75.000đ",
+    "minPriceVnd": 35000,
+    "maxPriceVnd": 75000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v01"
+  },
+  {
+    "id": "bt-066",
+    "slug": "oc-cu-hanh",
+    "name": "ỐC CỦ HÀNH",
+    "rawCategory": "Nướng",
+    "categories": [
+      "lau_nuong"
+    ],
+    "subcategories": [
+      "nuong"
+    ],
+    "mustTry": "Ốc & cháo hải sản",
+    "mainDishes": "Ốc nướng/chế biến, món ăn đêm",
+    "address": "42/36 Đ. Ung Văn Khiêm, Thạnh Mỹ Tây, Bình Thạnh",
+    "locationType": "trong_hem",
+    "isNearCampusCenter": true,
+    "priceText": "30.000 – 65.000đ",
+    "minPriceVnd": 30000,
+    "maxPriceVnd": 65000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v01"
+  },
+  {
+    "id": "bt-067",
+    "slug": "ga-nuong-zo-zo-zo-zo-grilled-chicken",
+    "name": "Gà nướng Zô Zô - Zo Zo Grilled Chicken",
+    "rawCategory": "Nướng",
+    "categories": [
+      "lau_nuong"
+    ],
+    "subcategories": [
+      "nuong"
+    ],
+    "mustTry": "Gà nướng, tôm nướng",
+    "mainDishes": "Gà nướng, tôm nướng, thịt nướng",
+    "address": "46 Đ. Ung Văn Khiêm, Thạnh Mỹ Tây, Bình Thạnh",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": true,
+    "priceText": "130.000 – 170.000đ",
+    "minPriceVnd": 130000,
+    "maxPriceVnd": 170000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v01"
+  },
+  {
+    "id": "bt-068",
+    "slug": "lau-va-nuong-ngon-so-dzach",
+    "name": "Lẩu và nướng ngon Số dzách!",
+    "rawCategory": "Nướng",
+    "categories": [
+      "lau_nuong"
+    ],
+    "subcategories": [
+      "lau",
+      "nuong"
+    ],
+    "mustTry": "Lẩu & nướng",
+    "mainDishes": "Món nướng, lẩu, món ăn kèm",
+    "address": "191 Đ. Phan Văn Trị, Bình Thạnh",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "100.000 – 200.000đ",
+    "minPriceVnd": 100000,
+    "maxPriceVnd": 200000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "story"
+  },
+  {
+    "id": "bt-069",
+    "slug": "com-tam-ba-ghien-quan-le-khu-d5-ung-van-khiem",
+    "name": "Cơm Tấm Ba Ghiền (quán lẻ khu D5/Ung Văn Khiêm)",
+    "rawCategory": "Cơm",
+    "categories": [
+      "com"
+    ],
+    "subcategories": [
+      "com_tam"
+    ],
+    "mustTry": "Sườn cọng nướng, bì, chả, ốp la",
+    "mainDishes": "Cơm tấm",
+    "address": "Nằm dọc đường D5 và Ung Văn Khiêm (quanh cụm ĐH Ngoại Thương CS2 – ĐH GTVT – ĐH Hutech)",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": true,
+    "priceText": "45.000 – 85.000đ",
+    "minPriceVnd": 45000,
+    "maxPriceVnd": 85000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v03"
+  },
+  {
+    "id": "bt-070",
+    "slug": "com-tam-phuc-loc-tho-chi-nhanh-le-quan-gia-dinh-khu-vuc",
+    "name": "Cơm Tấm Phúc Lộc Thọ (chi nhánh lẻ / quán gia đình khu vực)",
+    "rawCategory": "Cơm",
+    "categories": [
+      "com"
+    ],
+    "subcategories": [
+      "com_tam"
+    ],
+    "mustTry": "Sườn nướng, bì chả, canh khổ qua",
+    "mainDishes": "Cơm tấm",
+    "address": "304–306 Xô Viết Nghệ Tĩnh, Bình Thạnh (ngay khu vực Ngã tư Hàng Xanh)",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": true,
+    "priceText": "35.000 – 65.000đ",
+    "minPriceVnd": 35000,
+    "maxPriceVnd": 65000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v03"
+  },
+  {
+    "id": "bt-071",
+    "slug": "com-tam-tai",
+    "name": "Cơm Tấm Tài",
+    "rawCategory": "Cơm",
+    "categories": [
+      "com"
+    ],
+    "subcategories": [
+      "com_tam"
+    ],
+    "mustTry": "Sườn nướng, chả trứng, bì",
+    "mainDishes": "Cơm tấm",
+    "address": "63S Đường Ung Văn Khiêm, Thạnh Mỹ Tây, Bình Thạnh (gần ngã ba giao Nguyễn Gia Trí)",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": true,
+    "priceText": "35.000 – 65.000đ",
+    "minPriceVnd": 35000,
+    "maxPriceVnd": 65000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v03"
+  },
+  {
+    "id": "bt-072",
+    "slug": "com-tam-bui-quan-dia-phuong-khu-vuc",
+    "name": "Cơm Tấm Bụi (quán địa phương khu vực)",
+    "rawCategory": "Cơm",
+    "categories": [
+      "com"
+    ],
+    "subcategories": [
+      "com_tam"
+    ],
+    "mustTry": "Sườn cây, chả cua, trứng kho",
+    "mainDishes": "Cơm tấm",
+    "address": "Phạm vi dọc tuyến Xô Viết Nghệ Tĩnh, đoạn từ Ngã tư Hàng Xanh đến cầu Thị Nghè và khu vực quanh ĐH Hutech",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": true,
+    "priceText": "40.000 – 75.000đ",
+    "minPriceVnd": 40000,
+    "maxPriceVnd": 75000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v03"
+  },
+  {
+    "id": "bt-073",
+    "slug": "com-tam-ngon-d5",
+    "name": "Cơm Tấm Ngon D5",
+    "rawCategory": "Cơm",
+    "categories": [
+      "com"
+    ],
+    "subcategories": [
+      "com_tam"
+    ],
+    "mustTry": "Sườn nướng mật ong, ba rọi nướng",
+    "mainDishes": "Cơm tấm",
+    "address": "2 Đường D5, Thạnh Mỹ Tây, Bình Thạnh (Cơm Tấm D5)",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": true,
+    "priceText": "30.000 – 50.000đ",
+    "minPriceVnd": 30000,
+    "maxPriceVnd": 50000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v03"
+  },
+  {
+    "id": "bt-074",
+    "slug": "com-tam-binh-loi",
+    "name": "Cơm Tấm Bình Lợi",
+    "rawCategory": "Cơm",
+    "categories": [
+      "com"
+    ],
+    "subcategories": [
+      "com_tam"
+    ],
+    "mustTry": "Sườn nướng, bì, chả",
+    "mainDishes": "Cơm tấm",
+    "address": "Phạm vi dọc tuyến đường Bình Lợi, tập trung đoạn từ đầu cầu Bình Lợi đến gần giao lộ Nơ Trang Long – Phan Văn Trị",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "25.000 – 45.000đ",
+    "minPriceVnd": 25000,
+    "maxPriceVnd": 45000,
+    "parking": "Rộng",
+    "taste": "Thiên mặn",
+    "photoKey": "v03"
+  },
+  {
+    "id": "bt-075",
+    "slug": "com-tam-thanh-da",
+    "name": "Cơm Tấm Thanh Đa",
+    "rawCategory": "Cơm",
+    "categories": [
+      "com"
+    ],
+    "subcategories": [
+      "com_tam"
+    ],
+    "mustTry": "Sườn cốt lết, chả hấp, xíu mại",
+    "mainDishes": "Cơm tấm",
+    "address": "Lô H, Cư xá Thanh Đa, Bình Quới, Bình Thạnh",
+    "locationType": "trong_hem",
+    "isNearCampusCenter": false,
+    "priceText": "25.000 – 45.000đ",
+    "minPriceVnd": 25000,
+    "maxPriceVnd": 45000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v03"
+  },
+  {
+    "id": "bt-076",
+    "slug": "com-ga-xoi-mo-142",
+    "name": "Cơm Gà Xối Mỡ 142",
+    "rawCategory": "Cơm",
+    "categories": [
+      "com"
+    ],
+    "subcategories": [
+      "com_ga"
+    ],
+    "mustTry": "Cơm gà xối mỡ giòn da",
+    "mainDishes": "Cơm gà xối mỡ, canh rong biển",
+    "address": "26/16A Lê Văn Duyệt, Gia Định, Bình Thạnh (khu vực gần chợ Bà Chiểu – Đinh Bộ Lĩnh)",
+    "locationType": "trong_hem",
+    "isNearCampusCenter": true,
+    "priceText": "35.000 – 55.000đ",
+    "minPriceVnd": 35000,
+    "maxPriceVnd": 55000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v03"
+  },
+  {
+    "id": "bt-077",
+    "slug": "com-ga-hai-nam-binh-dan",
+    "name": "Cơm Gà Hải Nam Bình Dân",
+    "rawCategory": "Cơm",
+    "categories": [
+      "com"
+    ],
+    "subcategories": [
+      "com_ga"
+    ],
+    "mustTry": "Cơm gà luộc da giòn, cơm sốt mỡ hành",
+    "mainDishes": "Cơm gà, canh xương",
+    "address": "Phạm vi dọc đường Nguyễn Gia Trí (D2 cũ) và các hẻm nhánh quanh cụm trường ĐH Hutech – ĐH Giao thông Vận tải",
+    "locationType": "trong_hem",
+    "isNearCampusCenter": true,
+    "priceText": "35.000 – 55.000đ",
+    "minPriceVnd": 35000,
+    "maxPriceVnd": 55000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v03"
+  },
+  {
+    "id": "bt-078",
+    "slug": "com-ga-xe-phay-co-ba",
+    "name": "Cơm Gà Xé Phay Cô Ba",
+    "rawCategory": "Cơm",
+    "categories": [
+      "com"
+    ],
+    "subcategories": [
+      "com_ga"
+    ],
+    "mustTry": "Cơm gà xé trộn gỏi, nước mắm gừng",
+    "mainDishes": "Cơm gà xé, súp gà",
+    "address": "Phạm vi dọc đường D5, khu vực cổng Trường ĐH Ngoại Thương CS2 và ĐH Giao thông Vận tải",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": true,
+    "priceText": "28.000 – 45.000đ",
+    "minPriceVnd": 28000,
+    "maxPriceVnd": 45000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v03"
+  },
+  {
+    "id": "bt-079",
+    "slug": "com-ga-hoi-an-quan-nho-dia-phuong",
+    "name": "Cơm Gà Hội An (quán nhỏ địa phương)",
+    "rawCategory": "Cơm",
+    "categories": [
+      "com"
+    ],
+    "subcategories": [
+      "com_ga"
+    ],
+    "mustTry": "Cơm gà xé, đồ chua, canh thanh đạm",
+    "mainDishes": "Cơm gà, món ăn kèm",
+    "address": "Phạm vi quanh giao lộ Bùi Đình Túy – Phan Văn Trị, gần khu vực chợ Cây Quéo và cầu Bùi Đình Túy",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "35.000 – 55.000đ",
+    "minPriceVnd": 35000,
+    "maxPriceVnd": 55000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v03"
+  },
+  {
+    "id": "bt-080",
+    "slug": "com-ga-binh-loi",
+    "name": "Cơm Gà Bình Lợi",
+    "rawCategory": "Cơm",
+    "categories": [
+      "com"
+    ],
+    "subcategories": [
+      "com_ga"
+    ],
+    "mustTry": "Cơm gà chiên giòn, đùi gà nướng",
+    "mainDishes": "Cơm gà",
+    "address": "Phạm vi dọc trục đường Bình Lợi, đoạn gần đường ray xe lửa và khu dân cư Bình Lợi Trung",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "30.000 – 45.000đ",
+    "minPriceVnd": 30000,
+    "maxPriceVnd": 45000,
+    "parking": "Rộng",
+    "taste": "Thiên mặn",
+    "photoKey": "v03"
+  },
+  {
+    "id": "bt-081",
+    "slug": "com-ga-thanh-da",
+    "name": "Cơm Gà Thanh Đa",
+    "rawCategory": "Cơm",
+    "categories": [
+      "com"
+    ],
+    "subcategories": [
+      "com_ga"
+    ],
+    "mustTry": "Cơm gà xé / gà quay",
+    "mainDishes": "Cơm gà",
+    "address": "Phạm vi quanh chợ Thanh Đa, khu vực các lô chung cư Cư xá Thanh Đa – trục đường Bình Quới",
+    "locationType": "trong_hem",
+    "isNearCampusCenter": false,
+    "priceText": "28.000 – 45.000đ",
+    "minPriceVnd": 28000,
+    "maxPriceVnd": 45000,
+    "parking": "Rộng",
+    "taste": "Thiên mặn",
+    "photoKey": "v03"
+  },
+  {
+    "id": "bt-082",
+    "slug": "com-phan-gia-dinh-xo-viet",
+    "name": "Cơm Phần Gia Đình Xô Viết",
+    "rawCategory": "Cơm",
+    "categories": [
+      "com"
+    ],
+    "subcategories": [
+      "com_phan"
+    ],
+    "mustTry": "Cá kho tộ, canh chua, rau luộc",
+    "mainDishes": "Cơm phần, món ăn gia đình",
+    "address": "Phạm vi dọc đường Xô Viết Nghệ Tĩnh, đoạn từ Ngã tư Hàng Xanh hướng về cầu Thị Nghè và các hẻm dân cư lân cận",
+    "locationType": "trong_hem",
+    "isNearCampusCenter": true,
+    "priceText": "25.000 – 40.000đ",
+    "minPriceVnd": 25000,
+    "maxPriceVnd": 40000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v03"
+  },
+  {
+    "id": "bt-083",
+    "slug": "com-phan-d5-sinh-vien-van-phong",
+    "name": "Cơm Phần D5 Sinh Viên & Văn Phòng",
+    "rawCategory": "Cơm",
+    "categories": [
+      "com"
+    ],
+    "subcategories": [
+      "com_phan"
+    ],
+    "mustTry": "Thịt kho tàu, đậu hũ nhồi thịt, canh cải",
+    "mainDishes": "Cơm phần",
+    "address": "Phạm vi dọc tuyến đường D5, tập trung quanh cổng Trường ĐH Ngoại Thương CS2 và ĐH Giao thông Vận tải",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": true,
+    "priceText": "25.000 – 40.000đ",
+    "minPriceVnd": 25000,
+    "maxPriceVnd": 40000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v03"
+  },
+  {
+    "id": "bt-084",
+    "slug": "com-phan-nguyen-gia-tri",
+    "name": "Cơm Phần Nguyễn Gia Trí",
+    "rawCategory": "Cơm",
+    "categories": [
+      "com"
+    ],
+    "subcategories": [
+      "com_phan"
+    ],
+    "mustTry": "Ba chỉ kho tiêu, trứng chiên, canh bí",
+    "mainDishes": "Cơm phần",
+    "address": "Phạm vi dọc đường Nguyễn Gia Trí và các hẻm thông sang Võ Oanh (D3 cũ), quanh ĐH Hutech",
+    "locationType": "trong_hem",
+    "isNearCampusCenter": true,
+    "priceText": "25.000 – 45.000đ",
+    "minPriceVnd": 25000,
+    "maxPriceVnd": 45000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v03"
+  },
+  {
+    "id": "bt-085",
+    "slug": "com-phan-binh-loi",
+    "name": "Cơm Phần Bình Lợi",
+    "rawCategory": "Cơm",
+    "categories": [
+      "com"
+    ],
+    "subcategories": [
+      "com_phan"
+    ],
+    "mustTry": "Cá thu chiên sốt cà, canh rau ngót",
+    "mainDishes": "Cơm phần",
+    "address": "Phạm vi dọc đường Bình Lợi, đoạn gần khu dân cư Bình Lợi và hướng ra bờ sông Sài Gòn",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "25.000 – 38.000đ",
+    "minPriceVnd": 25000,
+    "maxPriceVnd": 38000,
+    "parking": "Rộng",
+    "taste": "Thiên mặn",
+    "photoKey": "v03"
+  },
+  {
+    "id": "bt-086",
+    "slug": "com-phan-thanh-da",
+    "name": "Cơm Phần Thanh Đa",
+    "rawCategory": "Cơm",
+    "categories": [
+      "com"
+    ],
+    "subcategories": [
+      "com_phan"
+    ],
+    "mustTry": "Gà kho gừng, khổ qua dồn thịt",
+    "mainDishes": "Cơm phần",
+    "address": "Phạm vi bên trong khu nội bộ các lô chung cư Cư xá Thanh Đa, gần chợ Thanh Đa và Trường Cán bộ Quản lý Giáo dục",
+    "locationType": "trong_hem",
+    "isNearCampusCenter": false,
+    "priceText": "25.000 – 38.000đ",
+    "minPriceVnd": 25000,
+    "maxPriceVnd": 38000,
+    "parking": "Rộng",
+    "taste": "Thiên mặn",
+    "photoKey": "v03"
+  },
+  {
+    "id": "bt-087",
+    "slug": "com-phan-co-ut",
+    "name": "Cơm Phần Cô Út",
+    "rawCategory": "Cơm",
+    "categories": [
+      "com"
+    ],
+    "subcategories": [
+      "com_phan"
+    ],
+    "mustTry": "Kho quẹt rau củ, thịt kho mắm ruốc",
+    "mainDishes": "Cơm phần, món ăn gia đình",
+    "address": "16/1 Nguyễn Văn Thương, Thạnh Mỹ Tây, Bình Thạnh (hẻm nối ngay khu vực Ung Văn Khiêm – Nguyễn Văn Thương)",
+    "locationType": "trong_hem",
+    "isNearCampusCenter": true,
+    "priceText": "25.000 – 40.000đ",
+    "minPriceVnd": 25000,
+    "maxPriceVnd": 40000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v03"
+  },
+  {
+    "id": "bt-088",
+    "slug": "com-tam-com-phan-24h-binh-thanh",
+    "name": "Cơm Tấm & Cơm Phần 24h Bình Thạnh",
+    "rawCategory": "Cơm",
+    "categories": [
+      "com"
+    ],
+    "subcategories": [
+      "com_phan",
+      "com_tam"
+    ],
+    "mustTry": "Sườn nướng, cá kho, canh nóng",
+    "mainDishes": "Cơm tấm, cơm phần",
+    "address": "Phạm vi dọc đường Đinh Bộ Lĩnh, đoạn từ Bến xe Miền Đông cũ đến chân cầu Bình Triệu và ngã tư Bạch Đằng",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": true,
+    "priceText": "30.000 – 55.000đ",
+    "minPriceVnd": 30000,
+    "maxPriceVnd": 55000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v03"
+  },
+  {
+    "id": "bt-089",
+    "slug": "com-ga-com-phan-ung-van-khiem",
+    "name": "Cơm Gà & Cơm Phần Ung Văn Khiêm",
+    "rawCategory": "Cơm",
+    "categories": [
+      "com"
+    ],
+    "subcategories": [
+      "com_ga",
+      "com_phan"
+    ],
+    "mustTry": "Đùi gà chiên nước mắm, canh chua",
+    "mainDishes": "Cơm gà, cơm phần",
+    "address": "Phạm vi dọc đường Ung Văn Khiêm, đoạn từ ngã tư Nguyễn Gia Trí hướng ra vòng xoay cầu Sài Gòn (quanh khu văn phòng và ĐH Hutech)",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": true,
+    "priceText": "28.000 – 45.000đ",
+    "minPriceVnd": 28000,
+    "maxPriceVnd": 45000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v03"
+  },
+  {
+    "id": "bt-090",
+    "slug": "com-phan-van-phong-phan-van-tri",
+    "name": "Cơm Phần Văn Phòng Phan Văn Trị",
+    "rawCategory": "Cơm",
+    "categories": [
+      "com"
+    ],
+    "subcategories": [
+      "com_phan"
+    ],
+    "mustTry": "Thịt kho trứng, đậu khuôn sốt",
+    "mainDishes": "Cơm phần",
+    "address": "Phạm vi dọc đường Phan Văn Trị, đoạn từ ngã tư Lê Quang Định đến giao lộ Phạm Văn Đồng",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "30.000 – 45.000đ",
+    "minPriceVnd": 30000,
+    "maxPriceVnd": 45000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v03"
+  },
+  {
+    "id": "bt-091",
+    "slug": "com-tam-me-lam",
+    "name": "Cơm Tấm Mẹ Làm",
+    "rawCategory": "Cơm",
+    "categories": [
+      "com"
+    ],
+    "subcategories": [
+      "com_tam"
+    ],
+    "mustTry": "Sườn nướng, bì chả, dưa leo cà chua",
+    "mainDishes": "Cơm tấm",
+    "address": "Phạm vi dọc đường Nguyễn Xí, đoạn gần cụm chung cư Thủy Lợi 4 – Richmond City và ngã tư Nơ Trang Long",
+    "locationType": "trong_hem",
+    "isNearCampusCenter": false,
+    "priceText": "30.000 – 50.000đ",
+    "minPriceVnd": 30000,
+    "maxPriceVnd": 50000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v03"
+  },
+  {
+    "id": "bt-092",
+    "slug": "com-phan-binh-dan-bui-dinh-tuy",
+    "name": "Cơm Phần Bình Dân Bùi Đình Túy",
+    "rawCategory": "Cơm",
+    "categories": [
+      "com"
+    ],
+    "subcategories": [
+      "com_phan"
+    ],
+    "mustTry": "Thịt kho, cá kho, canh thập cẩm",
+    "mainDishes": "Cơm phần",
+    "address": "Phạm vi dọc đường Bùi Đình Túy, đoạn từ chân cầu Bùi Đình Túy hướng ra chợ Bà Chiểu",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "25.000 – 40.000đ",
+    "minPriceVnd": 25000,
+    "maxPriceVnd": 40000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v03"
+  },
+  {
+    "id": "bt-093",
+    "slug": "tiem-che-an-vat-co-ba",
+    "name": "Tiệm Chè & Ăn Vặt Cô Ba",
+    "rawCategory": "Đồ ăn vặt (nước uống)",
+    "categories": [
+      "an_vat"
+    ],
+    "subcategories": [
+      "an_vat_khac",
+      "do_lanh"
+    ],
+    "mustTry": "Chè thái, chè bưởi",
+    "mainDishes": "Chè các loại, ăn vặt chiều",
+    "address": "371 Bùi Đình Túy, Bình Thạnh (khu vực giao Xô Viết Nghệ Tĩnh – Bùi Đình Túy)",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": true,
+    "priceText": "15.000 – 30.000đ",
+    "minPriceVnd": 15000,
+    "maxPriceVnd": 30000,
+    "parking": "Hẹp",
+    "taste": "Thiên ngọt",
+    "photoKey": "v07"
+  },
+  {
+    "id": "bt-094",
+    "slug": "goc-an-vat-sinh-vien-d5",
+    "name": "Góc Ăn Vặt Sinh Viên D5",
+    "rawCategory": "Đồ ăn vặt (nước uống)",
+    "categories": [
+      "an_vat"
+    ],
+    "subcategories": [
+      "an_vat_khac",
+      "do_chien"
+    ],
+    "mustTry": "Cá viên chiên, há cảo chiên",
+    "mainDishes": "Đồ chiên, xiên que, nước ngọt/trà đá",
+    "address": "Khu vực vỉa hè dọc đường D5, quanh cổng Trường ĐH Ngoại Thương CS2 & ĐH Giao thông Vận tải",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": true,
+    "priceText": "15.000 – 40.000đ",
+    "minPriceVnd": 15000,
+    "maxPriceVnd": 40000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v05"
+  },
+  {
+    "id": "bt-095",
+    "slug": "tiem-tra-sua-nha-lam-binh-loi",
+    "name": "Tiệm Trà Sữa Nhà Làm Bình Lợi",
+    "rawCategory": "Đồ ăn vặt (nước uống)",
+    "categories": [
+      "nuoc_uong"
+    ],
+    "subcategories": [
+      "ca_phe_tra_sua"
+    ],
+    "mustTry": "Trà sữa trân châu đường đen, hồng trà đào",
+    "mainDishes": "Trà sữa, trà trái cây",
+    "address": "127/40 Bình Lợi, Bình Lợi Trung, Bình Thạnh (hoặc 56 Bình Lợi)",
+    "locationType": "trong_hem",
+    "isNearCampusCenter": false,
+    "priceText": "20.000 – 35.000đ",
+    "minPriceVnd": 20000,
+    "maxPriceVnd": 35000,
+    "parking": "Rộng",
+    "taste": "Thiên ngọt",
+    "photoKey": "v07"
+  },
+  {
+    "id": "bt-096",
+    "slug": "quan-nuoc-sam-rau-ma-thanh-da",
+    "name": "Quán Nước Sâm & Rau Má Thanh Đa",
+    "rawCategory": "Đồ ăn vặt (nước uống)",
+    "categories": [
+      "nuoc_uong"
+    ],
+    "subcategories": [
+      "nuoc_giai_khat"
+    ],
+    "mustTry": "Rau má đậu xanh, nước sâm bí đao",
+    "mainDishes": "Nước mát, nước sâm, nước giải khát",
+    "address": "Khu vực quanh chợ Thanh Đa và các lô chung cư Cư xá Thanh Đa – Bình Quới",
+    "locationType": "trong_hem",
+    "isNearCampusCenter": false,
+    "priceText": "12.000 – 25.000đ",
+    "minPriceVnd": 12000,
+    "maxPriceVnd": 25000,
+    "parking": "Hẹp",
+    "taste": "Thiên ngọt",
+    "photoKey": "v07"
+  },
+  {
+    "id": "bt-097",
+    "slug": "tiem-banh-trang-nuong-tra-chanh-xvnt",
+    "name": "Tiệm Bánh Tráng Nướng & Trà Chanh XVNT",
+    "rawCategory": "Đồ ăn vặt (nước uống)",
+    "categories": [
+      "an_vat",
+      "nuoc_uong"
+    ],
+    "subcategories": [
+      "an_vat_khac",
+      "nuoc_giai_khat"
+    ],
+    "mustTry": "Bánh tráng nướng sa tế, trà chanh",
+    "mainDishes": "Bánh tráng nướng, đồ ăn vặt, trà chanh",
+    "address": "Khu vực vỉa hè dọc đường Xô Viết Nghệ Tĩnh, đoạn gần ngã tư Hàng Xanh và khu D5 – ĐH Hutech",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": true,
+    "priceText": "15.000 – 35.000đ",
+    "minPriceVnd": 15000,
+    "maxPriceVnd": 35000,
+    "parking": "Hẹp",
+    "taste": "Thiên ngọt",
+    "photoKey": "v02"
+  },
+  {
+    "id": "bt-098",
+    "slug": "tiem-ca-phe-bet-tra-tac-ung-van-khiem",
+    "name": "Tiệm Cà Phê Bệt & Trà Tắc Ung Văn Khiêm",
+    "rawCategory": "Đồ ăn vặt (nước uống)",
+    "categories": [
+      "nuoc_uong"
+    ],
+    "subcategories": [
+      "ca_phe_tra_sua",
+      "nuoc_giai_khat"
+    ],
+    "mustTry": "Cà phê sữa đá, trà tắc",
+    "mainDishes": "Cà phê, trà, nước giải khát",
+    "address": "Khu vực vỉa hè dọc đường Ung Văn Khiêm, đoạn gần ngã tư Nguyễn Gia Trí và ĐH Hutech",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": true,
+    "priceText": "15.000 – 30.000đ",
+    "minPriceVnd": 15000,
+    "maxPriceVnd": 30000,
+    "parking": "Hẹp",
+    "taste": "Hài hòa",
+    "photoKey": "v07"
+  },
+  {
+    "id": "bt-099",
+    "slug": "quan-banh-flan-rau-cau-phan-van-tri",
+    "name": "Quán Bánh Flan & Rau Câu Phan Văn Trị",
+    "rawCategory": "Đồ ăn vặt (nước uống)",
+    "categories": [
+      "an_vat"
+    ],
+    "subcategories": [
+      "an_vat_khac",
+      "do_lanh"
+    ],
+    "mustTry": "Bánh flan phô mai, rau câu dừa",
+    "mainDishes": "Bánh flan, rau câu, đồ tráng miệng",
+    "address": "115C Hồ Xuân Hương (ngay góc giao Phan Văn Trị), Bình Thạnh",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "12.000 – 28.000đ",
+    "minPriceVnd": 12000,
+    "maxPriceVnd": 28000,
+    "parking": "Hẹp",
+    "taste": "Thiên ngọt",
+    "photoKey": "v07"
+  },
+  {
+    "id": "bt-100",
+    "slug": "tiem-goi-cuon-tra-dao-nguyen-gia-tri",
+    "name": "Tiệm Gỏi Cuốn & Trà Đào Nguyễn Gia Trí",
+    "rawCategory": "Đồ ăn vặt (nước uống)",
+    "categories": [
+      "an_vat",
+      "nuoc_uong"
+    ],
+    "subcategories": [
+      "an_vat_khac",
+      "ca_phe_tra_sua"
+    ],
+    "mustTry": "Gỏi cuốn tôm thịt, trà đào cam sả",
+    "mainDishes": "Gỏi cuốn, bánh tráng cuốn, trà trái cây",
+    "address": "304 Nguyễn Gia Trí, Thạnh Mỹ Tây, Bình Thạnh (khu vực trung tâm đường D2 cũ, gần ĐH Hutech)",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": true,
+    "priceText": "20.000 – 40.000đ",
+    "minPriceVnd": 20000,
+    "maxPriceVnd": 40000,
+    "parking": "Hẹp",
+    "taste": "Thiên ngọt",
+    "photoKey": "v02"
+  },
+  {
+    "id": "bt-101",
+    "slug": "xe-pha-lau-nuoc-sam-dinh-bo-linh",
+    "name": "Xe Phá Lấu & Nước Sâm Đinh Bộ Lĩnh",
+    "rawCategory": "Đồ ăn vặt (nước uống)",
+    "categories": [
+      "an_vat",
+      "nuoc_uong"
+    ],
+    "subcategories": [
+      "an_vat_khac",
+      "nuoc_giai_khat"
+    ],
+    "mustTry": "Phá lấu bò, nước sâm",
+    "mainDishes": "Phá lấu, bánh mì phá lấu, nước mát",
+    "address": "Khu vực vỉa hè dọc đường Đinh Bộ Lĩnh, đoạn gần Bến xe Miền Đông cũ và chân cầu Bình Triệu",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": true,
+    "priceText": "25.000 – 40.000đ",
+    "minPriceVnd": 25000,
+    "maxPriceVnd": 40000,
+    "parking": "Hẹp",
+    "taste": "Thiên ngọt",
+    "photoKey": "v02"
+  },
+  {
+    "id": "bt-102",
+    "slug": "quan-sua-dau-nanh-banh-ngot-bui-dinh-tuy",
+    "name": "Quán Sữa Đậu Nành & Bánh Ngọt Bùi Đình Túy",
+    "rawCategory": "Đồ ăn vặt (nước uống)",
+    "categories": [
+      "an_vat",
+      "nuoc_uong"
+    ],
+    "subcategories": [
+      "an_vat_khac",
+      "do_lanh",
+      "nuoc_giai_khat"
+    ],
+    "mustTry": "Sữa đậu nành nóng, bánh su kem",
+    "mainDishes": "Sữa hạt, bánh ngọt ăn vặt",
+    "address": "114/5 Bùi Đình Túy, Bình Thạnh (hoặc 34 Bùi Đình Túy, gần chợ Bà Chiểu)",
+    "locationType": "trong_hem",
+    "isNearCampusCenter": false,
+    "priceText": "12.000 – 25.000đ",
+    "minPriceVnd": 12000,
+    "maxPriceVnd": 25000,
+    "parking": "Hẹp",
+    "taste": "Thiên ngọt",
+    "photoKey": "v07"
+  },
+  {
+    "id": "bt-103",
+    "slug": "tiem-tra-chanh-huong-duong-binh-loi",
+    "name": "Tiệm Trà Chanh & Hướng Dương Bình Lợi",
+    "rawCategory": "Đồ ăn vặt (nước uống)",
+    "categories": [
+      "an_vat",
+      "nuoc_uong"
+    ],
+    "subcategories": [
+      "an_vat_khac",
+      "nuoc_giai_khat"
+    ],
+    "mustTry": "Trà chanh quất, hạt hướng dương",
+    "mainDishes": "Trà chanh, đồ nhâm nhi",
+    "address": "Khu vực vỉa hè dọc đường Bình Lợi, đoạn gần đường ray xe lửa và hướng ra bờ sông Sài Gòn",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "15.000 – 30.000đ",
+    "minPriceVnd": 15000,
+    "maxPriceVnd": 30000,
+    "parking": "Rộng",
+    "taste": "Thiên ngọt",
+    "photoKey": "v02"
+  },
+  {
+    "id": "bt-104",
+    "slug": "quan-bap-xao-nuoc-ep-thanh-da",
+    "name": "Quán Bắp Xào & Nước Ép Thanh Đa",
+    "rawCategory": "Đồ ăn vặt (nước uống)",
+    "categories": [
+      "an_vat",
+      "nuoc_uong"
+    ],
+    "subcategories": [
+      "an_vat_khac",
+      "nuoc_giai_khat"
+    ],
+    "mustTry": "Bắp xào bơ tỏi, nước ép cam",
+    "mainDishes": "Bắp xào, ăn vặt chiều, nước ép",
+    "address": "Khu vực quanh công viên bờ sông Thanh Đa và các lô chung cư Cư xá Thanh Đa",
+    "locationType": "trong_hem",
+    "isNearCampusCenter": false,
+    "priceText": "15.000 – 35.000đ",
+    "minPriceVnd": 15000,
+    "maxPriceVnd": 35000,
+    "parking": "Rộng",
+    "taste": "Thiên ngọt",
+    "photoKey": "v02"
+  },
+  {
+    "id": "bt-105",
+    "slug": "tiem-tra-thao-moc-mut-trai-cay-xvnt",
+    "name": "Tiệm Trà Thảo Mộc & Mứt Trái Cây XVNT",
+    "rawCategory": "Đồ ăn vặt (nước uống)",
+    "categories": [
+      "an_vat",
+      "nuoc_uong"
+    ],
+    "subcategories": [
+      "an_vat_khac",
+      "nuoc_giai_khat"
+    ],
+    "mustTry": "Trà hoa cúc mật ong, ô mai/mứt",
+    "mainDishes": "Trà thảo mộc, đồ ăn vặt",
+    "address": "Khu vực dọc đường Xô Viết Nghệ Tĩnh, đoạn từ ngã tư Hàng Xanh đến cầu Thị Nghè",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": true,
+    "priceText": "20.000 – 38.000đ",
+    "minPriceVnd": 20000,
+    "maxPriceVnd": 38000,
+    "parking": "Hẹp",
+    "taste": "Thiên ngọt",
+    "photoKey": "v02"
+  },
+  {
+    "id": "bt-106",
+    "slug": "quan-chan-ga-sa-tac-tra-sua-d5",
+    "name": "Quán Chân Gà Sả Tắc & Trà Sữa D5",
+    "rawCategory": "Đồ ăn vặt (nước uống)",
+    "categories": [
+      "an_vat",
+      "nuoc_uong"
+    ],
+    "subcategories": [
+      "an_vat_khac",
+      "ca_phe_tra_sua"
+    ],
+    "mustTry": "Chân gà rút xương sả tắc, trà sữa",
+    "mainDishes": "Chân gà, đồ chua cay, trà sữa",
+    "address": "Khu vực quanh đường D5 và các hẻm thông sang đường Nguyễn Gia Trí, gần cụm trường đại học",
+    "locationType": "trong_hem",
+    "isNearCampusCenter": true,
+    "priceText": "25.000 – 55.000đ",
+    "minPriceVnd": 25000,
+    "maxPriceVnd": 55000,
+    "parking": "Hẹp",
+    "taste": "Thiên ngọt",
+    "photoKey": "v02"
+  },
+  {
+    "id": "bt-107",
+    "slug": "tiem-che-khuc-bach-nuoc-mat-nguyen-xi",
+    "name": "Tiệm Chè Khúc Bạch & Nước Mát Nguyễn Xí",
+    "rawCategory": "Đồ ăn vặt (nước uống)",
+    "categories": [
+      "an_vat",
+      "nuoc_uong"
+    ],
+    "subcategories": [
+      "do_lanh",
+      "nuoc_giai_khat"
+    ],
+    "mustTry": "Chè khúc bạch, sâm bổ lượng",
+    "mainDishes": "Chè lạnh, món tráng miệng, nước mát",
+    "address": "Khu vực dọc đường Nguyễn Xí, đoạn gần ngã tư Nơ Trang Long và cụm chung cư Thủy Lợi 4",
+    "locationType": "trong_hem",
+    "isNearCampusCenter": false,
+    "priceText": "20.000 – 35.000đ",
+    "minPriceVnd": 20000,
+    "maxPriceVnd": 35000,
+    "parking": "Hẹp",
+    "taste": "Thiên ngọt",
+    "photoKey": "v07"
+  },
+  {
+    "id": "bt-108",
+    "slug": "quan-tao-pho-tau-hu-nong-le-quang-dinh",
+    "name": "Quán Tào Phớ & Tàu Hũ Nóng Lê Quang Định",
+    "rawCategory": "Đồ ăn vặt (nước uống)",
+    "categories": [
+      "an_vat"
+    ],
+    "subcategories": [
+      "do_lanh"
+    ],
+    "mustTry": "Tào phớ trân châu, tàu hũ nước đường",
+    "mainDishes": "Tàu hũ/tào phớ nóng và lạnh",
+    "address": "332 Lê Quang Định, Bình Lợi Trung, Bình Thạnh",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "15.000 – 28.000đ",
+    "minPriceVnd": 15000,
+    "maxPriceVnd": 28000,
+    "parking": "Hẹp",
+    "taste": "Thiên ngọt",
+    "photoKey": "v07"
+  },
+  {
+    "id": "bt-109",
+    "slug": "tiem-nuoc-mia-banh-trang-tron-chu-van-an",
+    "name": "Tiệm Nước Mía & Bánh Tráng Trộn Chu Văn An",
+    "rawCategory": "Đồ ăn vặt (nước uống)",
+    "categories": [
+      "an_vat",
+      "nuoc_uong"
+    ],
+    "subcategories": [
+      "an_vat_khac",
+      "nuoc_giai_khat"
+    ],
+    "mustTry": "Nước mía thơm, bánh tráng trộn",
+    "mainDishes": "Nước mía, bánh tráng trộn, ăn vặt",
+    "address": "Khu vực quanh khu dân cư Cư xá Chu Văn An và cổng trường Học viện Cán bộ TP.HCM",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "12.000 – 30.000đ",
+    "minPriceVnd": 12000,
+    "maxPriceVnd": 30000,
+    "parking": "Hẹp",
+    "taste": "Thiên ngọt",
+    "photoKey": "v02"
+  },
+  {
+    "id": "bt-110",
+    "slug": "tiem-banh-mi-que-ca-phe-ung-van-khiem",
+    "name": "Tiệm Bánh Mì Que & Cà Phê Ung Văn Khiêm",
+    "rawCategory": "Đồ ăn vặt (nước uống)",
+    "categories": [
+      "an_vat",
+      "nuoc_uong"
+    ],
+    "subcategories": [
+      "an_vat_khac",
+      "ca_phe_tra_sua"
+    ],
+    "mustTry": "Bánh mì que pate, cà phê",
+    "mainDishes": "Bánh mì que, đồ ăn nhẹ, cà phê",
+    "address": "Khu vực vỉa hè dọc đường Ung Văn Khiêm, đoạn gần vòng xoay cầu Sài Gòn và khu văn phòng",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": true,
+    "priceText": "15.000 – 30.000đ",
+    "minPriceVnd": 15000,
+    "maxPriceVnd": 30000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v02"
+  },
+  {
+    "id": "bt-111",
+    "slug": "quan-tra-vai-do-chien-vat-phan-van-tri",
+    "name": "Quán Trà Vải & Đồ Chiên Vặt Phan Văn Trị",
+    "rawCategory": "Đồ ăn vặt (nước uống)",
+    "categories": [
+      "an_vat",
+      "nuoc_uong"
+    ],
+    "subcategories": [
+      "ca_phe_tra_sua",
+      "do_chien"
+    ],
+    "mustTry": "Trà vải hoa hồng, khoai tây chiên",
+    "mainDishes": "Trà trái cây, đồ chiên vặt",
+    "address": "Khu vực dọc đường Phan Văn Trị, đoạn gần ngã tư Lê Quang Định và khu vực chợ Cây Quéo",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "20.000 – 40.000đ",
+    "minPriceVnd": 20000,
+    "maxPriceVnd": 40000,
+    "parking": "Hẹp",
+    "taste": "Thiên ngọt",
+    "photoKey": "v05"
+  },
+  {
+    "id": "bt-112",
+    "slug": "tiem-sinh-to-kem-ly-nguyen-gia-tri",
+    "name": "Tiệm Sinh Tố & Kem Ly Nguyễn Gia Trí",
+    "rawCategory": "Đồ ăn vặt (nước uống)",
+    "categories": [
+      "an_vat",
+      "nuoc_uong"
+    ],
+    "subcategories": [
+      "do_lanh",
+      "nuoc_giai_khat"
+    ],
+    "mustTry": "Sinh tố mãng cầu, kem ly trái cây",
+    "mainDishes": "Sinh tố, kem, đồ mát lạnh",
+    "address": "Khu vực dọc đường Nguyễn Gia Trí, đoạn tập trung sinh viên quanh ĐH Hutech và ĐH Giao thông Vận tải",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": true,
+    "priceText": "20.000 – 38.000đ",
+    "minPriceVnd": 20000,
+    "maxPriceVnd": 38000,
+    "parking": "Hẹp",
+    "taste": "Thiên ngọt",
+    "photoKey": "v07"
+  },
+  {
+    "id": "bt-113",
+    "slug": "quan-banh-gio-sua-bap-binh-loi",
+    "name": "Quán Bánh Giò & Sữa Bắp Bình Lợi",
+    "rawCategory": "Đồ ăn vặt (nước uống)",
+    "categories": [
+      "an_vat",
+      "nuoc_uong"
+    ],
+    "subcategories": [
+      "an_vat_khac",
+      "nuoc_giai_khat"
+    ],
+    "mustTry": "Bánh giò nóng, sữa bắp",
+    "mainDishes": "Bánh giò, đồ ăn nhẹ, sữa hạt",
+    "address": "Khu vực dọc đường Bình Lợi, đoạn gần ngã tư Nơ Trang Long – Phan Văn Trị và khu dân cư Bình Lợi",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "15.000 – 30.000đ",
+    "minPriceVnd": 15000,
+    "maxPriceVnd": 30000,
+    "parking": "Rộng",
+    "taste": "Thiên ngọt",
+    "photoKey": "v02"
+  },
+  {
+    "id": "bt-114",
+    "slug": "biufood-ca-vien-chien-an-vat",
+    "name": "Biufood – Cá Viên Chiên & Ăn Vặt",
+    "rawCategory": "Đồ ăn vặt",
+    "categories": [
+      "an_vat"
+    ],
+    "subcategories": [
+      "an_vat_khac",
+      "do_chien"
+    ],
+    "mustTry": "Cá viên chiên, mì cay Samyang",
+    "mainDishes": "Cá viên, bò viên, xiên que, mì cay",
+    "address": "42 Vạn Kiếp",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "5.000 – 45.000đ",
+    "minPriceVnd": 5000,
+    "maxPriceVnd": 45000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v05"
+  },
+  {
+    "id": "bt-115",
+    "slug": "miti-the-gioi-an-vat",
+    "name": "Miti – Thế Giới Ăn Vặt",
+    "rawCategory": "Đồ ăn vặt",
+    "categories": [
+      "an_vat"
+    ],
+    "subcategories": [
+      "an_vat_khac",
+      "do_chien"
+    ],
+    "mustTry": null,
+    "mainDishes": "Đồ chiên, các món ăn vặt",
+    "address": "801/69 Xô Viết Nghệ Tĩnh",
+    "locationType": "trong_hem",
+    "isNearCampusCenter": true,
+    "priceText": "5.000 – 25.000đ",
+    "minPriceVnd": 5000,
+    "maxPriceVnd": 25000,
+    "parking": "Hẹp",
+    "taste": "Hài hòa",
+    "photoKey": "v05"
+  },
+  {
+    "id": "bt-116",
+    "slug": "quan-ti-do",
+    "name": "Quán Tí Đô",
+    "rawCategory": "Đồ ăn vặt",
+    "categories": [
+      "an_vat"
+    ],
+    "subcategories": [
+      "an_vat_khac",
+      "do_chien",
+      "do_lanh"
+    ],
+    "mustTry": "Flan phô mai",
+    "mainDishes": "Flan, rau câu, khúc bạch, sữa chua nếp cẩm, tàu hũ đá",
+    "address": "801/91B Xô Viết Nghệ Tĩnh",
+    "locationType": "trong_hem",
+    "isNearCampusCenter": true,
+    "priceText": "10.000 – 30.000đ",
+    "minPriceVnd": 10000,
+    "maxPriceVnd": 30000,
+    "parking": "Hẹp",
+    "taste": "Thiên ngọt",
+    "photoKey": "v07"
+  },
+  {
+    "id": "bt-117",
+    "slug": "be-cung-food",
+    "name": "Bé Cưng Food",
+    "rawCategory": "Đồ ăn vặt",
+    "categories": [
+      "an_vat"
+    ],
+    "subcategories": [
+      "do_chien"
+    ],
+    "mustTry": "Cá viên chiên sốt nước mắm",
+    "mainDishes": "Cá viên, bò viên, tôm, mực, rau củ chiên, hoành thánh",
+    "address": "124/106 Xô Viết Nghệ Tĩnh",
+    "locationType": "trong_hem",
+    "isNearCampusCenter": true,
+    "priceText": "10.000 – 45.000đ",
+    "minPriceVnd": 10000,
+    "maxPriceVnd": 45000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v05"
+  },
+  {
+    "id": "bt-118",
+    "slug": "bot-chien-ngon",
+    "name": "Bột Chiên Ngon",
+    "rawCategory": "Đồ ăn vặt",
+    "categories": [
+      "an_vat"
+    ],
+    "subcategories": [
+      "do_chien"
+    ],
+    "mustTry": "Bột chiên 2 trứng",
+    "mainDishes": "Bột chiên, nui chiên, há cảo chiên, mì xào trứng",
+    "address": "23/15 Trần Văn Kỷ",
+    "locationType": "trong_hem",
+    "isNearCampusCenter": false,
+    "priceText": "20.000 – 35.000đ",
+    "minPriceVnd": 20000,
+    "maxPriceVnd": 35000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v05"
+  },
+  {
+    "id": "bt-119",
+    "slug": "ca-vien-chien-quan-khong-g",
+    "name": "Cá Viên Chiên – Quán Không G",
+    "rawCategory": "Đồ ăn vặt",
+    "categories": [
+      "an_vat"
+    ],
+    "subcategories": [
+      "do_chien"
+    ],
+    "mustTry": "Cá viên, bò viên",
+    "mainDishes": "Cá viên, bò viên, tôm viên, xiên que",
+    "address": "155 Lê Quang Định",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "10.000 – 25.000đ",
+    "minPriceVnd": 10000,
+    "maxPriceVnd": 25000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v05"
+  },
+  {
+    "id": "bt-120",
+    "slug": "an-vat-thanh-thao",
+    "name": "Ăn Vặt Thanh Thảo",
+    "rawCategory": "Đồ ăn vặt",
+    "categories": [
+      "an_vat"
+    ],
+    "subcategories": [
+      "an_vat_khac",
+      "do_chien"
+    ],
+    "mustTry": "Xiên que chiên mắm",
+    "mainDishes": "Cá viên, bò viên, xiên que, đồ chiên sốt mắm",
+    "address": "860/60X/29 Xô Viết Nghệ Tĩnh",
+    "locationType": "trong_hem",
+    "isNearCampusCenter": true,
+    "priceText": "5.000 – 20.000đ",
+    "minPriceVnd": 5000,
+    "maxPriceVnd": 20000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v05"
+  },
+  {
+    "id": "bt-121",
+    "slug": "ca-vien-chien-33-van-kiep",
+    "name": "Cá Viên Chiên 33 Vạn Kiếp",
+    "rawCategory": "Đồ ăn vặt",
+    "categories": [
+      "an_vat"
+    ],
+    "subcategories": [
+      "do_chien"
+    ],
+    "mustTry": "Xiên que sốt mắm tỏi",
+    "mainDishes": "Cá viên, bò viên, chả, xúc xích, xiên que",
+    "address": "33 Vạn Kiếp",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "10.000 – 35.000đ",
+    "minPriceVnd": 10000,
+    "maxPriceVnd": 35000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v05"
+  },
+  {
+    "id": "bt-122",
+    "slug": "xom-xeo-an-vat-chat-bac",
+    "name": "Xóm Xèo – Ăn Vặt Chất Bắc",
+    "rawCategory": "Đồ ăn vặt",
+    "categories": [
+      "an_vat"
+    ],
+    "subcategories": [
+      "an_vat_khac",
+      "do_chien"
+    ],
+    "mustTry": "Nem chua rán, bánh gối",
+    "mainDishes": "Nem chua rán, bánh gối, bánh rán mặn, chả cốm, thịt xiên",
+    "address": "87 Phan Văn Trị",
+    "locationType": "mat_tien",
+    "isNearCampusCenter": false,
+    "priceText": "15.000 – 45.000đ",
+    "minPriceVnd": 15000,
+    "maxPriceVnd": 45000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v05"
+  },
+  {
+    "id": "bt-123",
+    "slug": "cai-tiem-chan-ga",
+    "name": "Cái Tiệm Chân Gà",
+    "rawCategory": "Đồ ăn vặt",
+    "categories": [
+      "an_vat"
+    ],
+    "subcategories": [
+      "an_vat_khac",
+      "do_chien"
+    ],
+    "mustTry": "Chân gà sốt Thái",
+    "mainDishes": "Chân gà rút xương, sụn gà chiên mắm tỏi, cá viên chiên",
+    "address": "Chung cư 234, cuối hẻm 330 Phan Văn Trị",
+    "locationType": "trong_hem",
+    "isNearCampusCenter": false,
+    "priceText": "25.000 – 65.000đ",
+    "minPriceVnd": 25000,
+    "maxPriceVnd": 65000,
+    "parking": "Hẹp",
+    "taste": "Thiên mặn",
+    "photoKey": "v05"
+  },
+  {
+    "id": "bt-124",
+    "slug": "an-vat-cau-vang",
+    "name": "Ăn Vặt Cậu Vàng",
+    "rawCategory": "Đồ ăn vặt",
+    "categories": [
+      "an_vat"
+    ],
+    "subcategories": [
+      "an_vat_khac",
+      "do_chien"
+    ],
+    "mustTry": null,
+    "mainDishes": "Đồ chiên, món ăn vặt",
+    "address": "220/13A Hoàng Hoa Thám",
+    "locationType": "trong_hem",
+    "isNearCampusCenter": false,
+    "priceText": "10.000 – 35.000đ",
+    "minPriceVnd": 10000,
+    "maxPriceVnd": 35000,
+    "parking": "Hẹp",
+    "taste": "Hài hòa",
+    "photoKey": "v05"
+  },
+  {
+    "id": "bt-125",
+    "slug": "an-vat-xeko",
+    "name": "Ăn Vặt Xêkô",
+    "rawCategory": "Đồ ăn vặt",
+    "categories": [
+      "an_vat"
+    ],
+    "subcategories": [
+      "an_vat_khac",
+      "do_chien"
+    ],
+    "mustTry": null,
+    "mainDishes": "Đồ chiên, các món ăn vặt",
+    "address": "23/12 Đặng Thùy Trâm",
+    "locationType": "trong_hem",
+    "isNearCampusCenter": false,
+    "priceText": "10.000 – 35.000đ",
+    "minPriceVnd": 10000,
+    "maxPriceVnd": 35000,
+    "parking": "Hẹp",
+    "taste": "Hài hòa",
+    "photoKey": "v05"
+  },
+  {
+    "id": "bt-126",
+    "slug": "the-gioi-an-vat-binh-thanh",
+    "name": "Thế Giới Ăn Vặt Bình Thạnh",
+    "rawCategory": "Món tráng miệng",
+    "categories": [
+      "an_vat",
+      "nuoc_uong"
+    ],
+    "subcategories": [
+      "an_vat_khac",
+      "ca_phe_tra_sua",
+      "do_chien"
+    ],
+    "mustTry": "Bánh tráng nướng",
+    "mainDishes": "Bánh tráng nướng, bắp xào, cá viên chiên, trà sữa",
+    "address": "69/1B Nguyễn Gia Trí",
+    "locationType": "trong_hem",
+    "isNearCampusCenter": true,
+    "priceText": "15.000 – 35.000đ",
+    "minPriceVnd": 15000,
+    "maxPriceVnd": 35000,
+    "parking": "Hẹp",
+    "taste": "Thiên ngọt",
+    "photoKey": "v05"
+  },
+  {
+    "id": "bt-127",
+    "slug": "tra-sua-chat",
+    "name": "Trà Sữa Chất",
+    "rawCategory": "Món tráng miệng",
+    "categories": [
+      "an_vat",
+      "nuoc_uong"
+    ],
+    "subcategories": [
+      "an_vat_khac",
+      "ca_phe_tra_sua",
+      "nuoc_giai_khat"
+    ],
+    "mustTry": "Trà sữa",
+    "mainDishes": "Trà sữa, đồ uống lạnh, ăn vặt",
+    "address": "035 Lô L, Cư xá Thanh Đa",
+    "locationType": "trong_hem",
+    "isNearCampusCenter": false,
+    "priceText": "15.000 – 30.000đ",
+    "minPriceVnd": 15000,
+    "maxPriceVnd": 30000,
+    "parking": "Rộng",
+    "taste": "Thiên ngọt",
+    "photoKey": "v02"
+  }
+]

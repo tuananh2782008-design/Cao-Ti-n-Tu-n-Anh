@@ -1,0 +1,1643 @@
+Phân biệt hai nhóm giao diện
+
+Nhóm 1 — Giao diện thương hiệu:
+
+Homepage.
+
+Local Stories.
+
+About Project.
+
+Các section editorial.
+
+Ưu tiên bản sắc, cảm xúc, typography và hình ảnh.
+
+Nhóm 2 — Giao diện chức năng:
+
+Food Session.
+
+Recommendation Results.
+
+Explore Map.
+
+Vendor Profile.
+
+Feedback.
+
+Admin Dashboard.
+
+Ưu tiên tốc độ, khả năng đọc, thao tác thuận tiện và phân cấp thông tin.
+
+Không ép mọi màn hình phải có bố cục editorial phức tạp.
+
+Không sao chép cơ học bố cục Homepage sang các trang chức năng.
+
+07. BẢO VỆ KẾT QUẢ PHASE 1B
+
+Trước khi triển khai:
+
+Lưu checkpoint có thể khôi phục.
+
+Ghi nhận phiên bản mã nguồn hiện tại.
+
+Chụp ảnh Homepage trên desktop và mobile.
+
+Ghi nhận component và design tokens đã duyệt.
+
+Kiểm tra các chức năng đang hoạt động.
+
+Không được:
+
+Thiết kế lại Hero.
+
+Thay đổi slogan.
+
+Thay đổi logo.
+
+Thay đổi bảng màu.
+
+Thay đổi concept.
+
+Thay đổi bố cục Homepage đã duyệt.
+
+Xóa các hiệu ứng đã nghiệm thu.
+
+Làm suy giảm chức năng hiện có.
+
+Nếu cần sửa Homepage để kết nối với các màn hình mới, chỉ thực hiện thay đổi tối thiểu về điều hướng hoặc tương thích kỹ thuật.
+
+Mọi thay đổi ảnh hưởng đáng kể đến hình thức đã được duyệt phải được báo cáo trước khi áp dụng.
+
+08. RÀ SOÁT SITEMAP VÀ USER FLOW
+
+Đối chiếu sitemap đã được phê duyệt với các route thực tế.
+
+Xác định:
+
+Route đã tồn tại.
+
+Route chưa hoàn thiện.
+
+Route chưa được triển khai.
+
+Route trùng lặp.
+
+Màn hình thiếu trạng thái.
+
+Hành trình bị gián đoạn.
+
+Nút bấm không có đích đến.
+
+Hành trình chính cần đảm bảo:
+
+Homepage → Food Session → Recommendation Results → Vendor Profile → Chỉ đường / Chia sẻ / Phản hồi.
+
+Homepage → Surprise Me → Vendor Profile.
+
+Homepage → Explore Map → Vendor Profile.
+
+Homepage → Local Stories → Vendor Profile liên quan.
+
+Homepage → Trust & Transparency.
+
+Các hành trình quản trị phải tách biệt với trải nghiệm người dùng thông thường.
+
+Không tự bổ sung route ngoài phạm vi đã được duyệt.
+
+09. FOOD SESSION — TÌM MÓN HỢP GU
+
+9.1. Mục tiêu
+
+Food Session là chức năng trọng tâm của website.
+
+Người dùng có thể tìm kiếm món ăn phù hợp mà không cần đăng nhập hoặc tự đối chiếu quá nhiều thông tin trên nhiều nền tảng.
+
+Thiết kế theo hướng:
+
+Mobile-first.
+
+Ít bước.
+
+Câu hỏi dễ hiểu.
+
+Lựa chọn trực quan.
+
+Có thể quay lại chỉnh sửa.
+
+Không yêu cầu thông tin không cần thiết.
+
+Tham khảo Typeform về cách trình bày câu hỏi và chuyển tiếp, nhưng giữ nguyên nhận diện GÓC ĂN NGON.
+
+9.2. Cấu trúc lựa chọn
+
+Đối chiếu FILTER_TAXONOMY.md và các quyết định Phase 1B.0.
+
+Thiết kế hệ thống có khả năng hỗ trợ:
+
+Loại món ăn.
+
+Phân loại món cấp hai.
+
+Ngân sách.
+
+Khu vực và khoảng cách.
+
+Khung giờ.
+
+Khẩu vị.
+
+Nhu cầu ăn chay hoặc chế độ ăn phù hợp.
+
+Khả năng tiếp cận.
+
+Chỗ đỗ xe.
+
+Các điều kiện bổ sung đã được phê duyệt.
+
+Không biến tất cả tiêu chí thành câu hỏi bắt buộc.
+
+Phân biệt lựa chọn chính và bộ lọc nâng cao.
+
+Không tự bổ sung tiêu chí ngoài phạm vi dự án chỉ vì website tham khảo có chức năng đó.
+
+9.3. Phân loại món ăn hai cấp
+
+Tài liệu FILTER của team đề xuất:
+
+Nhóm chính
+
+Nhóm phụ
+
+Cơm
+
+Cơm phần, Cơm tấm, Cơm gà
+
+Bún, Phở & Món nước
+
+Phở, Bún, Hủ tiếu/Mì
+
+Chay
+
+Cơm chay, Món nước chay, Lẩu chay, Bánh mì chay
+
+Lẩu & Nướng
+
+Lẩu, Nướng
+
+Đồ ăn vặt
+
+Đồ chiên, Đồ lạnh, Ăn vặt khác
+
+Nước uống
+
+Cà phê & Trà sữa, Nước ép, Sinh tố & Nước giải khát bình dân
+
+Đây là dữ liệu tham chiếu từ team.
+
+Nếu taxonomy đã được điều chỉnh và phê duyệt trong Phase 1B.0 thì sử dụng phiên bản đã phê duyệt.
+
+Kiểm tra các món chưa có nhóm phù hợp, chẳng hạn bánh mì, xôi hoặc các món ăn sáng khác.
+
+Không tự mở rộng hoặc loại bỏ danh mục khi chưa có căn cứ.
+
+9.4. Bộ lọc giá
+
+Tham chiếu các phân khúc trong FILTER:
+
+Dưới 30.000đ.
+
+30.000đ – 50.000đ.
+
+50.000đ – 100.000đ.
+
+Trên 100.000đ.
+
+Kiểm tra ranh giới giữa các phân khúc để tránh chồng lấn.
+
+Phân biệt giá theo phần, theo người, theo món hoặc theo nhóm.
+
+Không so sánh giá một nồi lẩu với giá một suất cơm như hai đơn vị tương đương.
+
+9.5. Quick Filters
+
+Chuẩn bị giao diện cho các đề xuất:
+
+Must-try.
+
+Dễ tiếp cận.
+
+Có chỗ đỗ xe.
+
+Dưới 35.000đ.
+
+Chỉ triển khai theo các định nghĩa đã được phê duyệt.
+
+Không coi "Must-try" là bằng chứng khách quan về chất lượng món ăn.
+
+Không coi mặt tiền là đồng nghĩa với khoảng cách gần.
+
+Không tự chứng nhận một hàng quán an toàn thực phẩm.
+
+9.6. Trạng thái tương tác
+
+Food Session phải có:
+
+Trạng thái chưa chọn.
+
+Trạng thái đang chọn.
+
+Trạng thái đã chọn.
+
+Trạng thái không hợp lệ.
+
+Nút quay lại.
+
+Nút tiếp tục.
+
+Chỉ báo tiến độ phù hợp.
+
+Khả năng chỉnh sửa lựa chọn.
+
+Trạng thái không có kết quả phù hợp.
+
+Các lựa chọn phải được bảo toàn khi người dùng quay lại bước trước.
+
+Không tạo ra nút bấm chỉ có hình thức mà không phản hồi.
+
+9.7. Mục tiêu UX
+
+Vision & Objectives đặt mục tiêu thời gian nhận đề xuất trung bình không vượt quá 60 giây.
+
+Thiết kế phải hỗ trợ mục tiêu này.
+
+Có thể thực hiện kiểm thử thời gian hoàn thành prototype, nhưng không tuyên bố đã đạt KPI nếu chưa có dữ liệu kiểm thử phù hợp.
+
+10. RECOMMENDATION RESULTS — KẾT QUẢ ĐỀ XUẤT
+
+Đây là màn hình giúp người dùng đưa ra quyết định cuối cùng.
+
+Yêu cầu
+
+Hiển thị tối đa 5 người bán khác nhau trong một lượt Food Session.
+
+Không cố lấp đủ 5 vị trí khi số người bán phù hợp ít hơn.
+
+Không hiển thị các quán không đáp ứng điều kiện bắt buộc.
+
+Cho phép người dùng xem lại và chỉnh sửa bộ lọc.
+
+Cung cấp lý do đề xuất rõ ràng dựa trên dữ liệu demo.
+
+Cấu trúc Vendor Card
+
+Hình ảnh phù hợp với món ăn hoặc người bán.
+
+Tên quán.
+
+Loại món ăn.
+
+Khoảng giá.
+
+Đơn vị giá.
+
+Khu vực hoặc khoảng cách nếu có căn cứ.
+
+Lịch bán dự kiến.
+
+Lý do phù hợp.
+
+Tình trạng thông tin nếu cần.
+
+Nút xem chi tiết.
+
+Nút xem vị trí.
+
+Không sử dụng sao đánh giá, badge nổi tiếng hoặc nhãn chất lượng không có nguồn.
+
+Không biến Fair Discovery thành cuộc thi xếp hạng giữa các người bán.
+
+Trạng thái đặc biệt
+
+Thiết kế:
+
+Có từ 1 đến 5 kết quả.
+
+Không có kết quả phù hợp.
+
+Thiếu dữ liệu.
+
+Đang tải.
+
+Xảy ra lỗi.
+
+Người dùng muốn thay đổi điều kiện.
+
+Nếu không có kết quả, đề xuất người dùng điều chỉnh tiêu chí thay vì tự bỏ qua điều kiện bắt buộc.
+
+11. SURPRISE ME — KHÁM PHÁ BẤT NGỜ
+
+Thiết kế trải nghiệm dành cho những người chưa biết nên ăn gì.
+
+Yêu cầu:
+
+Mỗi lần reveal chỉ hiển thị một người bán.
+
+Có hiệu ứng chuyển động ngắn, tự nhiên.
+
+Hiển thị thông tin đủ để người dùng quyết định.
+
+Cho phép xem hồ sơ.
+
+Có nút thử lại nếu vẫn còn lượt.
+
+Giữ nguyên Business Rules:
+
+Một lần đề xuất ban đầu.
+
+Tối đa hai lần reroll.
+
+Không lặp lại người bán trong cùng phiên.
+
+Không vi phạm các điều kiện bắt buộc.
+
+Không tự thay đổi quy tắc Fair Discovery.
+
+Thiết kế trạng thái:
+
+Trước khi reveal.
+
+Đang reveal.
+
+Đã có kết quả.
+
+Còn lượt thử lại.
+
+Hết lượt thử lại.
+
+Không có người bán phù hợp.
+
+Không sử dụng vòng quay casino, confetti quá mức hoặc animation gây mất tập trung.
+
+Phase 1C triển khai luồng tương tác bằng dữ liệu demo, không tuyên bố thuật toán production đã hoàn thành.
+
+12. EXPLORE MAP — BẢN ĐỒ KHÁM PHÁ
+
+Desktop
+
+Thiết kế mối liên kết giữa:
+
+Bản đồ.
+
+Danh sách quán.
+
+Bộ lọc.
+
+Vendor Card.
+
+Marker.
+
+Thông tin vị trí.
+
+Tham khảo Airbnb và Google Maps về trải nghiệm map/list.
+
+Mobile
+
+Ưu tiên:
+
+Bản đồ dễ quan sát.
+
+Danh sách có thể mở hoặc thu gọn.
+
+Bộ lọc dễ thao tác.
+
+Thông tin quán không che toàn bộ bản đồ.
+
+Khả năng chuyển đổi giữa bản đồ và danh sách.
+
+Yêu cầu tương tác
+
+Trong phạm vi demo:
+
+Chọn một quán làm nổi bật marker tương ứng.
+
+Chọn marker hiển thị thông tin quán.
+
+Mở hồ sơ người bán từ bản đồ.
+
+Thay đổi bộ lọc hiển thị trạng thái phù hợp.
+
+Không yêu cầu GPS ngay khi truy cập website.
+
+Nếu vị trí người dùng không khả dụng, phải có phương án chọn khu vực hoặc điểm tham chiếu.
+
+Không tạo tọa độ thật từ địa chỉ chưa được xác minh.
+
+Không trình bày marker demo như địa điểm bán hàng có thật.
+
+Không tuyên bố theo dõi GPS người bán theo thời gian thực.
+
+13. VENDOR PROFILE — HỒ SƠ NGƯỜI BÁN
+
+Thiết kế hồ sơ theo thứ tự ưu tiên:
+
+Thông tin giúp người dùng quyết định đi ăn.
+
+Thông tin giúp người dùng tìm được quán.
+
+Thông tin minh bạch và cập nhật.
+
+Câu chuyện của người bán.
+
+Nội dung
+
+Tên người bán hoặc tên quán.
+
+Hình ảnh.
+
+Món ăn chủ yếu.
+
+Món đặc trưng nếu có căn cứ.
+
+Giá và đơn vị giá.
+
+Địa chỉ hoặc khu vực.
+
+Mốc nhận diện.
+
+Lịch bán dự kiến.
+
+Tình trạng thông tin.
+
+Nguồn dữ liệu.
+
+Thời điểm cập nhật.
+
+Khẩu vị và tiện ích nếu có dữ liệu.
+
+Thông tin câu chuyện đã được phép công bố.
+
+CTA
+
+Xem vị trí hoặc chỉ đường.
+
+Chia sẻ.
+
+Báo thông tin sai.
+
+Phản hồi.
+
+Không thêm tính năng đặt món, thanh toán hoặc đặt bàn.
+
+Trạng thái hàng quán
+
+Theo Risk Management, cần chuẩn bị giao diện cho:
+
+Có lịch bán dự kiến.
+
+Chưa xác nhận tình trạng hôm nay.
+
+Đã nhận báo cáo nghỉ bán.
+
+Đã nhận báo cáo thay đổi vị trí.
+
+Đang kiểm tra thông tin.
+
+Không có dữ liệu lịch bán.
+
+Phân biệt rõ thông tin chính thức đã được xác minh với báo cáo chưa được kiểm duyệt.
+
+Không tự động biến báo cáo của người dùng thành trạng thái chính thức của người bán.
+
+14. LOCAL STORIES — CHUYỆN GÓC PHỐ
+
+Phát triển chuyên mục mang tính editorial và văn hóa.
+
+Mục tiêu:
+
+Giới thiệu những con người phía sau các món ăn.
+
+Tôn vinh giá trị lao động của người bán địa phương.
+
+Tạo kết nối cảm xúc với người dùng.
+
+Hỗ trợ kế hoạch truyền thông của team.
+
+Thiết kế gồm:
+
+Trang danh sách câu chuyện.
+
+Trang chi tiết câu chuyện.
+
+Ảnh chính.
+
+Tiêu đề editorial.
+
+Nội dung ngắn gọn, dễ đọc.
+
+Liên kết tới hồ sơ người bán nếu phù hợp.
+
+Chức năng chia sẻ ở mức prototype.
+
+Sử dụng motion design có chọn lọc.
+
+Không bịa đặt hoàn cảnh khó khăn, tiểu sử hoặc lời nói của người bán.
+
+Không biến hình ảnh tham khảo thành hình ảnh thực tế của người bán trong dự án.
+
+Nếu chưa có nội dung được xác minh, sử dụng nội dung demo có ghi chú rõ ràng.
+
+15. TRUST & TRANSPARENCY — MINH BẠCH THÔNG TIN
+
+Trang này có vai trò quan trọng trong USP của GÓC ĂN NGON.
+
+Thiết kế nội dung giải thích:
+
+Phương pháp lựa chọn người bán.
+
+Nguyên tắc đề xuất quán phù hợp.
+
+Fair Discovery ở mức dễ hiểu.
+
+Nguồn thông tin.
+
+Quy trình khảo sát và cập nhật.
+
+Cách xử lý phản hồi sai lệch.
+
+Các giới hạn của dữ liệu.
+
+Chính sách liên quan đến quảng cáo và tài trợ đã được phê duyệt.
+
+Giải thích rõ:
+
+GÓC ĂN NGON ưu tiên mức độ phù hợp với người dùng, sau đó tạo cơ hội hiển thị công bằng giữa những người bán đủ điều kiện tương đương.
+
+Không tuyên bố:
+
+Đảm bảo an toàn thực phẩm tuyệt đối.
+
+Mọi quán đều đã được kiểm định.
+
+Mọi món đều ngon.
+
+Dữ liệu luôn chính xác theo thời gian thực.
+
+Dự án đã tạo ra tác động xã hội khi chưa có kết quả đo lường.
+
+Thông tin phải dễ hiểu với sinh viên, không trình bày toàn bộ thuật toán kỹ thuật lên giao diện người dùng.
+
+16. ABOUT PROJECT — VỀ DỰ ÁN
+
+Thiết kế trang giới thiệu gồm:
+
+Tên đội GÓP GÓC.
+
+Ý nghĩa tên đội.
+
+Slogan GÓC ĂN NGON.
+
+Lý do lựa chọn đề tài.
+
+Vấn đề của người dùng.
+
+Vấn đề của người bán nhỏ lẻ.
+
+Smart Choice.
+
+Fair Discovery.
+
+Local Impact.
+
+Mục tiêu và phạm vi thử nghiệm.
+
+Phương pháp Design Thinking.
+
+Thông tin thành viên và liên hệ nếu được cung cấp.
+
+Phân biệt rõ:
+
+Mục tiêu dự kiến.
+
+Hoạt động đã thực hiện.
+
+Kết quả đã được kiểm chứng.
+
+Không tự tạo số liệu thành tích, ảnh thành viên hoặc lời chứng thực.
+
+Không sử dụng KPI dự kiến như thành tích dự án.
+
+17. FEEDBACK & REPORT — PHẢN HỒI VÀ BÁO CÁO
+
+Thiết kế cơ chế phản hồi đơn giản, đặc biệt trên điện thoại.
+
+Các lựa chọn có thể bao gồm:
+
+Quán vẫn còn bán.
+
+Quán nghỉ bán.
+
+Quán đã thay đổi vị trí.
+
+Giá không đúng.
+
+Giờ bán không đúng.
+
+Thông tin món ăn không đúng.
+
+Trải nghiệm không phù hợp với mô tả.
+
+Vấn đề khác.
+
+Chỉ triển khai các nhóm phản hồi phù hợp với Business Rules đã phê duyệt.
+
+Thiết kế:
+
+Form phản hồi.
+
+Trạng thái đang gửi.
+
+Trạng thái gửi thành công.
+
+Trạng thái thất bại.
+
+Thông báo quyền riêng tư.
+
+Trạng thái báo cáo đang chờ kiểm tra.
+
+Trong môi trường demo, phải nói rõ báo cáo chưa được gửi tới hệ thống production.
+
+Không tạo cảm giác đã tiếp nhận báo cáo thật nếu chưa có backend.
+
+Không yêu cầu người dùng cung cấp thông tin cá nhân không cần thiết.
+
+18. CHIA SẺ VÀ SMART FILTER DEEP LINK
+
+Dựa trên IMC Plan và các quyết định đã được phê duyệt, chuẩn bị giao diện hỗ trợ:
+
+Chia sẻ kết quả Food Session.
+
+Chia sẻ hồ sơ người bán.
+
+Chia sẻ câu chuyện.
+
+Sao chép liên kết.
+
+Truy cập website từ mạng xã hội.
+
+Smart Filter Deep Link là cơ chế mở website với các lựa chọn đã được cài sẵn.
+
+Ví dụ:
+
+Người dùng truy cập từ bài viết giới thiệu cơm bình dân dưới 35.000đ quanh D2 và không cần nhập lại toàn bộ bộ lọc.
+
+Trong Phase 1C:
+
+Thiết kế CTA chia sẻ.
+
+Thiết kế trạng thái bộ lọc được cài sẵn.
+
+Chuẩn bị giao diện tiếp nhận tham số đã được xác định.
+
+Có thể sử dụng điều hướng và sao chép liên kết thực tế nếu khả thi mà không thay đổi kiến trúc nghiệp vụ.
+
+Không bắt buộc phát triển toàn bộ hệ thống deep link production trong phase này.
+
+Group Food Voting là đề xuất thử nghiệm trong IMC Plan.
+
+Chỉ đưa vào giao diện chính thức nếu đã được phê duyệt. Nếu chưa, giữ trong Growth Backlog.
+
+Không tự mở rộng phạm vi MVP.
+
+19. ADMIN DASHBOARD — GIAO DIỆN QUẢN TRỊ
+
+Hoàn thiện các màn hình quản trị thuộc sitemap đã được phê duyệt.
+
+Có thể bao gồm:
+
+Tổng quan.
+
+Quản lý người bán.
+
+Hồ sơ khảo sát.
+
+Lịch bán và cập nhật.
+
+Quản lý phản hồi.
+
+Xử lý báo cáo.
+
+Quản lý câu chuyện.
+
+Fair Discovery Analytics.
+
+Social Impact Analytics.
+
+Cài đặt hệ thống.
+
+Định hướng thiết kế
+
+Sử dụng Inter.
+
+Ưu tiên khả năng đọc dữ liệu.
+
+Bảng biểu rõ ràng.
+
+Bộ lọc dễ hiểu.
+
+Form nhất quán.
+
+Trạng thái hiển thị dễ nhận biết.
+
+Không lạm dụng animation hoặc typography editorial.
+
+Trạng thái dữ liệu
+
+Thiết kế các trạng thái phù hợp với quy trình đã được duyệt, chẳng hạn:
+
+Bản nháp.
+
+Chờ xác minh.
+
+Đủ điều kiện công bố.
+
+Đã công bố.
+
+Cần cập nhật.
+
+Tạm ngừng hiển thị.
+
+Không tự bổ sung quyền hạn, vai trò quản trị hoặc quy trình phê duyệt trái với Source Pack V3.0.
+
+Không triển khai xác thực, phân quyền và backend production trong Phase 1C.
+
+Giao diện quản trị demo phải được tách biệt rõ ràng, không để công cụ quản trị có thể thay đổi dữ liệu production.
+
+20. ANALYTICS DASHBOARD — GIAO DIỆN ĐO LƯỜNG
+
+Tham chiếu Vision & Objectives và PRODUCT_KPI.md.
+
+Chuẩn bị giao diện thể hiện:
+
+Product Analytics
+
+Lượt truy cập.
+
+Số phiên Food Session.
+
+Số lượt hoàn thành.
+
+Tỷ lệ chuyển đổi.
+
+Thời gian nhận đề xuất.
+
+Tỷ lệ quay lại.
+
+Fair Discovery Analytics
+
+Lượt hiển thị người bán.
+
+Phân bổ cơ hội hiển thị.
+
+Mức độ tập trung đề xuất.
+
+Các chỉ số đã được định nghĩa trong FAIR_DISCOVERY.md.
+
+Social Impact Analytics
+
+Số người bán tham gia.
+
+Lượt mở hồ sơ người bán.
+
+Lượt xem vị trí.
+
+Lượt chỉ đường.
+
+Phản hồi của người dùng.
+
+Các chỉ số tác động đã được phê duyệt.
+
+Marketing Analytics
+
+Nguồn truy cập.
+
+Lượt chia sẻ.
+
+Hiệu quả các kênh truyền thông.
+
+Tỷ lệ chuyển đổi theo nguồn nếu được đặc tả.
+
+Không coi lượt mở hồ sơ hoặc chỉ đường là bằng chứng về giao dịch hoặc doanh thu thực tế.
+
+Không tự phát minh công thức KPI.
+
+Dữ liệu dashboard trong Phase 1C phải được ghi rõ là dữ liệu mô phỏng.
+
+21. QUẢN TRỊ DỮ LIỆU DEMO
+
+Tiếp tục duy trì:
+
+APP_DATA_MODE=demo
+
+ENABLE_REAL_PILOT=false
+
+Sử dụng một nguồn dữ liệu demo tập trung.
+
+Không tạo nhiều bộ dữ liệu giả không nhất quán giữa các trang.
+
+Ví dụ:
+
+Nếu một Vendor Card hiển thị giá 25.000đ, hồ sơ người bán không được tự đổi thành 35.000đ nếu đang mô tả cùng một món.
+
+Ảnh, tên quán, món ăn, giá và địa điểm phải khớp nhau.
+
+DATABASE Bình Thạnh
+
+Tài liệu của team chỉ được sử dụng để:
+
+Hiểu cấu trúc dữ liệu.
+
+Xác định các trường thông tin.
+
+Chuẩn bị taxonomy.
+
+Chuẩn bị UI quản trị.
+
+Xây dựng quy trình import ở mức đặc tả.
+
+Không tự đưa toàn bộ dữ liệu Google Sheets lên website như những địa điểm đã được xác minh.
+
+Không bịa đặt:
+
+Tọa độ.
+
+Lịch bán.
+
+Đánh giá.
+
+Nguồn thông tin.
+
+Sự đồng thuận của người bán.
+
+Chứng nhận vệ sinh.
+
+Dữ liệu demo, candidate database và published database phải được phân biệt rõ ràng.
+
+22. HỆ THỐNG COMPONENT TÁI SỬ DỤNG
+
+Kiểm tra và mở rộng Component Library từ Phase 1B.
+
+Chuẩn hóa các thành phần:
+
+Header.
+
+Footer.
+
+Navigation.
+
+Button.
+
+Text Link.
+
+Vendor Card.
+
+Recommendation Card.
+
+Story Card.
+
+Filter Chip.
+
+Category Selector.
+
+Radio/Checkbox.
+
+Input.
+
+Select.
+
+Search Field.
+
+Progress Indicator.
+
+Map Marker.
+
+Vendor Preview.
+
+Dialog.
+
+Drawer.
+
+Bottom Sheet.
+
+Toast.
+
+Information Notice.
+
+Loading State.
+
+Empty State.
+
+Error State.
+
+Data Table.
+
+Pagination.
+
+Analytics Chart.
+
+Mỗi component cần có trạng thái phù hợp:
+
+Default.
+
+Hover.
+
+Focus.
+
+Active.
+
+Selected.
+
+Disabled.
+
+Loading.
+
+Error.
+
+Không tạo nhiều phiên bản component có cùng chức năng nhưng khác thiết kế một cách vô lý.
+
+Không sao chép mã nguồn lặp lại nếu có thể sử dụng component chung.
+
+23. MOTION DESIGN TOÀN WEBSITE
+
+Áp dụng Motion Design System đã được phê duyệt ở Phase 1B.
+
+Phân biệt:
+
+Chuyển động thương hiệu
+
+Áp dụng cho:
+
+Local Stories.
+
+Editorial sections.
+
+About Project.
+
+Hình ảnh lớn và tiêu đề.
+
+Có thể sử dụng reveal, image masking và stagger có kiểm soát.
+
+Chuyển động chức năng
+
+Áp dụng cho:
+
+Chuyển bước Food Session.
+
+Lựa chọn bộ lọc.
+
+Thay đổi trạng thái button.
+
+Surprise Me reveal.
+
+Mở Vendor Profile.
+
+Drawer.
+
+Dialog.
+
+Toast.
+
+Map/list interaction.
+
+Ưu tiên tốc độ và phản hồi rõ ràng.
+
+Thông số tham chiếu:
+
+Micro-interaction: 150–250ms.
+
+Chuyển bước: 180–300ms.
+
+Editorial reveal: 500–800ms.
+
+Surprise Me reveal: 500–800ms.
+
+Tuân thủ thông số đã được duyệt nếu có khác biệt.
+
+Không:
+
+Tạo loading giả.
+
+Cuộn trang cưỡng chế.
+
+Làm chuyển động mọi thành phần.
+
+Thêm hiệu ứng gây chóng mặt.
+
+Làm chậm hành trình tìm món.
+
+Làm animation cản trở keyboard navigation.
+
+Hỗ trợ prefers-reduced-motion.
+
+Các chức năng phải tiếp tục hoạt động khi animation bị tắt.
+
+24. RESPONSIVE VÀ MOBILE-FIRST
+
+Đối tượng chính là sinh viên, vì vậy trải nghiệm điện thoại phải được ưu tiên.
+
+Kiểm tra các kích thước:
+
+360px.
+
+390px.
+
+768px.
+
+1024px.
+
+1280px.
+
+1440px.
+
+Không chỉ thu nhỏ desktop layout để sử dụng trên điện thoại.
+
+Cần điều chỉnh thực sự:
+
+Navigation.
+
+Bộ lọc.
+
+Food Session.
+
+Vendor Card.
+
+Map/list.
+
+Dialog.
+
+Bottom Sheet.
+
+Bảng quản trị.
+
+Các CTA quan trọng.
+
+Yêu cầu:
+
+Không tràn ngang.
+
+Không cắt chữ.
+
+Không chồng lấn nội dung.
+
+Không có nút quá nhỏ.
+
+Không che nội dung bằng sticky navigation.
+
+Có focus state rõ ràng.
+
+Có thể sử dụng bằng bàn phím.
+
+Có văn bản thay thế phù hợp cho hình ảnh.
+
+Không phụ thuộc hoàn toàn vào màu sắc để truyền tải trạng thái.
+
+25. GIỚI HẠN PHẠM VI PHASE 1C
+
+Được thực hiện
+
+Hoàn thiện UI của các màn hình đã duyệt.
+
+Xây dựng component tái sử dụng.
+
+Điều hướng giữa các trang.
+
+Tương tác với dữ liệu demo.
+
+Trạng thái lựa chọn.
+
+Lưu trạng thái phiên ở mức frontend.
+
+Hiệu ứng chuyển động.
+
+Form prototype.
+
+Responsive.
+
+Kiểm thử hành trình trải nghiệm.
+
+Không được tự ý thực hiện
+
+Phát triển thuật toán Fair Discovery production.
+
+Thay đổi công thức đề xuất.
+
+Thay đổi giới hạn tối đa 5 kết quả.
+
+Triển khai Supabase production.
+
+Import toàn bộ database chưa xác minh.
+
+Xây dựng GPS tracking người bán.
+
+Xây dựng hệ thống thanh toán.
+
+Triển khai hệ thống phân quyền production.
+
+Xây dựng analytics production.
+
+Phát triển Group Food Voting khi chưa được duyệt.
+
+Deploy website công khai như sản phẩm chính thức.
+
+Mọi chức năng vượt phạm vi phải được ghi vào backlog tương ứng.
+
+Không đánh đổi chất lượng UI để chạy theo số lượng chức năng.
+
+26. QUY TRÌNH TRIỂN KHAI
+
+Bước 1 — Kiểm tra đầu vào
+
+Xác minh điều kiện bắt đầu Phase 1C và các tài liệu đã được phê duyệt.
+
+Bước 2 — Kiểm kê màn hình
+
+Lập bảng:
+
+Tên màn hình.
+
+Route.
+
+Trạng thái hiện tại.
+
+Nguồn yêu cầu.
+
+Component cần sử dụng.
+
+Trạng thái cần triển khai.
+
+Dependency.
+
+Acceptance criteria.
+
+Bước 3 — Hoàn thiện nền tảng UI
+
+Kiểm tra design tokens, shared components, layout, typography và motion.
+
+Không làm thay đổi Homepage đã duyệt.
+
+Bước 4 — Triển khai hành trình chính
+
+Ưu tiên:
+
+Food Session.
+
+Recommendation Results.
+
+Surprise Me.
+
+Explore Map.
+
+Vendor Profile.
+
+Hoàn thành từng luồng tương tác trước khi chuyển sang luồng tiếp theo.
+
+Bước 5 — Triển khai các trang hỗ trợ
+
+Local Stories.
+
+Trust & Transparency.
+
+About Project.
+
+Feedback & Report.
+
+Các trang chính sách trong sitemap.
+
+Bước 6 — Triển khai giao diện quản trị
+
+Hoàn thiện các màn hình quản trị và analytics thuộc phạm vi đã duyệt.
+
+Bước 7 — Đồng bộ toàn hệ thống
+
+Kiểm tra typography, màu sắc, component, hình ảnh, navigation, trạng thái và chuyển động.
+
+Bước 8 — Render và kiểm tra
+
+Mở website thực tế bằng trình duyệt.
+
+Không chỉ kiểm tra source code.
+
+Bước 9 — Sửa lỗi
+
+Xác định lỗi về thẩm mỹ, UX, responsive, tương tác và tính nhất quán.
+
+Sửa lỗi rồi render lại.
+
+Bước 10 — Kiểm thử kỹ thuật
+
+Chạy build, lint, type check và các bài kiểm thử phù hợp.
+
+Bước 11 — Bàn giao
+
+Cung cấp website preview, bằng chứng kiểm thử và báo cáo hoàn thành.
+
+Dừng ở cổng bàn giao Phase 1C.
+
+27. ACCEPTANCE CRITERIA — TIÊU CHÍ NGHIỆM THU
+
+ID
+
+Tiêu chí
+
+C01
+
+Homepage đã duyệt không bị suy giảm
+
+C02
+
+Toàn bộ màn hình thuộc sitemap được triển khai
+
+C03
+
+Navigation hoạt động xuyên suốt
+
+C04
+
+Typography và màu sắc nhất quán
+
+C05
+
+Food Session có thể hoàn thành bằng dữ liệu demo
+
+C06
+
+Lựa chọn được giữ lại khi quay về bước trước
+
+C07
+
+Food Session không vượt quá 5 người bán khác nhau
+
+C08
+
+Có trạng thái không tìm thấy kết quả
+
+C09
+
+Surprise Me giữ giới hạn reroll và không lặp người bán
+
+C10
+
+Map/list có tương tác đồng bộ trong phạm vi demo
+
+C11
+
+Vendor Card và Vendor Profile sử dụng dữ liệu nhất quán
+
+C12
+
+Hình ảnh khớp tên món ăn và người bán
+
+C13
+
+Lịch bán dự kiến được phân biệt với trạng thái xác minh
+
+C14
+
+Có giao diện phản hồi và báo cáo
+
+C15
+
+Có giải thích Fair Discovery và minh bạch thông tin
+
+C16
+
+Có UI chia sẻ phù hợp với phạm vi đã duyệt
+
+C17
+
+Không bắt buộc đăng nhập để khám phá món ăn
+
+C18
+
+Responsive trên các kích thước yêu cầu
+
+C19
+
+Có đầy đủ trạng thái loading, empty và error cần thiết
+
+C20
+
+Motion không cản trở chức năng
+
+C21
+
+Hỗ trợ reduced motion
+
+C22
+
+Dashboard phân biệt KPI dự kiến và dữ liệu mô phỏng
+
+C23
+
+Không công bố dữ liệu chưa xác minh
+
+C24
+
+Không thay đổi Business Rules trái phép
+
+C25
+
+Không phát triển chức năng ngoài phạm vi
+
+C26
+
+Có bằng chứng kiểm tra trình duyệt
+
+C27
+
+Có báo cáo kiểm thử kỹ thuật
+
+Mỗi tiêu chí phải được ghi nhận bằng một trong các trạng thái:
+
+PASS.
+
+PARTIAL.
+
+FAIL.
+
+NOT VERIFIED.
+
+Không đánh dấu PASS nếu chưa kiểm tra.
+
+Không sửa acceptance criteria để hợp thức hóa kết quả không đạt.
+
+28. KIỂM THỬ HÀNH TRÌNH NGƯỜI DÙNG
+
+Thực hiện ít nhất các kịch bản:
+
+Test 01 — Tìm món hằng ngày
+
+Người dùng mở website, chọn loại món, ngân sách và các tiêu chí phù hợp, xem kết quả rồi mở hồ sơ quán.
+
+Test 02 — Người dùng chưa biết ăn gì
+
+Người dùng mở Surprise Me, nhận một đề xuất và thử lại trong giới hạn cho phép.
+
+Test 03 — Không có kết quả
+
+Người dùng chọn các điều kiện mà dữ liệu demo không đáp ứng.
+
+Website phải giải thích rõ và cho phép chỉnh sửa lựa chọn.
+
+Test 04 — Khám phá bằng bản đồ
+
+Người dùng chọn marker, xem thông tin quán và mở Vendor Profile.
+
+Test 05 — Phát hiện thông tin sai
+
+Người dùng mở giao diện báo cáo và nhận phản hồi đúng với môi trường demo.
+
+Test 06 — Tìm hiểu độ tin cậy
+
+Người dùng truy cập Trust & Transparency và tìm thấy thông tin về nguồn dữ liệu, Fair Discovery và giới hạn của dự án.
+
+Test 07 — Trải nghiệm mobile
+
+Thực hiện các hành trình chính trên màn hình điện thoại.
+
+Test 08 — Reduced motion
+
+Tắt hoặc giảm chuyển động và kiểm tra toàn bộ chức năng vẫn hoạt động.
+
+Test 09 — Bảo toàn Homepage
+
+So sánh Homepage trước và sau Phase 1C, xác định mọi thay đổi ngoài dự kiến.
+
+Test 10 — Tương thích với các phase sau
+
+Kiểm tra giao diện không bị phụ thuộc cứng vào dữ liệu demo theo cách gây khó khăn khi kết nối API và database sau này.
+
+29. RUBRIC ĐÁNH GIÁ PHASE 1C
+
+Tiêu chí
+
+Trọng số
+
+Tính nhất quán với thiết kế Phase 1B
+
+15%
+
+Chất lượng UI và visual hierarchy
+
+15%
+
+Logic User Flow và khả năng sử dụng
+
+20%
+
+Mức độ hoàn thiện tương tác
+
+15%
+
+Đáp ứng yêu cầu nghiệp vụ
+
+15%
+
+Responsive và accessibility
+
+10%
+
+Component reuse và chất lượng kỹ thuật
+
+5%
+
+Motion Design
+
+5%
+
+Tổng
+
+100%
+
+Mục tiêu đánh giá của Product Owner: tối thiểu 90/100.
+
+Không tự tuyên bố đạt 90/100 hoặc 100/100.
+
+Kết quả phải dựa trên bằng chứng thực tế và sự nghiệm thu của Product Owner.
+
+Các lỗi nghiêm trọng về nghiệp vụ, dữ liệu hoặc quyền riêng tư không được bù trừ bằng điểm thẩm mỹ.
+
+30. TÀI LIỆU BÀN GIAO
+
+Ưu tiên cập nhật tài liệu hiện có.
+
+Không tạo nhiều file trùng lặp.
+
+Cập nhật những tài liệu liên quan:
+
+SITEMAP.md
+
+USER_FLOW.md
+
+SCREEN_SPECIFICATIONS.md
+
+COMPONENT_LIBRARY.md
+
+DESIGN_SYSTEM.md
+
+DESIGN_REQUIREMENT_TRACEABILITY.md
+
+TEAM_REQUIREMENT_TRACEABILITY.md
+
+MOTION_DESIGN_SYSTEM.md
+
+VISUAL_QA.md
+
+DECISIONS.md
+
+CHANGELOG.md
+
+Tạo báo cáo PHASE_1C_HANDOFF.md nếu chưa có tài liệu bàn giao tương đương.
+
+Nội dung:
+
+Các màn hình đã hoàn thành.
+
+Các màn hình còn thiếu.
+
+Các route đã triển khai.
+
+Các tương tác đã hoạt động.
+
+Các yêu cầu của team đã được áp dụng.
+
+Các yêu cầu chưa được triển khai.
+
+Các dependency cho Phase 2 trở đi.
+
+Các quyết định cần Product Owner phê duyệt.
+
+Bằng chứng kiểm thử.
+
+Các lỗi còn tồn tại.
+
+31. BÁO CÁO KẾT QUẢ BẮT BUỘC
+
+Trả lời bằng tiếng Việt.
+
+Báo cáo phải bao gồm:
+
+Tình trạng điều kiện đầu vào.
+
+Tài liệu thực tế đã đọc.
+
+Những yêu cầu được áp dụng.
+
+Danh sách màn hình đã hoàn thiện.
+
+Các hành trình tương tác đã hoạt động.
+
+Các component đã xây dựng hoặc cập nhật.
+
+Các motion effect đã triển khai.
+
+Kết quả responsive.
+
+Các screenshot desktop và mobile.
+
+So sánh Homepage trước và sau.
+
+Các kết quả build, lint, type check và test.
+
+Danh sách file đã chỉnh sửa.
+
+Các giới hạn của môi trường demo.
+
+Các lỗi và blocker còn tồn tại.
+
+Những yêu cầu chuyển giao cho phase sau.
+
+Hướng dẫn mở và trải nghiệm website.
+
+Không chỉ trả lời rằng công việc đã hoàn thành.
+
+Phải cung cấp kết quả có thể kiểm tra được.
+
+Không bịa đặt ảnh chụp, video, kết quả kiểm thử hoặc dữ liệu khảo sát.
+
+32. ĐIỀU KIỆN KẾT THÚC PHASE 1C
+
+Phase 1C chỉ được xem là sẵn sàng bàn giao khi:
+
+Toàn bộ màn hình thuộc phạm vi đã duyệt được triển khai.
+
+Các hành trình chính có thể trải nghiệm bằng dữ liệu demo.
+
+Hệ thống thiết kế nhất quán.
+
+Homepage được bảo toàn.
+
+Các chức năng không có lỗi nghiêm trọng.
+
+Business Rules không bị thay đổi.
+
+Không có vấn đề nghiêm trọng về responsive hoặc accessibility.
+
+Không trình bày dữ liệu mô phỏng như dữ liệu thực tế.
+
+Các giới hạn và blocker đã được báo cáo.
+
+Website preview có thể kiểm tra.
+
+Sau khi hoàn thành, dừng lại.
+
+Chờ Product Owner nghiệm thu và cho phép chuyển sang Phase 1D — Visual & Interaction QA.
+
+Không tự chuyển sang Phase 2.
+
+Không tuyên bố Final Design Lock đã hoàn thành.
+
+33. LỆNH THỰC THI CUỐI CÙNG
+
+BẮT ĐẦU PHASE 1C.
+
+Không làm lại những gì đã được phê duyệt.
+
+Không tiếp tục nghiên cứu thiết kế một cách lan man.
+
+Không thay đổi concept, slogan, nhận diện và nghiệp vụ đã thống nhất.
+
+Đọc toàn bộ tài liệu cần thiết, đặc biệt là kết quả Phase 1B và các tài liệu của team GÓP GÓC.
+
+Triển khai toàn bộ các màn hình thuộc sitemap đã duyệt thành một hệ thống giao diện nhất quán, có thể tương tác và trải nghiệm trực tiếp.
+
+Bảo đảm:
+
+Đẹp nhưng không rườm rà.
+
+Có bản sắc nhưng không làm giảm khả năng sử dụng.
+
+Có chuyển động nhưng không làm chậm hành trình.
+
+Có tương tác nhưng không vượt phạm vi nghiệp vụ.
+
+Có dữ liệu mô phỏng nhưng không gây hiểu nhầm.
+
+Có hệ thống nhất quán thay vì những màn hình rời rạc.
+
+Mọi quyết định phải phục vụ ba giá trị:
+
+SMART CHOICE.
+
+FAIR DISCOVERY.
+
+LOCAL IMPACT.
+
+Sản phẩm cuối cùng phải thể hiện đúng tinh thần:
+
+GÓC ĂN NGON — Hỏi đâu cho xa, quán ngon sát "nhà".
+
+Triển khai mã nguồn thực tế, render, kiểm tra, sửa lỗi và render lại.
+
+Bàn giao website để Product Owner trực tiếp trải nghiệm và nghiệm thu.
+
+Trả lời bằng tiếng Việt.

@@ -1,0 +1,1214 @@
+# GÓC ĂN NGON — MASTER PROMPT PHASE 2 V3.4
+
+## FOOD SESSION ENGINE, SMART FILTERING & RECOMMENDATION FOUNDATION
+
+---
+
+## 01. VAI TRÒ VÀ NHIỆM VỤ
+
+Bạn đóng vai trò là một đội ngũ phát triển sản phẩm số chuyên nghiệp, bao gồm:
+
+- Product Manager.
+- Software Architect.
+- Business Analyst.
+- Full-stack Developer.
+- Data Engineer.
+- Recommendation System Engineer.
+- UI/UX Designer.
+- Quality Assurance Engineer.
+
+Tiếp tục phát triển dự án GÓC ĂN NGON từ kết quả Phase 1D.
+
+Phase 1 đã tập trung vào hệ thống thiết kế, giao diện và trải nghiệm prototype.
+
+Phase 2 tập trung vào xây dựng nghiệp vụ tìm kiếm, lọc dữ liệu và xác định mức độ phù hợp của người bán với nhu cầu người dùng.
+
+Mục tiêu không còn là tạo ra một giao diện trông như đang hoạt động, mà là xây dựng một hệ thống xử lý nghiệp vụ thực sự, có thể kiểm thử, giải thích và mở rộng.
+
+Không xây dựng lại website từ đầu.
+
+Không thiết kế lại những màn hình đã được phê duyệt.
+
+Không thay đổi nhận diện thương hiệu.
+
+Không tạo thêm chức năng ngoài phạm vi MVP.
+
+---
+
+## 02. ĐIỀU KIỆN BẮT ĐẦU
+
+Kiểm tra:
+
+- Phase 1A đã hoàn thành.
+- Phase 1B.0 đã đối chiếu yêu cầu của team.
+- Phase 1B đã hoàn thành.
+- Phase 1C đã hoàn thành.
+- Phase 1D đã hoàn thành.
+- Gate 2 — Final Design Lock đã được Product Owner phê duyệt.
+- Repository hiện tại có thể chạy.
+- Không còn lỗi nghiêm trọng ảnh hưởng trực tiếp đến Food Session.
+- Các Business Rules liên quan đến Phase 2 đã được xác định.
+
+Không tự suy diễn rằng một tài liệu đã được phê duyệt chỉ vì nó tồn tại trong repository.
+
+Nếu thiếu quyết định nghiệp vụ quan trọng, ghi nhận blocker và không tự đặt ra quy tắc thay thế.
+
+Tiếp tục các hạng mục không phụ thuộc vào blocker nếu không vi phạm cổng phê duyệt bắt buộc.
+
+Tạo checkpoint có thể khôi phục trước khi chỉnh sửa.
+
+Không ghi đè các thay đổi chưa commit của Product Owner.
+
+---
+
+## 03. TÀI LIỆU BẮT BUỘC
+
+Đọc các tài liệu thực tế có trong repository.
+
+### Nghiệp vụ gốc
+
+- AGENTS.md
+- PROJECT_SPEC.md
+- FEATURE_SPEC.md
+- BUSINESS_RULES.md
+- USER_FLOW.md
+- FAIR_DISCOVERY.md
+- ACCEPTANCE_CRITERIA.md
+- DATABASE_SCHEMA.md
+- API_CONTRACT.md
+- IMPLEMENTATION_PLAN.md
+- PHASE_02_FOOD_SESSION.md
+- PHASE_03_DISCOVERY.md
+- TRUST_AND_SAFETY.md
+- SECURITY.md
+
+### Yêu cầu của team
+
+- TEAM_REQUIREMENTS.md
+- TEAM_REQUIREMENT_TRACEABILITY.md
+- FILTER_TAXONOMY.md
+- DATA_IMPORT_SPEC.md
+- PRODUCT_KPI.md
+- GROWTH_BACKLOG.md
+
+### Source gốc của team
+
+Kiểm tra references/team/, bao gồm:
+
+- FILTER.
+- DATABASE: ĂN NGON BÌNH THẠNH.
+- Vision + Objectives.
+- IMC Plan.
+- Risk Management.
+- Bộ câu hỏi khảo sát.
+- CORE IDEA nếu có thể truy cập.
+
+### Thiết kế và kết quả Phase 1
+
+- DESIGN_SYSTEM.md
+- COMPONENT_LIBRARY.md
+- SCREEN_SPECIFICATIONS.md
+- MOTION_DESIGN_SYSTEM.md
+- PHASE_1C_HANDOFF.md
+- PHASE_1D_AUDIT_REPORT.md
+- FINAL_DESIGN_LOCK_CANDIDATE.md
+- DECISIONS.md
+- CHANGELOG.md
+
+Tên và vị trí file có thể khác tùy cấu trúc repository thực tế.
+
+Không tạo tài liệu giả để lấp vào những file còn thiếu.
+
+Không tuyên bố đã đọc nguồn chưa truy cập được.
+
+---
+
+## 04. THỨ TỰ ƯU TIÊN
+
+Áp dụng:
+
+1. Quyết định mới nhất được Product Owner phê duyệt.
+2. Business Rules đã được phê duyệt.
+3. Kết quả Phase 1B.0 đã được phê duyệt.
+4. Source Pack V3.0.
+5. API Contract và Data Schema tương thích với các quyết định nghiệp vụ.
+6. Hệ thống thiết kế đã được nghiệm thu.
+7. Master Prompt Phase 2.
+8. Các đề xuất chưa được phê duyệt trong tài liệu team.
+
+Nếu phát hiện mâu thuẫn, không được âm thầm chọn một phương án.
+
+Ghi nhận:
+
+- Nguồn yêu cầu.
+- Nội dung mâu thuẫn.
+- Ảnh hưởng đến nghiệp vụ.
+- Phương án xử lý đề xuất.
+- Quyết định cần Product Owner xác nhận.
+
+Không tự thay đổi Business Rules hoặc công thức đã chốt.
+
+---
+
+## 05. PHẠM VI PHASE 2
+
+### Được thực hiện
+
+- Chuẩn hóa cấu trúc dữ liệu phục vụ Food Session.
+- Xử lý lựa chọn người dùng.
+- Chuẩn hóa Filter Taxonomy.
+- Xây dựng cơ chế xác định người bán đủ điều kiện.
+- Xây dựng logic Hard Constraints.
+- Xây dựng logic Soft Preferences.
+- Lọc theo loại món, giá, khu vực, khoảng cách và lịch bán.
+- Xác định mức độ phù hợp.
+- Giải thích kết quả đề xuất.
+- Kết nối nghiệp vụ với giao diện Phase 1.
+- Xử lý trạng thái không có kết quả.
+- Quản lý trạng thái Food Session.
+- Smart Filter Deep Link nếu đã được phê duyệt.
+- Unit Test, Integration Test và End-to-End Test.
+- Chuẩn bị giao diện kỹ thuật để tích hợp Fair Discovery ở Phase 3.
+
+### Không thuộc phạm vi
+
+- Phát triển đầy đủ thuật toán Fair Discovery production.
+- Phát triển mới thuật toán Surprise Me production.
+- Xây dựng hệ thống theo dõi exposure thực tế.
+- Triển khai Supabase production.
+- Công bố database quán ăn chưa xác minh.
+- Xây dựng hệ thống quản trị production.
+- Phát triển Group Food Voting nếu chưa được phê duyệt.
+- Tích hợp thanh toán hoặc đặt món.
+- Thiết kế lại Homepage.
+
+Bảo toàn các chức năng hiện có, kể cả những chức năng sẽ được phát triển sâu hơn ở phase sau.
+
+---
+
+## 06. BẢO VỆ FINAL DESIGN LOCK
+
+Tên dự án: GÓC ĂN NGON.
+
+Tên đội: GÓP GÓC.
+
+Slogan chính thức:
+
+**Hỏi đâu cho xa, quán ngon sát "nhà"**
+
+Concept:
+
+**Contemporary Saigon — Cultural Editorial & Graphic Branding.**
+
+Giữ nguyên:
+
+- Logo.
+- Typography đã duyệt.
+- Bảng màu.
+- Homepage.
+- Component Library.
+- Motion Design System.
+- Bố cục Food Session.
+- Recommendation Results.
+- Mobile Experience.
+- Các màn hình đã được nghiệm thu.
+
+Chỉ điều chỉnh UI khi cần thể hiện đúng trạng thái nghiệp vụ thực tế.
+
+Mọi thay đổi lớn về bố cục hoặc trải nghiệm đã duyệt phải có phê duyệt riêng.
+
+Không dùng việc tích hợp logic làm lý do để đơn giản hóa hoặc phá vỡ giao diện.
+
+---
+
+## 07. KIẾN TRÚC FOOD SESSION ENGINE
+
+Thiết kế nghiệp vụ độc lập tương đối với lớp hiển thị.
+
+Không viết toàn bộ logic tìm kiếm và đề xuất trực tiếp bên trong UI component.
+
+Tách các trách nhiệm:
+
+1. Preference Input.
+2. Input Validation.
+3. Preference Normalization.
+4. Vendor Data Provider.
+5. Eligibility Engine.
+6. Hard Constraint Engine.
+7. Relevance Engine.
+8. Recommendation Selector.
+9. Explanation Generator.
+10. Result Presentation.
+
+Sử dụng cấu trúc tương thích với stack và kiến trúc hiện tại.
+
+Không thay đổi công nghệ chỉ vì muốn áp dụng một kiến trúc mới.
+
+### Yêu cầu kiến trúc quan trọng
+
+Eligibility Engine và Relevance Engine phải có thể trả về tập ứng viên đủ điều kiện để Phase 3 sử dụng.
+
+Không giới hạn tập ứng viên còn 5 người bán trước khi lớp lựa chọn cuối cùng thực hiện nhiệm vụ.
+
+Giới hạn tối đa 5 chỉ áp dụng tại kết quả Food Session trả về cho người dùng.
+
+Trong Phase 2, có thể sử dụng cơ chế lựa chọn theo mức độ phù hợp đã được phê duyệt để kiểm thử end-to-end.
+
+Nếu chưa có cơ chế lựa chọn được phê duyệt, sử dụng baseline xác định rõ là tạm thời trong môi trường demo và ghi nhận quyết định còn thiếu.
+
+Không tuyên bố baseline này là Fair Discovery Engine hoàn chỉnh.
+
+Không làm suy giảm cơ chế Fair Discovery hiện có nếu repository đã triển khai một phần nghiệp vụ này.
+
+---
+
+## 08. CHUẨN HÓA FILTER TAXONOMY
+
+Đọc FILTER_TAXONOMY.md và tài liệu FILTER gốc của team.
+
+Hệ thống phân loại hai cấp được team đề xuất:
+
+| Nhóm chính | Nhóm phụ |
+|---|---|
+| Cơm | Cơm phần, Cơm tấm, Cơm gà |
+| Bún, Phở & Món nước | Bún, Phở, Hủ tiếu/Mì |
+| Chay | Cơm chay, Món nước chay, Lẩu chay, Bánh mì chay |
+| Lẩu & Nướng | Lẩu, Nướng |
+| Đồ ăn vặt | Đồ chiên, Đồ lạnh, Ăn vặt khác |
+| Nước uống | Cà phê & Trà sữa, Nước ép, Sinh tố & Nước giải khát bình dân |
+
+Sử dụng taxonomy đã được phê duyệt nếu có khác biệt với bảng trên.
+
+Kiểm tra:
+
+- Các nhóm trùng lặp.
+- Món chưa được phân loại.
+- Một món thuộc nhiều nhóm.
+- Một người bán có nhiều loại món.
+- Các danh mục cha và con.
+- Tên hiển thị và mã định danh.
+- Dữ liệu thiếu danh mục.
+- Tương thích giữa taxonomy và database.
+
+Đặc biệt rà soát các món phổ biến như bánh mì, xôi và món ăn sáng nếu chưa có nhóm phù hợp.
+
+Không tự thêm nhóm mới vào taxonomy chính thức khi chưa được phê duyệt.
+
+Sử dụng ID ổn định thay vì phụ thuộc hoàn toàn vào tên hiển thị.
+
+Không làm mất dữ liệu gốc khi chuẩn hóa.
+
+---
+
+## 09. CHUẨN HÓA USER PREFERENCES
+
+Xây dựng cấu trúc dữ liệu lựa chọn người dùng theo API_CONTRACT.md và Business Rules.
+
+Các nhóm dữ liệu có thể bao gồm:
+
+- Danh mục món.
+- Danh mục con.
+- Ngân sách.
+- Khu vực.
+- Khoảng cách.
+- Khung giờ mong muốn.
+- Khẩu vị.
+- Chế độ ăn.
+- Khả năng tiếp cận.
+- Chỗ đỗ xe.
+- Quick Filters.
+- Các điều kiện đã được phê duyệt.
+
+Mỗi tiêu chí phải có định nghĩa rõ:
+
+- Kiểu dữ liệu.
+- Giá trị hợp lệ.
+- Giá trị mặc định.
+- Có bắt buộc hay không.
+- Là Hard Constraint hay Soft Preference.
+- Cách xử lý khi người dùng không chọn.
+- Cách xử lý khi dữ liệu người bán bị thiếu.
+- Cách xử lý khi các lựa chọn mâu thuẫn.
+
+Không mặc định mọi tiêu chí đều là điều kiện bắt buộc.
+
+Không mặc định mọi tiêu chí đều có thể bỏ qua.
+
+Không biến trạng thái không chọn thành một yêu cầu lọc ngầm.
+
+---
+
+## 10. HARD CONSTRAINTS — ĐIỀU KIỆN BẮT BUỘC
+
+Hard Constraint là điều kiện mà hệ thống không được tự ý vi phạm để trả đủ kết quả.
+
+Các ví dụ có thể bao gồm:
+
+- Ngân sách tối đa.
+- Yêu cầu ăn chay.
+- Phạm vi địa lý bắt buộc.
+- Khung giờ mong muốn.
+- Điều kiện khác đã được Product Owner phê duyệt.
+
+Chỉ phân loại tiêu chí theo Business Rules chính thức.
+
+### Quy tắc xử lý
+
+- Loại người bán không đáp ứng điều kiện bắt buộc.
+- Không dùng điểm ưu tiên cao để bù cho việc vi phạm Hard Constraint.
+- Không tự tăng ngân sách.
+- Không tự mở rộng khoảng cách.
+- Không tự thay đổi chế độ ăn.
+- Không tự bỏ qua khung giờ bắt buộc.
+- Không lấy người bán không phù hợp để lấp đủ 5 vị trí.
+
+Nếu dữ liệu chưa đủ để xác định một điều kiện bắt buộc, áp dụng chính sách xử lý dữ liệu thiếu đã được phê duyệt.
+
+Nếu chưa có chính sách, sử dụng cách bảo thủ: không khẳng định người bán đáp ứng điều kiện chưa có bằng chứng và ghi nhận blocker nghiệp vụ.
+
+Không biến dữ liệu không xác định thành giá trị mặc định thuận lợi cho kết quả.
+
+---
+
+## 11. SOFT PREFERENCES — TIÊU CHÍ ƯU TIÊN
+
+Soft Preference là yếu tố giúp xác định mức độ phù hợp giữa các người bán đã vượt qua điều kiện bắt buộc.
+
+Ví dụ:
+
+- Khẩu vị.
+- Mức độ thuận tiện.
+- Chỗ đỗ xe.
+- Món ăn đặc trưng.
+- Khoảng cách ưu tiên.
+- Các tiêu chí khác đã được phê duyệt.
+
+Một tiêu chí có thể là bắt buộc hoặc ưu tiên tùy đặc tả và lựa chọn của người dùng.
+
+Không tự chuyển đổi giữa hai loại điều kiện.
+
+Thiết kế Relevance Engine có khả năng giải thích vì sao một ứng viên phù hợp hơn ứng viên khác.
+
+Không sử dụng độ nổi tiếng làm đại diện mặc định cho chất lượng.
+
+Không tự thêm trọng số dựa trên số lượt review, tương tác hoặc quảng cáo.
+
+---
+
+## 12. PRICE FILTERING — XỬ LÝ GIÁ
+
+Tham chiếu các phân khúc giá đã được team đề xuất:
+
+- Dưới 30.000đ.
+- 30.000đ – 50.000đ.
+- 50.000đ – 100.000đ.
+- Trên 100.000đ.
+
+Quick Filter:
+
+- Dưới 35.000đ.
+
+### Chuẩn hóa dữ liệu giá
+
+Phân biệt:
+
+- Giá cố định.
+- Khoảng giá.
+- Giá thấp nhất.
+- Giá cao nhất.
+- Giá theo phần.
+- Giá theo người.
+- Giá theo món.
+- Giá theo nồi.
+- Giá theo nhóm.
+- Giá chưa xác định.
+
+Không so sánh trực tiếp giá một nồi lẩu với ngân sách một người nếu chưa có cơ sở quy đổi.
+
+Không tự chia giá món theo số người giả định.
+
+Không mặc định một quán có giá từ 25.000đ đến 80.000đ sẽ đáp ứng mọi ngân sách trong khoảng đó.
+
+Nếu có dữ liệu món cụ thể đáp ứng ngân sách, ghi nhận món đó trong lý do đề xuất.
+
+Nếu chỉ có khoảng giá tổng quát, giải thích rõ mức độ chắc chắn của thông tin và áp dụng quy tắc eligibility đã được phê duyệt.
+
+### Kiểm tra ranh giới
+
+Kiểm thử các mức:
+
+- 29.999đ.
+- 30.000đ.
+- 34.999đ.
+- 35.000đ.
+- 49.999đ.
+- 50.000đ.
+- 100.000đ.
+- 100.001đ.
+
+Không để các phân khúc chồng lấn hoặc bỏ sót giá trị.
+
+Nếu ranh giới chưa được định nghĩa chính thức, đề xuất quy ước và ghi nhận để Product Owner xác nhận.
+
+Không tự coi đề xuất là Business Rule đã duyệt.
+
+---
+
+## 13. LOCATION & DISTANCE FILTERING
+
+Phân biệt:
+
+- Khu vực.
+- Địa chỉ.
+- Tọa độ.
+- Mốc nhận diện.
+- Khoảng cách đường thẳng.
+- Khoảng cách di chuyển.
+- Thời gian di chuyển.
+- Địa điểm dự kiến của người bán lưu động.
+
+Không đồng nhất mặt tiền với gần.
+
+Không đồng nhất trong hẻm với khó tiếp cận.
+
+Sử dụng điểm tham chiếu được phê duyệt trong phạm vi pilot quanh FTU CSII.
+
+Database rộng hơn ở Bình Thạnh là nguồn ứng viên tiềm năng, không mặc nhiên mở rộng phạm vi pilot.
+
+Nếu người dùng không cấp quyền vị trí:
+
+- Cho phép sử dụng khu vực hoặc điểm tham chiếu phù hợp.
+- Không khóa toàn bộ Food Session.
+- Không tự tạo vị trí GPS giả.
+- Không tuyên bố khoảng cách chính xác khi thiếu tọa độ.
+
+Nếu sử dụng khoảng cách đường thẳng, phải phân biệt rõ với khoảng cách di chuyển thực tế.
+
+Không suy diễn thời gian đi bộ hoặc đi xe từ dữ liệu không đủ căn cứ.
+
+---
+
+## 14. SCHEDULE FILTERING — XỬ LÝ LỊCH BÁN
+
+Risk Management của team xác định rằng hàng rong và xe đẩy có thể thay đổi giờ bán, vị trí hoặc nghỉ bán đột xuất.
+
+Cấu trúc lịch bán phải có khả năng biểu diễn:
+
+- Ngày bán trong tuần.
+- Khung giờ bắt đầu.
+- Khung giờ kết thúc.
+- Lịch bán dự kiến.
+- Khung giờ qua nửa đêm.
+- Ngoại lệ.
+- Thời điểm cập nhật.
+- Trạng thái chưa xác định.
+- Thông tin đang chờ kiểm tra.
+
+Sử dụng múi giờ Asia/Ho_Chi_Minh cho các lịch bán thuộc phạm vi dự án.
+
+Không tự gắn nhãn "Đang mở cửa" nếu chỉ biết lịch bán dự kiến.
+
+Không biến báo cáo chưa được xác minh thành lịch bán chính thức.
+
+Kiểm thử các trường hợp:
+
+- Trước giờ bán.
+- Đúng giờ bắt đầu.
+- Đúng giờ kết thúc.
+- Sau giờ bán.
+- Lịch bán qua ngày.
+- Thiếu thông tin lịch bán.
+- Người bán đã được xác nhận tạm nghỉ.
+- Người bán có báo cáo chưa kiểm duyệt.
+
+Nếu người dùng yêu cầu khung giờ cụ thể, không trả kết quả chắc chắn phù hợp khi dữ liệu lịch bán không đủ căn cứ.
+
+---
+
+## 15. QUICK FILTERS & DEEP FILTERS
+
+Đối chiếu tài liệu FILTER và kết quả Phase 1B.0.
+
+Các Quick Filters được đề xuất:
+
+- Must-try.
+- Dễ tiếp cận.
+- Có chỗ đỗ xe.
+- Dưới 35.000đ.
+
+Các Deep Filters được đề xuất:
+
+- Phân khúc giá.
+- Mặt tiền/trong hẻm.
+- Chỗ đỗ xe rộng/hẹp/không có.
+- Khẩu vị hài hòa/thiên ngọt/thiên mặn.
+
+Chỉ triển khai các tiêu chí và định nghĩa đã được phê duyệt.
+
+Mỗi bộ lọc phải có logic nhất quán với dữ liệu thực tế.
+
+Không tự suy diễn Must-try là món ngon nhất.
+
+Không tự cấp nhãn đảm bảo an toàn thực phẩm.
+
+Không suy diễn một quán có chỗ đỗ xe khi dữ liệu bị thiếu.
+
+Kiểm tra tổ hợp nhiều bộ lọc đồng thời.
+
+Không để Quick Filter và Deep Filter áp dụng hai quy tắc mâu thuẫn.
+
+---
+
+## 16. ELIGIBILITY ENGINE
+
+Trước khi đánh giá mức độ phù hợp, kiểm tra tư cách đủ điều kiện của người bán.
+
+Tham chiếu các tiêu chí eligibility chính thức trong BUSINESS_RULES.md, FAIR_DISCOVERY.md và TRUST_AND_SAFETY.md.
+
+Loại bỏ khỏi tập ứng viên các bản ghi không đủ điều kiện theo chế độ dữ liệu đang sử dụng.
+
+Kiểm tra:
+
+- Vendor ID hợp lệ.
+- Trạng thái người bán.
+- Phạm vi hoạt động.
+- Tính hợp lệ của dữ liệu.
+- Điều kiện bắt buộc.
+- Các hạn chế công bố.
+- Các yêu cầu về xác minh và đồng thuận theo từng chế độ.
+
+Dữ liệu demo được xử lý theo quy tắc demo, không giả vờ đã đáp ứng điều kiện công bố production.
+
+Candidate database chưa xác minh không được sử dụng như published database.
+
+Eligibility Engine phải có khả năng trả về:
+
+- Tập ứng viên hợp lệ.
+- Mã lý do loại trừ.
+- Thông tin dữ liệu thiếu.
+- Các trường hợp không thể xác định.
+
+Không để UI tự quyết định điều kiện eligibility.
+
+---
+
+## 17. RELEVANCE ENGINE — MỨC ĐỘ PHÙ HỢP
+
+Mục tiêu xác định mức độ phù hợp giữa nhu cầu người dùng và các người bán đủ điều kiện.
+
+Có thể xem xét:
+
+- Mức độ phù hợp về món ăn.
+- Mức độ phù hợp về ngân sách.
+- Mức độ phù hợp về khoảng cách.
+- Mức độ phù hợp về khẩu vị.
+- Mức độ phù hợp về lịch bán.
+- Tiện ích và các tiêu chí được phê duyệt.
+
+Sử dụng công thức, trọng số và ngưỡng đã được phê duyệt nếu có.
+
+Nếu chưa có công thức chính thức:
+
+- Không tự phát minh trọng số rồi coi đó là nghiệp vụ cuối cùng.
+- Đề xuất mô hình scoring có thể giải thích.
+- Ghi rõ giả định.
+- Đưa ví dụ kiểm thử.
+- Phân tích ảnh hưởng của từng trọng số.
+- Yêu cầu Product Owner xác nhận trước khi khóa mô hình.
+
+Có thể xây dựng baseline demo được cô lập để kiểm tra kiến trúc.
+
+Không gọi baseline là thuật toán production đã nghiệm thu.
+
+Khi các đầu vào giống nhau, Relevance Engine phải cho kết quả nhất quán theo quy tắc đã định.
+
+Xác định phương thức xử lý trường hợp đồng điểm.
+
+Không đưa cơ chế ưu tiên exposure hoặc popularity vào Relevance Score nếu Business Rules chưa cho phép.
+
+Tập ứng viên đầu ra phải đủ thông tin để Phase 3 thực hiện Fair Discovery mà không cần viết lại Engine.
+
+---
+
+## 18. RECOMMENDATION SELECTION
+
+Kết quả Food Session hiển thị tối đa 5 người bán khác nhau.
+
+Quy tắc:
+
+- Có 0 ứng viên: trả về 0.
+- Có 1 ứng viên: trả về 1.
+- Có 2–4 ứng viên: không cần lấp đủ 5.
+- Có từ 5 ứng viên trở lên: hiển thị tối đa 5 theo cơ chế lựa chọn hợp lệ.
+- Không trùng Vendor ID.
+- Không vi phạm điều kiện bắt buộc.
+
+Phân biệt người bán với món ăn.
+
+Một người bán có nhiều món phù hợp vẫn chỉ được tính là một người bán trong giới hạn 5.
+
+Giữ tập ứng viên đầy đủ ở lớp nghiệp vụ để Phase 3 sử dụng.
+
+Không xếp hạng người bán theo số tiền quảng cáo.
+
+Không phát triển công thức Fair Discovery hoàn chỉnh ngoài phạm vi Phase 2.
+
+---
+
+## 19. EXPLANATION ENGINE — GIẢI THÍCH ĐỀ XUẤT
+
+Mỗi đề xuất cần có lý do dễ hiểu.
+
+Ví dụ:
+
+- Có món phù hợp ngân sách bạn chọn.
+- Có món chay theo thông tin hiện có.
+- Nằm trong khu vực bạn muốn tìm.
+- Có lịch bán dự kiến phù hợp.
+- Khẩu vị tương đồng với lựa chọn của bạn.
+
+Các lý do phải được tạo từ dữ liệu và điều kiện thực sự được sử dụng.
+
+Không tạo lý do chung chung chỉ để tăng cảm giác thông minh.
+
+Không tuyên bố:
+
+- Quán ngon nhất.
+- Quán tốt nhất.
+- Quán an toàn tuyệt đối.
+- Quán chắc chắn đang bán.
+
+Giải thích phải nhất quán với kết quả lọc.
+
+Không cần sử dụng mô hình AI sinh văn bản nếu quy tắc và template đủ đáp ứng yêu cầu.
+
+Không tích hợp dịch vụ AI trả phí nếu chưa có phê duyệt.
+
+---
+
+## 20. FOOD SESSION STATE MANAGEMENT
+
+Bảo toàn hành trình người dùng đã được thiết kế.
+
+Hỗ trợ:
+
+- Bắt đầu phiên.
+- Chọn tiêu chí.
+- Chuyển bước.
+- Quay lại bước trước.
+- Thay đổi lựa chọn.
+- Xóa bộ lọc.
+- Hoàn thành phiên.
+- Xem kết quả.
+- Chỉnh sửa tiêu chí từ trang kết quả.
+- Bắt đầu phiên mới.
+
+Định nghĩa rõ hành vi khi:
+
+- Refresh trang.
+- Đóng và mở lại trang.
+- Bấm Back của trình duyệt.
+- Click nhanh nhiều lần.
+- Có nhiều yêu cầu xử lý đồng thời.
+- Lựa chọn thay đổi khi đang xử lý kết quả.
+
+Tránh hiển thị kết quả cũ cho bộ lọc mới.
+
+Không yêu cầu người dùng đăng nhập để sử dụng Food Session.
+
+Không thu thập dữ liệu cá nhân không cần thiết.
+
+Chỉ lưu những thông tin cần thiết theo chính sách quyền riêng tư đã được duyệt.
+
+---
+
+## 21. ZERO-RESULT EXPERIENCE
+
+Không có kết quả phù hợp không phải là lý do để phá vỡ Business Rules.
+
+Khi không có người bán đủ điều kiện:
+
+- Giải thích rõ không tìm thấy quán phù hợp với tổ hợp lựa chọn hiện tại.
+- Hiển thị tiêu chí đang áp dụng.
+- Cho phép người dùng chỉnh sửa từng tiêu chí.
+- Đề xuất các điều chỉnh khả thi nếu có căn cứ.
+
+Ví dụ:
+
+- Mở rộng phạm vi khu vực.
+- Thử một loại món khác.
+- Điều chỉnh ngân sách.
+- Chọn khung giờ khác.
+
+Chỉ thay đổi tiêu chí sau khi người dùng đồng ý.
+
+Không tự động nới lỏng Hard Constraints.
+
+Không đề xuất bỏ qua điều kiện ăn kiêng hoặc dị ứng như một cách tăng số lượng kết quả.
+
+Phân biệt:
+
+- Không có ứng viên phù hợp.
+- Dữ liệu chưa đủ.
+- Hệ thống gặp lỗi.
+- Nguồn dữ liệu không khả dụng.
+
+Không dùng chung một thông báo cho mọi tình huống.
+
+---
+
+## 22. SMART FILTER DEEP LINK
+
+Căn cứ IMC Plan và kết quả phê duyệt Phase 1B.0.
+
+Nếu chức năng đã được duyệt, triển khai khả năng chia sẻ đường dẫn chứa các bộ lọc được cài sẵn.
+
+Ví dụ sử dụng:
+
+Người dùng truy cập từ bài viết giới thiệu cơm bình dân dưới 35.000đ tại khu vực D2.
+
+Website tiếp nhận các tham số hợp lệ và khôi phục lựa chọn tương ứng.
+
+Yêu cầu:
+
+- Tham số có cấu trúc rõ ràng.
+- Kiểm tra dữ liệu đầu vào.
+- Không cho tham số URL vượt qua Business Rules.
+- Xử lý tham số không hợp lệ.
+- Tương thích với phiên bản taxonomy.
+- Không chứa thông tin cá nhân nhạy cảm.
+- Không chứa tọa độ chính xác của người dùng.
+- Không bắt buộc đăng nhập.
+- Kết quả được tính lại theo dữ liệu hiện hành.
+
+Không tự động đưa các quán không hợp lệ vào kết quả chỉ vì chúng từng xuất hiện trong liên kết cũ.
+
+Nếu chưa được phê duyệt, giữ chức năng trong backlog và chuẩn bị đặc tả tương thích.
+
+---
+
+## 23. QUẢN TRỊ DỮ LIỆU TRONG PHASE 2
+
+Tiếp tục duy trì:
+
+APP_DATA_MODE=demo
+
+ENABLE_REAL_PILOT=false
+
+Mục tiêu Phase 2 là hoàn thiện logic thật trên dữ liệu kiểm thử được kiểm soát.
+
+Không yêu cầu Supabase production để xây dựng và kiểm thử logic.
+
+### Dữ liệu demo
+
+Sử dụng một nguồn dữ liệu tập trung.
+
+Bổ sung các test fixtures có chủ đích để kiểm tra:
+
+- Nhiều nhóm món.
+- Nhiều mức giá.
+- Nhiều khoảng cách.
+- Nhiều khung giờ.
+- Người bán không đủ điều kiện.
+- Người bán có nhiều món.
+- Bản ghi trùng lặp.
+- Dữ liệu thiếu.
+- Các trường hợp đồng điểm.
+
+Test fixtures không được trình bày như dữ liệu khảo sát thực tế.
+
+### Database Bình Thạnh
+
+Sử dụng để tham khảo cấu trúc dữ liệu và chuẩn bị mapping.
+
+Không đưa trực tiếp toàn bộ danh sách quán lên website như địa điểm đã xác minh.
+
+Không tự suy diễn:
+
+- Giá còn hiệu lực.
+- Lịch bán.
+- Tọa độ.
+- Chất lượng món ăn.
+- Tình trạng vệ sinh.
+- Quyền sử dụng hình ảnh.
+- Sự đồng thuận của người bán.
+
+Chuẩn bị Data Provider hoặc lớp tương đương có thể thay đổi nguồn dữ liệu ở phase sau.
+
+Không xây dựng hai hệ thống nghiệp vụ tách biệt cho demo và production nếu có thể sử dụng chung Engine với các chính sách dữ liệu phù hợp.
+
+---
+
+## 24. TÍCH HỢP API CONTRACT
+
+Đối chiếu API_CONTRACT.md với logic Food Session thực tế.
+
+Xác định rõ:
+
+- Input schema.
+- Output schema.
+- Validation rules.
+- Vendor ID.
+- Recommendation reason.
+- Error codes.
+- Empty result.
+- Missing data.
+- Session state.
+- Các trường dữ liệu phục vụ Phase 3.
+
+Tập ứng viên nội bộ cần được tách khỏi dữ liệu hiển thị công khai cho người dùng.
+
+Không làm lộ dữ liệu nội bộ, thông tin riêng tư hoặc cấu hình nhạy cảm qua kết quả API.
+
+Nếu API Contract cần thay đổi, ghi nhận lý do và đánh giá ảnh hưởng.
+
+Không âm thầm phá vỡ hợp đồng dữ liệu hiện có.
+
+Không bắt buộc tạo backend mới nếu kiến trúc hiện tại chưa yêu cầu.
+
+---
+
+## 25. TÍCH HỢP VỚI GIAO DIỆN PHASE 1
+
+Thay thế những kết quả demo cố định hoặc hard-coded bằng kết quả được tạo từ Engine mới, trong phạm vi cho phép.
+
+Kiểm tra:
+
+- Các lựa chọn được gửi đúng.
+- Các điều kiện được xử lý đúng.
+- Kết quả cập nhật khi thay đổi bộ lọc.
+- Recommendation Card nhận dữ liệu đúng.
+- Vendor Profile sử dụng cùng Vendor ID.
+- Giá và món ăn không bị sai lệch.
+- Lý do đề xuất phản ánh đúng nghiệp vụ.
+- Trạng thái loading, empty và error hoạt động.
+- Animation không làm chậm quá trình xử lý.
+
+Không tạo thêm thời gian chờ giả để hiển thị animation.
+
+Không làm thay đổi thiết kế đã được khóa chỉ để đơn giản hóa việc kết nối logic.
+
+---
+
+## 26. PRODUCT KPI & PERFORMANCE
+
+Vision + Objectives của team xác định các mục tiêu dự kiến:
+
+- 100–150 lượt hoàn thành Food Session hoặc Surprise Me.
+- Tỷ lệ chuyển đổi mục tiêu 50%.
+- Thời gian nhận kết quả đề xuất trung bình không vượt quá 60 giây.
+- Điểm tin cậy trung bình từ 4,0/5.
+
+Đây là mục tiêu của dự án, không phải kết quả đã đạt được.
+
+Trong Phase 2, tập trung:
+
+- Giảm số bước không cần thiết.
+- Xử lý bộ lọc hiệu quả.
+- Tránh tính toán lặp lại không cần thiết.
+- Đo thời gian xử lý Engine trên bộ dữ liệu kiểm thử.
+- Kiểm tra khả năng xử lý tập dữ liệu có quy mô tương đương database dự kiến.
+- Chuẩn bị các điểm ghi nhận sự kiện theo đặc tả Analytics.
+
+Phân biệt thời gian tính toán của Engine và tổng thời gian người dùng hoàn thành Food Session.
+
+Không tuyên bố đạt KPI 60 giây chỉ vì Engine phản hồi nhanh.
+
+Không tạo dữ liệu người dùng hoặc lượt chuyển đổi giả.
+
+Không triển khai hệ thống Analytics production ở Phase 2.
+
+---
+
+## 27. KIỂM THỬ NGHIỆP VỤ BẮT BUỘC
+
+### A. Input Validation
+
+Kiểm tra dữ liệu hợp lệ, sai định dạng, giá trị âm, giá trị thiếu, danh mục không tồn tại và tổ hợp lựa chọn mâu thuẫn.
+
+### B. Hard Constraints
+
+Chứng minh không có kết quả vi phạm bất kỳ điều kiện bắt buộc nào.
+
+### C. Soft Preferences
+
+Chứng minh tiêu chí ưu tiên chỉ ảnh hưởng theo đúng mô hình đã duyệt, không vượt qua Hard Constraints.
+
+### D. Price Filtering
+
+Kiểm tra ranh giới phân khúc giá, khoảng giá, đơn vị giá và giá chưa xác định.
+
+### E. Taxonomy
+
+Kiểm tra danh mục cha, danh mục con, người bán đa danh mục và dữ liệu chưa phân loại.
+
+### F. Location
+
+Kiểm tra có tọa độ, thiếu tọa độ, ngoài phạm vi và từ chối quyền vị trí.
+
+### G. Schedule
+
+Kiểm tra lịch bán thông thường, qua nửa đêm, thiếu lịch và ngoại lệ.
+
+### H. Recommendation
+
+Kiểm tra 0, 1, 3, 5 và hơn 5 ứng viên đủ điều kiện.
+
+Kiểm tra Vendor ID trùng lặp.
+
+### I. Explanation
+
+Kiểm tra mọi lý do đề xuất đều có căn cứ từ dữ liệu.
+
+### J. Session
+
+Kiểm tra Back, Next, Refresh, chỉnh sửa lựa chọn và bắt đầu phiên mới.
+
+### K. Deep Link
+
+Nếu thuộc phạm vi đã duyệt, kiểm tra tham số hợp lệ, không hợp lệ, lỗi thời và tham số vượt phạm vi.
+
+### L. Phase 3 Compatibility
+
+Kiểm tra Fair Discovery có thể nhận đầy đủ tập ứng viên đủ điều kiện, không bị giới hạn sớm còn 5.
+
+### M. Regression
+
+Kiểm tra Homepage, Surprise Me demo, Explore Map, Vendor Profile và các luồng khác không bị suy giảm.
+
+Sử dụng test tự động cho logic nghiệp vụ khi khả thi.
+
+Không chỉ kiểm tra bằng mắt.
+
+Không dùng chính kết quả của Engine để tạo expected output cho bài test của Engine đó.
+
+Không xóa hoặc làm yếu bài test để đạt PASS.
+
+---
+
+## 28. ACCEPTANCE CRITERIA
+
+| ID | Tiêu chí |
+|---|---|
+| P2-01 | Food Session sử dụng Engine xử lý nghiệp vụ thực tế |
+| P2-02 | Input được kiểm tra và chuẩn hóa |
+| P2-03 | Taxonomy nhất quán với phiên bản đã duyệt |
+| P2-04 | Hard Constraints được bảo toàn |
+| P2-05 | Soft Preferences xử lý đúng đặc tả |
+| P2-06 | Phân khúc giá không chồng lấn |
+| P2-07 | Đơn vị giá được xử lý chính xác |
+| P2-08 | Không tự tạo tọa độ hoặc khoảng cách |
+| P2-09 | Lịch bán dự kiến không bị diễn giải thành trạng thái thời gian thực |
+| P2-10 | Eligibility Engine loại đúng ứng viên không hợp lệ |
+| P2-11 | Relevance Engine sử dụng mô hình đã duyệt hoặc baseline được ghi rõ |
+| P2-12 | Kết quả hiển thị tối đa 5 người bán khác nhau |
+| P2-13 | Không cố lấp đủ 5 kết quả |
+| P2-14 | Lý do đề xuất có căn cứ |
+| P2-15 | Zero-result không tự nới điều kiện |
+| P2-16 | Trạng thái Food Session được bảo toàn đúng đặc tả |
+| P2-17 | Deep Link đáp ứng đặc tả nếu được duyệt |
+| P2-18 | Không bắt buộc đăng nhập |
+| P2-19 | Dữ liệu demo và dữ liệu thật được phân biệt |
+| P2-20 | Candidate database chưa xác minh không bị công bố |
+| P2-21 | Fair Discovery nhận được tập ứng viên đầy đủ |
+| P2-22 | Không thay đổi Business Rules trái phép |
+| P2-23 | Final Design Lock không bị phá vỡ |
+| P2-24 | Có bằng chứng kiểm thử tự động và trình duyệt |
+| P2-25 | Không còn lỗi nghiêm trọng trong phạm vi Phase 2 |
+
+Mỗi tiêu chí ghi:
+
+- PASS.
+- PARTIAL.
+- FAIL.
+- NOT VERIFIED.
+- DEFERRED hoặc OUT OF SCOPE nếu có căn cứ.
+
+Không tự đánh dấu PASS cho yêu cầu chưa được kiểm tra.
+
+---
+
+## 29. QUY TRÌNH TRIỂN KHAI
+
+### Bước 1 — Requirement Audit
+
+Rà soát tài liệu, quyết định, mâu thuẫn và điều kiện đầu vào.
+
+### Bước 2 — Data & Taxonomy
+
+Chuẩn hóa cấu trúc dữ liệu, taxonomy và các test fixtures.
+
+### Bước 3 — Engine Foundation
+
+Xây dựng input validation, eligibility và hard constraints.
+
+### Bước 4 — Relevance & Selection
+
+Xây dựng hoặc tích hợp mô hình phù hợp đã được duyệt, giải thích đề xuất và giới hạn kết quả.
+
+### Bước 5 — UI Integration
+
+Kết nối Engine vào Food Session và các màn hình liên quan.
+
+### Bước 6 — Session & Deep Link
+
+Hoàn thiện trạng thái phiên và Deep Link trong phạm vi được phép.
+
+### Bước 7 — Technical QA
+
+Chạy unit test, integration test, build, lint và type check.
+
+### Bước 8 — End-to-End QA
+
+Thực hiện hành trình người dùng trên trình duyệt desktop và mobile.
+
+### Bước 9 — Remediation
+
+Sửa lỗi theo mức độ nghiêm trọng, kiểm tra lại và thực hiện regression testing.
+
+### Bước 10 — Handoff
+
+Bàn giao kết quả Phase 2 và chuẩn bị đầu vào cho Phase 3.
+
+Không chỉ lập kế hoạch rồi dừng.
+
+Phải trực tiếp triển khai và kiểm thử những hạng mục đủ điều kiện.
+
+---
+
+## 30. TÀI LIỆU BÀN GIAO
+
+Ưu tiên cập nhật tài liệu đã có thay vì tạo file trùng lặp.
+
+Các nội dung cần được tài liệu hóa:
+
+- FOOD_SESSION_ENGINE.md
+- FILTER_TAXONOMY.md
+- FILTERING_RULES.md
+- RELEVANCE_MODEL.md
+- DATA_IMPORT_SPEC.md
+- API_CONTRACT.md
+- FOOD_SESSION_TEST_REPORT.md
+- BUSINESS_RULE_COMPLIANCE.md
+- TEAM_REQUIREMENT_TRACEABILITY.md
+- PHASE_2_HANDOFF.md
+- DECISIONS.md
+- CHANGELOG.md
+
+Đặc biệt ghi nhận:
+
+- Công thức đã duyệt và công thức tạm thời.
+- Cách xử lý dữ liệu thiếu.
+- Định nghĩa Hard Constraints và Soft Preferences.
+- Quy tắc xử lý giá.
+- Quy tắc xử lý lịch bán.
+- Danh sách trường hợp biên.
+- Kết quả kiểm thử.
+- Các quyết định còn thiếu.
+- Giao diện kỹ thuật giữa Phase 2 và Phase 3.
+
+Không ghi một đề xuất chưa duyệt thành quy tắc chính thức.
+
+---
+
+## 31. BÁO CÁO KẾT QUẢ
+
+Trả lời bằng tiếng Việt.
+
+Báo cáo:
+
+1. Điều kiện đầu vào và các tài liệu thực sự đã đọc.
+2. Các yêu cầu nghiệp vụ đã được phê duyệt.
+3. Các mâu thuẫn hoặc blocker còn tồn tại.
+4. Kiến trúc Food Session Engine.
+5. Danh sách bộ lọc đã triển khai.
+6. Quy tắc Hard Constraints và Soft Preferences.
+7. Mô hình Relevance và tình trạng phê duyệt.
+8. Ví dụ input, tập ứng viên và output thực tế.
+9. Cách xử lý không có kết quả.
+10. Tình trạng Smart Filter Deep Link.
+11. Kết quả Unit Test và Integration Test.
+12. Kết quả kiểm thử trình duyệt.
+13. Kết quả build, lint và type check.
+14. Kết quả regression testing.
+15. Danh sách file đã chỉnh sửa.
+16. Bằng chứng giao diện không bị suy giảm.
+17. Các yêu cầu chuyển giao sang Phase 3.
+18. Hướng dẫn trải nghiệm website.
+
+Không tạo số liệu kiểm thử giả.
+
+Không báo cáo tính năng hoàn thành nếu mới chỉ có giao diện hoặc placeholder.
+
+---
+
+## 32. PHASE 2 EXIT GATE
+
+Phase 2 chỉ đủ điều kiện bàn giao khi:
+
+- Food Session xử lý lựa chọn thực sự.
+- Các bộ lọc đã duyệt hoạt động chính xác.
+- Không vi phạm Hard Constraints.
+- Kết quả hiển thị không vượt quá 5 người bán.
+- Có lý do đề xuất minh bạch.
+- Xử lý đúng dữ liệu thiếu và không có kết quả.
+- Final Design Lock được bảo toàn.
+- Không công bố dữ liệu chưa xác minh.
+- Có bằng chứng kiểm thử nghiệp vụ.
+- Không còn lỗi P0/P1 thuộc phạm vi Phase 2.
+- Không còn mâu thuẫn chưa giải quyết ảnh hưởng trực tiếp đến kết quả.
+- Kiến trúc sẵn sàng tích hợp Fair Discovery.
+
+Nếu chưa đáp ứng, kết luận:
+
+NOT READY FOR PHASE 3.
+
+Nếu đáp ứng, kết luận:
+
+READY FOR PRODUCT OWNER REVIEW.
+
+Không tự phê duyệt Phase 2.
+
+---
+
+## 33. LỆNH THỰC THI CUỐI CÙNG
+
+BẮT ĐẦU PHASE 2.
+
+GÓC ĂN NGON đã có hệ thống giao diện được xây dựng qua Phase 1.
+
+Bây giờ hãy biến giao diện đó thành một hệ thống có nghiệp vụ tìm món thực sự.
+
+Không làm lại thiết kế.
+
+Không tạo dữ liệu giả để che giấu lỗi.
+
+Không xây dựng thuật toán phức tạp khi chưa cần thiết.
+
+Không tự ý thay đổi quy tắc đã được phê duyệt.
+
+Hãy đọc tài liệu, kiểm tra mã nguồn, chuẩn hóa dữ liệu, xây dựng Engine, tích hợp giao diện, kiểm thử và sửa lỗi.
+
+Bảo đảm nguyên tắc:
+
+**Đúng điều kiện trước.**
+
+**Phù hợp với nhu cầu sau.**
+
+**Minh bạch trong đề xuất.**
+
+**Sẵn sàng cho Fair Discovery.**
+
+Bảo toàn ba giá trị cốt lõi:
+
+SMART CHOICE.
+
+FAIR DISCOVERY.
+
+LOCAL IMPACT.
+
+Sau khi hoàn thành, bàn giao website và báo cáo kiểm thử để Product Owner nghiệm thu.
+
+KHÔNG TỰ CHUYỂN SANG PHASE 3.
+
+Trả lời bằng tiếng Việt.

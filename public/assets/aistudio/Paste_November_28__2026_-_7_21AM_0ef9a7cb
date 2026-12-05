@@ -1,0 +1,1946 @@
+# GÓC ĂN NGON — MASTER PROMPT PHASE 5 V3.4
+
+## DATABASE, SUPABASE, BACKEND INTEGRATION, ADMIN & REAL PILOT ACTIVATION
+
+---
+
+# PHẦN I. ĐỊNH HƯỚNG VÀ NGUYÊN TẮC
+
+## 01. VAI TRÒ VÀ NHIỆM VỤ
+
+Bạn đóng vai trò là một đội ngũ phát triển sản phẩm số chuyên nghiệp, bao gồm:
+
+- Product Manager.
+- Senior Software Architect.
+- Database Architect.
+- PostgreSQL Developer.
+- Supabase Specialist.
+- Backend Developer.
+- Frontend Developer.
+- GIS Data Engineer.
+- Data Quality Specialist.
+- Security Engineer.
+- Quality Assurance Engineer.
+
+Tiếp tục phát triển GÓC ĂN NGON từ kết quả Phase 4.
+
+Mục tiêu Phase 5 là chuyển hệ thống từ kiến trúc sử dụng dữ liệu demo sang kiến trúc có khả năng lưu trữ, truy xuất, xác minh, cập nhật và công bố dữ liệu thật một cách có kiểm soát.
+
+Hoàn thiện hệ thống quản trị để team GÓP GÓC có thể trực tiếp vận hành dự án mà không phải chỉnh sửa source code mỗi lần muốn cập nhật một hàng quán.
+
+Chuẩn bị khả năng kích hoạt Real Pilot Mode và mở chức năng chỉ đường Google Maps đối với những điểm bán đáp ứng đầy đủ điều kiện.
+
+Không xây dựng lại website.
+
+Không thay đổi nhận diện.
+
+Không làm suy giảm các nghiệp vụ đã phát triển.
+
+Không chỉ tạo giao diện quản trị giả lập.
+
+Phải triển khai cơ sở dữ liệu, migration, backend, quyền truy cập, quy trình quản trị và kiểm thử thực tế trong phạm vi môi trường được cấp phép.
+
+---
+
+## 02. ĐIỀU KIỆN BẮT ĐẦU
+
+Kiểm tra:
+
+- Gate 2 — Final Design Lock đã được phê duyệt.
+- Phase 2 — Food Session đã hoàn thành.
+- Phase 3 — Fair Discovery & Surprise Me đã được nghiệm thu.
+- Phase 4A–4F đã hoàn thành.
+- Gate 4.2 Final Acceptance Audit đã được thực hiện.
+- Product Owner đã phê duyệt Gate 4.2.
+- Repository hiện tại có thể chạy.
+- Không còn lỗi P0/P1 cản trở phát triển backend.
+- Các Business Rules quan trọng đã được phê duyệt.
+
+Đối chiếu báo cáo Gate 4.2 gần nhất:
+
+- 56/56 Unit & Integration Tests PASS.
+- Build Demo PASS.
+- Build Production Isolation PASS.
+- 127 hồ sơ Candidate Database.
+- 0 hồ sơ Published Database.
+- 0 tọa độ GPS xác minh thực địa.
+- 16 điểm/vùng Synthetic Demo Fixtures.
+- APP_DATA_MODE=demo.
+- ENABLE_REAL_PILOT=false.
+
+Các số liệu trên là baseline từ báo cáo trước, phải kiểm tra lại theo repository thực tế.
+
+Không giả định chúng vẫn chính xác nếu dữ liệu hoặc mã nguồn đã thay đổi.
+
+Nếu chưa có bằng chứng phê duyệt Gate 4.2, chỉ thực hiện kiểm tra đầu vào và các công việc chuẩn bị không làm thay đổi hệ thống phụ thuộc vào cổng phê duyệt.
+
+---
+
+## 03. TÀI LIỆU BẮT BUỘC
+
+Đọc toàn bộ tài liệu liên quan thực sự có trong repository.
+
+### Nghiệp vụ gốc
+
+- AGENTS.md
+- PROJECT_SPEC.md
+- FEATURE_SPEC.md
+- BUSINESS_RULES.md
+- USER_FLOW.md
+- FAIR_DISCOVERY.md
+- DATABASE_SCHEMA.md
+- API_CONTRACT.md
+- ACCEPTANCE_CRITERIA.md
+- IMPLEMENTATION_PLAN.md
+- PHASE_05_ADMIN.md
+- PHASE_06_ANALYTICS.md
+- TRUST_AND_SAFETY.md
+- SECURITY.md
+- PILOT_GATE.md
+- INCIDENT_LOG.md
+
+### Kết quả các phase trước
+
+- PHASE_2_HANDOFF.md
+- PHASE_3_HANDOFF.md
+- PHASE_4_HANDOFF.md
+- PHASE_4C_4F_MAP_DELIVERY.md
+- GATE_4_2_FINAL_ACCEPTANCE_AUDIT.md
+- PHASE_4B_MAP_RESEARCH_AND_BLUEPRINT.md
+- FOOD_SESSION_ENGINE.md
+- RELEVANCE_MODEL.md
+- EXPOSURE_POLICY.md
+- EXPOSURE_EVENT_SPEC.md
+- FAIR_DISCOVERY_ENGINE.md
+- SURPRISE_ME_ENGINE.md
+
+### Tài liệu dữ liệu và yêu cầu team
+
+- FILTER_TAXONOMY.md
+- DATA_IMPORT_SPEC.md
+- TEAM_REQUIREMENTS.md
+- TEAM_REQUIREMENT_TRACEABILITY.md
+- PRODUCT_KPI.md
+- DATABASE: ĂN NGON BÌNH THẠNH.
+- FILTER.
+- Vision + Objectives.
+- IMC Plan.
+- Risk Management.
+- CORE IDEA nếu có thể truy cập.
+
+### Tài liệu kiểm soát thay đổi
+
+- DESIGN_SYSTEM.md
+- COMPONENT_LIBRARY.md
+- DECISIONS.md
+- CHANGELOG.md
+- Quyết định Final Design Lock.
+- Quyết định phê duyệt Gate 4.2.
+
+Tên và vị trí file có thể khác trong repository thực tế.
+
+Không tạo tài liệu giả để bù cho file còn thiếu.
+
+Không tuyên bố đã đọc tài liệu chưa truy cập được.
+
+---
+
+## 04. THỨ TỰ ƯU TIÊN
+
+1. Quyết định mới nhất được Product Owner phê duyệt.
+2. Business Rules và các quyết định D-series đã được phê duyệt.
+3. Source Pack V3.0.
+4. Các quyết định Phase 1–4.
+5. DATABASE_SCHEMA.md và API_CONTRACT.md tương thích với nghiệp vụ.
+6. Master Prompt Phase 5 này.
+7. Các đề xuất chưa được phê duyệt.
+
+Không thay đổi công thức Fair Discovery, giới hạn reroll, điều kiện công bố hoặc chính sách D14 một cách tùy tiện.
+
+Nếu có mâu thuẫn, ghi rõ nguồn, nội dung, ảnh hưởng và quyết định cần Product Owner xác nhận.
+
+Đặc biệt phân biệt:
+
+- Gate 2 — Final Design Lock.
+- Cổng nghiệm thu Phase 5.
+- Cổng kích hoạt Pilot trong PILOT_GATE.md.
+
+Không đánh đồng các cổng phê duyệt chỉ vì chúng có tên hoặc số thứ tự tương tự.
+
+---
+
+## 05. PHẠM VI VÀ GIỚI HẠN
+
+Phase 5 bao gồm:
+
+- Database Architecture.
+- Supabase Setup.
+- PostgreSQL Schema.
+- PostGIS nếu phù hợp.
+- SQL Migrations.
+- Data Cleaning.
+- Candidate Database Migration.
+- Backend Integration.
+- Authentication.
+- Role-Based Access Control.
+- Row-Level Security.
+- Admin Dashboard.
+- Verification Workflow.
+- Community Report Moderation.
+- Audit Logs.
+- Data Integrity.
+- Real Pilot Activation có điều kiện.
+
+Không thuộc phạm vi:
+
+- Phát triển hệ thống giao đồ ăn.
+- Thanh toán.
+- Quảng cáo trả phí.
+- GPS tracking người bán theo thời gian thực.
+- Thiết kế lại toàn bộ website.
+- Analytics nâng cao thuộc Phase 6.
+- Triển khai công khai chính thức thuộc Phase 7.
+- Group Food Voting nếu chưa được phê duyệt.
+
+Không tự đăng ký dịch vụ trả phí, nâng cấp gói dịch vụ hoặc phát sinh chi phí.
+
+Không thực hiện migration phá hủy dữ liệu trên môi trường thật nếu chưa được phê duyệt.
+
+---
+
+## 06. BẢO TOÀN CÁC PHASE TRƯỚC
+
+Giữ nguyên:
+
+- Tên dự án GÓC ĂN NGON.
+- Tên team GÓP GÓC.
+- Slogan Hỏi đâu cho xa, quán ngon sát "nhà".
+- Concept Contemporary Saigon — Cultural Editorial & Graphic Branding.
+- Final Design Lock.
+- Homepage.
+- Food Session.
+- Fair Discovery.
+- Surprise Me.
+- Explore Map.
+- MapLibre GL JS + OpenFreeMap.
+- Vendor Profile.
+- Component Library.
+- Motion Design System.
+
+Mục tiêu là thay thế nguồn dữ liệu và hoàn thiện nghiệp vụ vận hành, không phải thay đổi trải nghiệm đã được nghiệm thu.
+
+---
+
+## 07. XỬ LÝ TỒN ĐỌNG GATE 4.2
+
+Trước hoặc trong các hạng mục phù hợp của Phase 5, xử lý:
+
+### A. Candidate Database
+
+Tách toàn bộ dữ liệu ứng viên thật khỏi public frontend bundle, kể cả bản Demo có thể được chia sẻ ra ngoài.
+
+Không chỉ ẩn dữ liệu bằng CSS, route hoặc feature flag.
+
+Dữ liệu ứng viên chỉ được truy cập thông qua cơ chế nội bộ được cấp quyền.
+
+### B. Map Legend
+
+Khắc phục tình trạng Map Legend và Vendor Quick Preview chồng lấn nhẹ tại viewport 1280px.
+
+### C. Mobile Performance
+
+Kiểm tra lại bản production build trên điều kiện mạng chậm.
+
+Không sử dụng thời gian tải Vite dev server làm đại diện cho trải nghiệm production.
+
+### D. OpenFreeMap
+
+Duy trì MapEngineAdapter và fallback danh sách/SVG.
+
+Không giả định dịch vụ miễn phí có SLA hoặc miễn phí vĩnh viễn.
+
+---
+
+# PHẦN II. PHASE 5A — DATABASE ARCHITECTURE & SUPABASE
+
+## 08. NGHIÊN CỨU VÀ THIẾT LẬP SUPABASE
+
+Tham chiếu tài liệu chính thức:
+
+https://supabase.com/docs
+
+https://supabase.com/pricing
+
+Kiểm tra tài liệu hiện hành về:
+
+- PostgreSQL.
+- Supabase Auth.
+- Row-Level Security.
+- Storage.
+- Database Functions.
+- RPC.
+- Database Migrations.
+- PostGIS.
+- API Keys.
+- Backup và khôi phục.
+- Free Plan và các giới hạn tài nguyên.
+
+Không sử dụng thông tin pricing, quota hoặc tính năng từ trí nhớ nếu chưa xác minh.
+
+Ghi nhận ngày kiểm tra và nguồn tham chiếu.
+
+Ưu tiên giải pháp phù hợp quy mô dự án sinh viên.
+
+Không tích hợp dịch vụ bổ sung nếu PostgreSQL và Supabase hiện tại đủ đáp ứng.
+
+---
+
+## 09. QUẢN LÝ MÔI TRƯỜNG
+
+Phân biệt rõ:
+
+### Local Development
+
+Phục vụ viết mã, migration và kiểm thử bằng fixtures.
+
+### Demo/Staging
+
+Phục vụ kiểm thử tích hợp và trình diễn.
+
+### Real Pilot
+
+Phục vụ một nhóm người dùng giới hạn với dữ liệu đã được xác minh.
+
+### Production
+
+Phục vụ triển khai công khai sau khi đủ điều kiện.
+
+Không dùng chung dữ liệu thử nghiệm với dữ liệu vận hành thật nếu có nguy cơ trộn lẫn.
+
+Thiết kế cấu hình môi trường phù hợp với kiến trúc hiện tại.
+
+Tiếp tục duy trì:
+
+APP_DATA_MODE=demo
+
+ENABLE_REAL_PILOT=false
+
+Không tự đổi các cấu hình này để tạo cảm giác hệ thống đã hoàn thành.
+
+Các feature flag phía frontend chỉ hỗ trợ kiểm soát trải nghiệm, không thay thế cơ chế phân quyền ở backend.
+
+---
+
+## 10. QUẢN LÝ API KEY VÀ SECRET
+
+Phân biệt:
+
+- Supabase Project URL.
+- Publishable key hoặc anon key phù hợp với phiên bản hiện hành.
+- Secret key hoặc service_role key.
+- Database connection string.
+- Database password.
+
+Frontend chỉ được sử dụng những khóa được thiết kế cho client, kết hợp với RLS và quyền truy cập phù hợp.
+
+Tuyệt đối không:
+
+- Đưa secret key vào frontend.
+- Đưa service_role key vào biến VITE_*.
+- Commit database password.
+- Commit file .env chứa bí mật.
+- In secret trong log.
+- Đưa secret vào screenshot hoặc báo cáo.
+- Yêu cầu Product Owner gửi mật khẩu hoặc secret trực tiếp qua cuộc trò chuyện.
+
+Tạo .env.example chỉ chứa tên biến và placeholder.
+
+Kiểm tra .gitignore.
+
+Nếu thiếu Supabase Project URL, khóa client hoặc quyền thiết lập project, cung cấp hướng dẫn để Product Owner tự cấu hình an toàn.
+
+Tiếp tục viết migration và kiểm thử local nếu có thể.
+
+Không tự tuyên bố đã kết nối Supabase nếu chưa kết nối thực tế.
+
+---
+
+## 11. THIẾT KẾ DATABASE SCHEMA
+
+Đối chiếu DATABASE_SCHEMA.md hiện tại trước khi xây dựng bảng mới.
+
+Mô hình dữ liệu phải hỗ trợ các thực thể sau hoặc cấu trúc tương đương đã được phê duyệt:
+
+| Thực thể | Chức năng |
+|---|---|
+| candidate_vendors | Hồ sơ ứng viên chưa công bố |
+| vendors | Hồ sơ người bán chính thức |
+| vendor_locations | Điểm bán, khu vực và độ chính xác |
+| menu_items | Món ăn, giá và đơn vị giá |
+| vendor_schedules | Lịch bán theo ngày và địa điểm |
+| food_categories | Taxonomy món ăn |
+| vendor_categories | Quan hệ người bán và danh mục |
+| verification_records | Lịch sử xác minh thông tin |
+| vendor_media | Hình ảnh và quyền sử dụng |
+| vendor_consents | Đồng thuận công bố |
+| local_stories | Câu chuyện người bán |
+| community_reports | Báo cáo cộng đồng |
+| exposure_events | Sự kiện phục vụ Fair Discovery |
+| admin_profiles | Hồ sơ quản trị |
+| role_assignments | Quyền hạn |
+| audit_logs | Lịch sử thao tác quản trị |
+| data_import_batches | Quản lý các lần nhập dữ liệu |
+
+Danh sách trên là yêu cầu về khả năng hỗ trợ, không phải mệnh lệnh tạo đúng từng bảng nếu schema hiện tại đã có cấu trúc phù hợp hơn.
+
+Không tạo bảng trùng chức năng.
+
+Không xây dựng kiến trúc quá phức tạp so với quy mô MVP.
+
+---
+
+## 12. TÍNH TOÀN VẸN DỮ LIỆU
+
+Thiết lập phù hợp:
+
+- Primary Key.
+- Foreign Key.
+- Unique Constraint.
+- Check Constraint.
+- Not Null.
+- Index.
+- Timestamp.
+- Chính sách cập nhật và xóa.
+
+Kiểm tra:
+
+- Một người bán có nhiều món.
+- Một người bán có nhiều địa điểm.
+- Một địa điểm có nhiều lịch bán.
+- Vendor ID không trùng.
+- Location ID không trùng.
+- Giá không âm.
+- Khoảng giá hợp lệ.
+- Tọa độ nằm trong phạm vi hợp lệ.
+- Không sử dụng tọa độ placeholder (0,0) làm điểm bán.
+- Các hồ sơ không có tọa độ được biểu diễn đúng bằng null hoặc trạng thái tương ứng.
+- Không có bản ghi mồ côi.
+- Không tạo lịch bán cho địa điểm không tồn tại.
+
+Không tự xóa dây chuyền dữ liệu quan trọng như báo cáo hoặc lịch sử xác minh nếu chưa có chính sách lưu trữ phù hợp.
+
+---
+
+## 13. POSTGIS & SPATIAL DATA
+
+Đánh giá khả năng sử dụng PostGIS cho:
+
+- Tọa độ điểm bán.
+- Vùng bán dự kiến.
+- Tuyến đường hoạt động.
+- Tìm kiếm theo vùng bản đồ.
+- Tính khoảng cách.
+- Spatial Index.
+- Spatial Filtering.
+
+Sử dụng hệ quy chiếu phù hợp, ưu tiên WGS84 cho tọa độ địa lý nếu tương thích với kiến trúc.
+
+Kiểm tra thứ tự longitude/latitude khi chuyển đổi giữa database và GeoJSON.
+
+Phân biệt:
+
+- verified_point.
+- estimated_address.
+- alley_address.
+- verified_area hoặc trạng thái tương đương được duyệt.
+- expected_area.
+- unverified_missing.
+- synthetic_demo.
+
+Không coi một vùng đã xác minh là tọa độ điểm chính xác.
+
+Không tạo polygon hoặc corridor từ mô tả văn bản nếu thiếu căn cứ hình học.
+
+Nếu quy mô hiện tại chưa cần xử lý không gian phức tạp phía server, giải thích phương án đơn giản hơn và khả năng mở rộng sau này.
+
+---
+
+## 14. DATABASE MIGRATIONS
+
+Quản lý toàn bộ thay đổi schema bằng migration có phiên bản.
+
+Yêu cầu:
+
+- Có thể tái tạo database từ trạng thái rỗng.
+- Có thứ tự dependency rõ ràng.
+- Có khả năng kiểm tra migration trên môi trường phát triển.
+- Có kế hoạch backup và khôi phục.
+- Không sửa thủ công database rồi không ghi lại migration.
+- Không dùng lệnh reset database từ xa hoặc xóa bảng tùy tiện.
+
+Kiểm tra migration và rollback hoặc phương án phục hồi tương ứng trước khi áp dụng vào môi trường có dữ liệu thật.
+
+Mọi thay đổi schema từ xa phải được thực hiện đúng phạm vi Product Owner cho phép.
+
+---
+
+# PHẦN III. PHASE 5B — DATA CLEANING & MIGRATION
+
+## 15. BẢO TOÀN DATABASE BÌNH THẠNH
+
+Hiện tại có 127 hồ sơ ứng viên theo báo cáo Gate 4.2.
+
+Giữ nguyên source gốc.
+
+Không chỉnh sửa hoặc xóa dữ liệu ban đầu để làm đẹp kết quả.
+
+Thiết kế pipeline:
+
+Raw Data → Data Validation → Normalization → Duplicate Review → Candidate Database → Verification → Published Database.
+
+Không tự chuyển Candidate Database thành Published Database.
+
+Không nhập 16 điểm/vùng giả lập vào dữ liệu người bán thật.
+
+Không trộn 8 hồ sơ mẫu V3.0 hoặc các fixtures khác vào Candidate Database thật.
+
+Kiểm tra số lượng thực tế trước khi import.
+
+Nếu phát hiện chênh lệch giữa 127 hồ sơ đã chuẩn hóa và spreadsheet nguồn, phải đối chiếu và giải thích rõ.
+
+---
+
+## 16. DATA CLEANING
+
+Chuẩn hóa:
+
+- Tên người bán.
+- Danh mục món.
+- Danh mục con.
+- Món đặc trưng.
+- Khoảng giá.
+- Đơn vị giá.
+- Địa chỉ.
+- Tên đường cũ/mới.
+- Viết tắt đường.
+- Mốc nhận diện.
+- Khẩu vị.
+- Khả năng tiếp cận.
+- Chỗ đỗ xe.
+- Nguồn dữ liệu.
+
+Phân biệt:
+
+- Đường đổi tên.
+- Tên viết tắt.
+- Mốc địa lý.
+- Địa chỉ trong hẻm.
+- Mô tả khu vực.
+
+Không coi D5 và FTU CSII là hai tên của cùng một tuyến đường.
+
+Không tự điền giá, tọa độ, giờ bán hoặc đánh giá còn thiếu.
+
+Nếu phát hiện bản ghi có khả năng trùng lặp, tạo danh sách cần xác minh.
+
+Không tự hợp nhất hai chi nhánh khác nhau chỉ vì trùng tên.
+
+---
+
+## 17. IMPORT PIPELINE
+
+Xây dựng công cụ nhập dữ liệu phù hợp, có thể sử dụng CSV, JSON hoặc dữ liệu đã chuyển đổi từ spreadsheet.
+
+Hỗ trợ:
+
+- Dry run.
+- Validation.
+- Import batch ID.
+- Mapping cột.
+- Phát hiện dữ liệu trùng.
+- Báo cáo lỗi theo từng dòng.
+- Import lại mà không tạo bản ghi trùng.
+- Ghi nhận nguồn dữ liệu.
+- Xử lý các bản ghi không hợp lệ.
+- Phương án khôi phục nếu import thất bại.
+
+Kết quả cần báo cáo:
+
+- Số dòng nguồn.
+- Số bản ghi hợp lệ.
+- Số bản ghi cần xem xét.
+- Số bản ghi trùng.
+- Số bản ghi bị từ chối.
+- Số bản ghi đã import.
+- Số bản ghi chưa xác minh.
+
+Không coi import thành công là xác minh thành công.
+
+Không tự động bật chế độ công bố sau import.
+
+---
+
+## 18. CANDIDATE DATABASE ISOLATION
+
+Toàn bộ hồ sơ ứng viên thật phải được lưu trữ trong khu vực nội bộ có kiểm soát truy cập.
+
+Người dùng thông thường không được:
+
+- Truy vấn danh sách ứng viên.
+- Mở hồ sơ ứng viên bằng slug.
+- Truy cập dữ liệu qua API trực tiếp.
+- Đọc dữ liệu qua frontend bundle.
+- Truy cập dữ liệu qua file static.
+- Xem dữ liệu bằng cách thay đổi tham số URL.
+- Khai thác dữ liệu thông qua RPC hoặc view có quyền quá rộng.
+
+Chỉ các vai trò được phép theo chính sách quản trị mới có thể truy cập.
+
+Nếu dùng public demo để trình diễn, sử dụng dữ liệu tổng hợp hoặc fixtures giả lập không gắn với danh tính người bán thật chưa được phép công bố.
+
+Kiểm tra cả build Demo, Staging và Production.
+
+Không coi việc ẩn một tab trên giao diện là cơ chế bảo mật dữ liệu.
+
+---
+
+# PHẦN IV. PHASE 5C — BACKEND & API INTEGRATION
+
+## 19. KIẾN TRÚC DATA PROVIDER
+
+Tái sử dụng VendorDataProvider và các interface đã có.
+
+Chuẩn bị các nguồn dữ liệu phù hợp:
+
+- Demo Data Provider.
+- Supabase Data Provider.
+- Test Data Provider nếu cần.
+
+Tách biệt logic nghiệp vụ và lớp truy xuất dữ liệu.
+
+Không xây dựng lại Food Session Engine hoặc Fair Discovery Engine chỉ vì thay đổi nguồn dữ liệu.
+
+Không viết SQL trực tiếp trong hàng loạt UI component.
+
+Không để các trang sử dụng những nguồn dữ liệu không nhất quán.
+
+Khi Supabase gặp lỗi:
+
+- Hiển thị trạng thái lỗi phù hợp.
+- Cho phép thử lại.
+- Không tự chuyển sang dữ liệu demo mà không thông báo.
+- Không khiến người dùng hiểu nhầm dữ liệu giả là dữ liệu thật.
+
+---
+
+## 20. TÍCH HỢP FOOD SESSION
+
+Kết nối Food Session với nguồn người bán đủ điều kiện công bố.
+
+Bảo toàn:
+
+- Filter Taxonomy.
+- Hard Constraints.
+- Soft Preferences.
+- Price Filtering.
+- Schedule Filtering.
+- Location Filtering.
+- Eligibility Engine.
+- Relevance Engine.
+
+Không tự thay đổi công thức hoặc trọng số.
+
+Chỉ sử dụng hồ sơ đáp ứng điều kiện theo chế độ dữ liệu hiện tại.
+
+Không lấy Candidate Database làm nguồn đề xuất công khai.
+
+Kết quả vẫn giới hạn tối đa 5 người bán khác nhau.
+
+Nếu chưa có hồ sơ thật đủ điều kiện, trả về trạng thái không có kết quả phù hợp.
+
+Không sử dụng quán giả để lấp đầy kết quả trong Real Pilot.
+
+---
+
+## 21. TÍCH HỢP FAIR DISCOVERY
+
+Chuyển cơ chế Exposure từ lưu trữ cục bộ sang lưu trữ tập trung khi môi trường và chính sách cho phép.
+
+Bảo toàn:
+
+- Fairness Policy đã phê duyệt.
+- Relevance Protection.
+- Candidate Pool đầy đủ.
+- Exposure Policy.
+- Cold Start.
+- Tie-breaking.
+- Recommendation Explanation.
+
+Phân biệt rõ:
+
+- Eligible Opportunity.
+- Selected.
+- Presented.
+- Impression.
+- Profile View.
+- Direction Click.
+
+Không đồng nhất các loại sự kiện.
+
+Không tự thay đổi công thức Exposure.
+
+Không để client tùy ý sửa Exposure của người bán.
+
+Sử dụng cơ chế xác thực, validation và kiểm soát sự kiện phù hợp.
+
+Áp dụng idempotency cho các sự kiện cần chống ghi nhận trùng.
+
+Kiểm tra việc ghi nhận sự kiện đồng thời và retry.
+
+Không import Exposure mô phỏng từ localStorage vào lịch sử Exposure thật.
+
+Dữ liệu demo, dữ liệu kiểm thử và dữ liệu Pilot phải tách biệt.
+
+Nếu cần đưa một phần thuật toán về backend để bảo vệ tính toàn vẹn, thực hiện theo hợp đồng nghiệp vụ đã duyệt và kiểm thử hồi quy đầy đủ.
+
+---
+
+## 22. TÍCH HỢP SURPRISE ME
+
+Kết nối với nguồn dữ liệu hợp lệ và Fair Discovery.
+
+Giữ nguyên:
+
+- Một lần reveal ban đầu.
+- Tối đa hai reroll.
+- Không lặp người bán trong cùng phiên.
+- Không vi phạm Hard Constraints.
+- Không cố tạo kết quả khi hết ứng viên.
+
+Không reset lượt reroll ngoài quy tắc đã phê duyệt.
+
+Kiểm tra:
+
+- Nhiều tab.
+- Refresh.
+- Request trùng.
+- Request đồng thời.
+- Mất kết nối.
+- Người bán không còn đủ điều kiện giữa các lượt.
+- Trạng thái dữ liệu thay đổi.
+
+Không bắt buộc người dùng đăng nhập để sử dụng các chức năng khám phá nếu Business Rules không yêu cầu.
+
+---
+
+## 23. TÍCH HỢP EXPLORE MAP
+
+Duy trì MapLibre GL JS + OpenFreeMap.
+
+Không thay đổi nhà cung cấp bản đồ trong Phase 5 nếu không có blocker.
+
+Thay thế nguồn dữ liệu marker demo bằng nguồn dữ liệu đã công bố khi sử dụng Real Pilot.
+
+Bảo toàn:
+
+- Map/List Synchronization.
+- Smart Map Filtering.
+- Custom Marker System.
+- Clustering.
+- Vendor Quick Preview.
+- Fit Bounds.
+- Search This Area.
+- Map State Preservation.
+- Map Legend.
+- Time-based Food Discovery.
+- Smart Local Search.
+- Street Vendor Mapping.
+- WebGL và Offline Fallback.
+
+Kiểm tra:
+
+- Hồ sơ vừa được công bố.
+- Hồ sơ vừa bị tạm ngừng.
+- Người bán thay đổi vị trí.
+- Người bán có nhiều điểm bán.
+- Người bán chưa có tọa độ.
+- Điểm bán hết hiệu lực xác minh.
+- Báo cáo dời chỗ chưa được kiểm duyệt.
+
+Không lấy tọa độ từ dữ liệu chưa xác minh rồi hiển thị như một điểm bán chính xác.
+
+Không áp dụng giới hạn 5 người bán của Food Session cho Explore Map.
+
+Không ghi nhận mọi marker trong viewport thành Fair Discovery Impression.
+
+---
+
+## 24. API CONTRACT
+
+Cập nhật API_CONTRACT.md để phản ánh implementation thực tế.
+
+Xác định:
+
+- Endpoint hoặc interface.
+- Input.
+- Output.
+- Authentication.
+- Authorization.
+- Validation.
+- Pagination.
+- Error Code.
+- Retry.
+- Timeout.
+- Idempotency.
+- Rate Limit nếu áp dụng.
+
+Phân biệt API công khai và API quản trị.
+
+Kiểm tra mọi RPC, view hoặc database function được cấp quyền truy cập.
+
+Không sử dụng database function có quyền nâng cao mà thiếu kiểm tra vai trò hoặc giới hạn phạm vi.
+
+Không trả về trường nội bộ trong API công khai nếu không cần thiết.
+
+Không lộ dữ liệu đồng thuận, ghi chú khảo sát hoặc thông tin cá nhân của người bán.
+
+---
+
+# PHẦN V. PHASE 5D — ADMIN & VERIFICATION WORKFLOW
+
+## 25. HOÀN THIỆN ADMIN DASHBOARD
+
+Phát triển giao diện quản trị thực sự từ hệ thống UI đã xây dựng ở Phase 1C.
+
+Mục tiêu là thành viên team có thể quản lý website mà không phải truy cập trực tiếp vào mã nguồn hoặc chỉnh sửa SQL hằng ngày.
+
+Các module:
+
+- Overview.
+- Candidate Database.
+- Vendor Management.
+- Menu Management.
+- Location Management.
+- Schedule Management.
+- Verification.
+- Media Management.
+- Consent Management.
+- Community Reports.
+- Local Stories.
+- Audit Logs.
+- User & Role Management.
+
+Chỉ triển khai các module thuộc phạm vi đã phê duyệt.
+
+Không phát triển dashboard Analytics nâng cao thuộc Phase 6.
+
+Các KPI chưa có dữ liệu thật phải ghi rõ trạng thái.
+
+---
+
+## 26. QUẢN LÝ HỒ SƠ ỨNG VIÊN
+
+Giao diện cần hỗ trợ:
+
+- Xem danh sách ứng viên.
+- Tìm kiếm.
+- Lọc theo danh mục.
+- Lọc theo khu vực.
+- Lọc theo trạng thái xác minh.
+- Xem dữ liệu nguồn.
+- Chỉnh sửa dữ liệu chuẩn hóa.
+- Ghi nhận thông tin thiếu.
+- Phát hiện hồ sơ có khả năng trùng.
+- Đưa hồ sơ vào hàng đợi khảo sát.
+- Từ chối hồ sơ không phù hợp.
+- Chuyển sang quy trình xác minh.
+
+Không cho phép công bố trực tiếp từ thao tác import dữ liệu hàng loạt nếu chưa đủ điều kiện.
+
+Mọi thao tác quan trọng phải được ghi nhận trong Audit Log.
+
+---
+
+## 27. VERIFICATION WORKFLOW
+
+Thiết kế quy trình tương thích với TRUST_AND_SAFETY.md và PILOT_GATE.md.
+
+Luồng tham chiếu:
+
+Candidate → Pending Verification → Under Review → Verified → Published.
+
+Các trạng thái bổ sung có thể bao gồm:
+
+- Needs Update.
+- Suspended.
+- Rejected.
+- Archived.
+
+Trạng thái và quyền chuyển đổi chính thức phải căn cứ vào Business Rules.
+
+### Xác minh thông tin
+
+Có khả năng ghi nhận:
+
+- Tên người bán.
+- Loại hình hàng quán.
+- Danh mục món.
+- Giá và đơn vị.
+- Địa chỉ.
+- Tọa độ hoặc vùng bán.
+- Mốc nhận diện.
+- Lịch bán.
+- Nguồn xác minh.
+- Người thực hiện xác minh.
+- Ngày xác minh.
+- Thời điểm cần cập nhật.
+- Đồng thuận công bố.
+- Quyền sử dụng hình ảnh.
+
+Không tự đánh dấu Verified chỉ vì form đã được điền đầy đủ.
+
+Không coi việc xác minh vị trí là chứng nhận chất lượng hoặc an toàn thực phẩm.
+
+---
+
+## 28. VENDOR LOCATION MANAGEMENT
+
+Đây là module đặc biệt quan trọng để vận hành Explore Map.
+
+Cho phép người được cấp quyền:
+
+- Tạo điểm bán.
+- Nhập tọa độ khảo sát.
+- Kiểm tra vị trí trên bản đồ.
+- Cập nhật địa chỉ.
+- Cập nhật mốc nhận diện.
+- Tạo nhiều điểm bán cho cùng người bán.
+- Gắn lịch bán với từng địa điểm.
+- Ghi nhận độ chính xác vị trí.
+- Ghi nhận nguồn xác minh.
+- Ghi nhận ngày xác minh.
+- Tạm ngừng một điểm bán.
+- Đưa thông tin dời chỗ vào quy trình kiểm tra.
+
+Có thể cho phép chỉnh sửa marker trong Admin Map nếu phù hợp.
+
+Tuy nhiên, việc kéo marker đến một vị trí mới không đồng nghĩa với xác minh thực địa.
+
+Không tự chuyển thành verified_point chỉ vì Admin đã chọn một điểm trên bản đồ.
+
+Phải có bước xác minh và lưu bằng chứng theo chính sách.
+
+---
+
+## 29. PUBLICATION GATE
+
+Trước khi công bố người bán, kiểm tra các điều kiện bắt buộc đã được phê duyệt.
+
+Có thể bao gồm:
+
+- Hồ sơ đủ điều kiện.
+- Nguồn thông tin phù hợp.
+- Dữ liệu cần thiết đã được xác minh.
+- Đồng thuận công bố còn hiệu lực nếu được yêu cầu.
+- Hình ảnh đủ quyền sử dụng.
+- Không có blocker về quyền riêng tư.
+- Không có trạng thái tạm ngừng công bố.
+- Có quyết định của người được cấp quyền.
+
+Không để frontend tự quyết định rằng một hồ sơ đã đủ điều kiện công bố.
+
+Kiểm tra điều kiện tại backend.
+
+Mọi thao tác công bố hoặc gỡ công bố cần có Audit Log.
+
+Khi một hồ sơ bị gỡ công bố, các API, bộ lọc, Food Session, Surprise Me và Explore Map phải phản ánh trạng thái mới theo quy tắc đồng bộ đã được duyệt.
+
+---
+
+## 30. COMMUNITY REPORT MODERATION
+
+Kết nối chức năng báo cáo cộng đồng với Supabase.
+
+Các loại báo cáo theo phạm vi đã duyệt có thể gồm:
+
+- Quán nghỉ bán.
+- Quán đã dời chỗ.
+- Không tìm thấy quán.
+- Sai giá.
+- Sai lịch bán.
+- Sai thông tin món ăn.
+- Các loại khác đã được phê duyệt.
+
+Luồng xử lý:
+
+Submitted → Pending Review → Under Review → Verified/Rejected → Resolved.
+
+Không tự động dùng báo cáo cộng đồng để cập nhật thông tin chính thức.
+
+Người kiểm duyệt có thể:
+
+- Xem nội dung báo cáo.
+- Xem người bán liên quan.
+- Xem lịch sử báo cáo.
+- Kiểm tra bằng chứng.
+- Yêu cầu xác minh lại.
+- Chấp nhận hoặc từ chối.
+- Cập nhật thông tin sau xác minh.
+- Ghi nhận lý do xử lý.
+
+Báo cáo chưa kiểm duyệt không được tự động trở thành thông tin công khai gây ảnh hưởng người bán.
+
+Thiết lập validation, giới hạn gửi và biện pháp chống spam phù hợp.
+
+Không yêu cầu người báo cáo cung cấp dữ liệu cá nhân không cần thiết.
+
+---
+
+## 31. MEDIA & CONSENT MANAGEMENT
+
+Sử dụng Supabase Storage hoặc giải pháp phù hợp đã được phê duyệt.
+
+Phân biệt:
+
+- Ảnh được phép công bố.
+- Ảnh khảo sát nội bộ.
+- Bằng chứng xác minh.
+- Tài liệu đồng thuận.
+- Ảnh demo.
+
+Không đưa tài liệu đồng thuận, ảnh khảo sát nhạy cảm hoặc bằng chứng nội bộ vào public bucket.
+
+Chỉ công bố ảnh đã đáp ứng điều kiện sử dụng.
+
+Kiểm tra:
+
+- Loại file.
+- Kích thước.
+- Quyền truy cập.
+- Quyền upload.
+- Quyền xóa.
+- Metadata.
+- Khả năng thu hồi quyền công bố.
+
+Không lưu dữ liệu cá nhân trong đường dẫn file công khai.
+
+Không tự sử dụng ảnh lấy từ Google Maps hoặc mạng xã hội như ảnh thuộc quyền sở hữu của dự án.
+
+---
+
+## 32. AUDIT LOGS
+
+Ghi nhận các thao tác quản trị quan trọng:
+
+- Import dữ liệu.
+- Tạo người bán.
+- Sửa hồ sơ.
+- Sửa giá.
+- Thay đổi tọa độ.
+- Thay đổi lịch bán.
+- Xác minh.
+- Công bố.
+- Gỡ công bố.
+- Kiểm duyệt báo cáo.
+- Thay đổi quyền hạn.
+
+Mỗi sự kiện cần có thông tin phù hợp:
+
+- Event ID.
+- Actor ID.
+- Action.
+- Target ID.
+- Timestamp.
+- Kết quả.
+- Lý do nếu cần.
+- Thông tin thay đổi cần thiết.
+
+Không ghi secret hoặc dữ liệu nhạy cảm không cần thiết vào audit log.
+
+Người dùng thông thường không được xem Audit Log nội bộ.
+
+Người quản trị không được tùy ý sửa hoặc xóa lịch sử thao tác ngoài chính sách lưu trữ được phê duyệt.
+
+---
+
+# PHẦN VI. PHASE 5E — AUTHENTICATION, SECURITY & DATA INTEGRITY
+
+## 33. AUTHENTICATION
+
+Sử dụng Supabase Auth hoặc cơ chế tương thích được phê duyệt.
+
+Phân biệt:
+
+### Người dùng thông thường
+
+Có thể sử dụng:
+
+- Food Session.
+- Surprise Me.
+- Explore Map.
+- Vendor Profile.
+- Các chức năng công khai khác.
+
+Không bắt buộc đăng nhập để khám phá quán ăn.
+
+### Người quản trị
+
+Phải xác thực để truy cập các chức năng quản trị.
+
+Không công khai tài khoản Admin mặc định.
+
+Không tự tạo tài khoản quản trị với mật khẩu yếu.
+
+Không cho người dùng tự cấp quyền Admin.
+
+Xác định quy trình đăng nhập, đăng xuất, hết hạn phiên và thu hồi quyền.
+
+Ưu tiên sử dụng tài khoản riêng cho từng thành viên quản trị thay vì chia sẻ một tài khoản chung.
+
+---
+
+## 34. ROLE-BASED ACCESS CONTROL
+
+Đối chiếu mô hình phân quyền trong SECURITY.md.
+
+Có thể tham chiếu các nhóm vai trò:
+
+- Product Owner.
+- Administrator.
+- Data Editor.
+- Field Verifier.
+- Moderator.
+- Viewer.
+
+Không tự áp đặt sáu vai trò trên nếu quy mô MVP chỉ cần một mô hình đơn giản hơn.
+
+Đề xuất ma trận quyền theo các thao tác:
+
+- Xem Candidate Database.
+- Chỉnh sửa hồ sơ.
+- Xác minh dữ liệu.
+- Công bố.
+- Gỡ công bố.
+- Kiểm duyệt báo cáo.
+- Quản lý người dùng.
+- Xem Audit Logs.
+
+Áp dụng nguyên tắc quyền tối thiểu cần thiết.
+
+Không dựa vào việc ẩn nút bấm trên UI để ngăn hành động trái quyền.
+
+Kiểm tra quyền ở backend đối với mọi thao tác nhạy cảm.
+
+---
+
+## 35. ROW-LEVEL SECURITY
+
+RLS là yêu cầu bắt buộc đối với các bảng được truy cập thông qua API công khai của Supabase.
+
+Xây dựng chính sách theo nguyên tắc mặc định không cấp quyền cho những thao tác không được phép.
+
+Ma trận quyền tham chiếu:
+
+| Dữ liệu | Người dùng công khai | Quản trị được cấp quyền |
+|---|---|---|
+| Candidate Database | Không truy cập | Theo quyền |
+| Published Vendors | Đọc hồ sơ đủ điều kiện | Theo quyền |
+| Vendor Locations | Đọc thông tin được phép công bố | Theo quyền |
+| Menu Items | Đọc thông tin được phép công bố | Theo quyền |
+| Vendor Consents | Không truy cập | Giới hạn |
+| Verification Records | Không truy cập bản ghi nội bộ | Theo quyền |
+| Community Reports | Gửi qua cơ chế được phép, không đọc danh sách nội bộ | Theo quyền |
+| Exposure Events | Không đọc hoặc sửa dữ liệu nội bộ tùy ý | Qua cơ chế nghiệp vụ |
+| Audit Logs | Không truy cập | Giới hạn |
+| Role Assignments | Không tự sửa quyền | Theo quyền |
+
+Chính sách cụ thể phải được kiểm thử.
+
+Không chỉ bật RLS rồi mặc định hệ thống đã an toàn.
+
+Kiểm tra:
+
+- Quyền SELECT.
+- Quyền INSERT.
+- Quyền UPDATE.
+- Quyền DELETE.
+- Column-level exposure.
+- Views.
+- Database Functions.
+- RPC.
+- Storage Policies.
+- Quyền mặc định của schema.
+
+Đặc biệt kiểm tra khả năng truy cập gián tiếp qua quan hệ giữa các bảng.
+
+---
+
+## 36. SECURITY TESTING
+
+Thực hiện kiểm thử trong môi trường được phép.
+
+Kiểm tra tối thiểu:
+
+### Anonymous User
+
+- Đọc người bán đã công bố.
+- Không đọc Candidate Database.
+- Không đọc tài liệu đồng thuận.
+- Không truy cập Audit Log.
+- Không thay đổi giá hoặc tọa độ.
+- Không tự cấp quyền Admin.
+
+### Authenticated Non-admin
+
+- Không truy cập dữ liệu quản trị.
+- Không xác minh hoặc công bố người bán.
+- Không thay đổi quyền của bản thân.
+- Không đọc báo cáo nội bộ trái quyền.
+
+### Authorized Admin/Editor
+
+- Chỉ thực hiện đúng thao tác được cấp quyền.
+- Không vượt quyền giữa các vai trò.
+- Mọi hành động nhạy cảm được ghi nhận.
+
+### Backend và Database
+
+- Kiểm tra truy cập API trực tiếp.
+- Kiểm tra truy cập hồ sơ bằng ID hoặc slug khác.
+- Kiểm tra input không hợp lệ.
+- Kiểm tra mass assignment.
+- Kiểm tra sửa trạng thái công bố trái quyền.
+- Kiểm tra request trùng.
+- Kiểm tra injection theo kiến trúc thực tế.
+- Kiểm tra rò rỉ secret.
+- Kiểm tra Storage access.
+- Kiểm tra build artifact.
+
+Không chỉ kiểm thử qua giao diện website.
+
+Phải kiểm thử khả năng truy cập trực tiếp vào Supabase bằng quyền anon, quyền người dùng thường và quyền quản trị tương ứng.
+
+---
+
+## 37. DATA INTEGRITY & CONCURRENCY
+
+Kiểm tra:
+
+- Hai người quản trị sửa cùng một hồ sơ.
+- Hai lần import cùng dữ liệu.
+- Người bán bị gỡ công bố khi đang được đề xuất.
+- Nhiều báo cáo cộng đồng cùng lúc.
+- Exposure event được gửi lại.
+- Request bị mất kết nối giữa giao dịch.
+- Thao tác công bố chưa hoàn thành.
+- Cập nhật nhiều bảng liên quan.
+- Hồ sơ bị thay đổi khi người dùng đang xem bản đồ.
+
+Sử dụng transaction, constraint, idempotency hoặc cơ chế phù hợp để bảo vệ tính toàn vẹn.
+
+Không để hồ sơ xuất hiện ở trạng thái công bố một phần do lỗi cập nhật.
+
+Không chấp nhận dữ liệu trùng hoặc không hợp lệ chỉ để giữ UI hoạt động.
+
+---
+
+## 38. PRIVACY & DATA GOVERNANCE
+
+Bảo toàn các yêu cầu quyền riêng tư từ Gate 4.2.
+
+Kiểm tra:
+
+- Tọa độ GPS người dùng.
+- Map Center.
+- Search Area Bounds.
+- Session Storage.
+- Local Storage.
+- URL chia sẻ.
+- Outbound Network Requests.
+- Analytics Event.
+- Database Logs.
+
+Không lưu tọa độ cá nhân chính xác nếu không có mục đích và căn cứ phù hợp.
+
+Đánh giá việc nhà cung cấp bản đồ có thể suy ra khu vực đang xem từ các yêu cầu tile hoặc dữ liệu mạng.
+
+Không tuyên bố nhà cung cấp hoàn toàn không nhận được thông tin vị trí nếu chưa kiểm chứng.
+
+Không xây dựng fingerprinting để theo dõi người dùng.
+
+Chuẩn bị quy trình xử lý:
+
+- Yêu cầu sửa thông tin người bán.
+- Yêu cầu gỡ công bố.
+- Thu hồi đồng thuận.
+- Dữ liệu hết hiệu lực.
+- Sự cố truy cập trái quyền.
+
+Đối chiếu các yêu cầu pháp lý hiện hành liên quan trước khi kích hoạt Pilot thật.
+
+Không tuyên bố tuân thủ pháp lý tuyệt đối chỉ vì các bài kiểm thử kỹ thuật đạt PASS.
+
+---
+
+## 39. BACKUP & RECOVERY
+
+Xây dựng phương án bảo vệ dữ liệu.
+
+Kiểm tra khả năng:
+
+- Export database.
+- Backup dữ liệu.
+- Khôi phục.
+- Tái tạo schema.
+- Khôi phục sau migration lỗi.
+- Khôi phục sau thao tác quản trị sai.
+
+Xác minh khả năng backup của gói Supabase được sử dụng theo tài liệu chính thức.
+
+Không giả định mọi gói đều có khả năng phục hồi giống nhau.
+
+Không tự xóa hoặc ghi đè dữ liệu thật để kiểm tra recovery.
+
+Thực hiện thử nghiệm khôi phục trên môi trường cô lập.
+
+---
+
+## 40. PERFORMANCE & COST CONTROL
+
+Kiểm tra:
+
+- Database query latency.
+- Index usage.
+- Pagination.
+- Spatial Query.
+- API response time.
+- Số request.
+- Bundle size.
+- Map loading.
+- Mobile performance.
+- Storage usage.
+
+Sử dụng dữ liệu giả lập để kiểm thử với các quy mô phù hợp, chẳng hạn:
+
+- 30 người bán.
+- 127 người bán.
+- 300 người bán.
+- 1.000 người bán.
+
+Không coi đây là số lượng người bán thật.
+
+Kiểm tra truy vấn tránh lỗi N+1.
+
+Không tải toàn bộ dữ liệu nội bộ về frontend chỉ để thực hiện tìm kiếm.
+
+Chuẩn bị kế hoạch theo dõi quota Supabase và OpenFreeMap.
+
+Không tự nâng cấp gói dịch vụ.
+
+Phân biệt kết quả kiểm thử local, staging và production.
+
+---
+
+# PHẦN VII. GATE 5.1 — BACKEND READINESS APPROVAL
+
+## 41. ĐIỀU KIỆN NGHIỆM THU BACKEND
+
+Sau Phase 5A–5E, chỉ đề nghị nghiệm thu khi:
+
+- Database Schema có migration thực tế.
+- Supabase đã được kết nối trong môi trường được cấp phép.
+- Candidate Database đã được cô lập đúng chính sách.
+- Import pipeline hoạt động.
+- API tích hợp đúng.
+- Admin Authentication hoạt động.
+- Admin Dashboard có nghiệp vụ thật.
+- Verification Workflow hoạt động.
+- Community Report Moderation hoạt động.
+- RLS được kiểm thử bằng các vai trò khác nhau.
+- Không có secret trong frontend hoặc repository.
+- Food Session không bị suy giảm.
+- Fair Discovery không bị suy giảm.
+- Surprise Me không bị suy giảm.
+- Explore Map không bị suy giảm.
+- Final Design Lock được bảo toàn.
+- Có kế hoạch backup và phục hồi.
+- Không còn lỗi P0/P1 trong phạm vi Phase 5A–5E.
+
+Nếu chưa có quyền truy cập Supabase thật, phải phân biệt:
+
+- Migration và integration đã hoàn thiện local.
+- Kết nối Supabase chưa xác minh.
+- Các blocker còn tồn tại.
+
+Không tuyên bố backend đã sẵn sàng nếu mới kiểm thử bằng mock.
+
+Kết luận một trong hai trạng thái:
+
+NOT READY FOR GATE 5.1.
+
+READY FOR GATE 5.1 REVIEW.
+
+Dừng lại để Product Owner phê duyệt.
+
+Chưa kích hoạt Real Pilot.
+
+---
+
+# PHẦN VIII. PHASE 5F — REAL PILOT ACTIVATION
+
+Chỉ thực hiện kích hoạt thật sau khi Gate 5.1 và các điều kiện trong PILOT_GATE.md được phê duyệt.
+
+Không mặc định hoàn thành Phase 5E đồng nghĩa với được phép kích hoạt Pilot.
+
+---
+
+## 42. DỮ LIỆU KHẢO SÁT THỰC ĐỊA
+
+Ưu tiên các người bán quanh FTU CSII thuộc phạm vi pilot đã được phê duyệt.
+
+Product Owner có thể lựa chọn một tập nhỏ, chẳng hạn 10–15 người bán, để thử nghiệm ban đầu.
+
+Đây là quy mô đề xuất, không phải ngưỡng bắt buộc thay thế PILOT_GATE.md.
+
+Mỗi hồ sơ cần có những thông tin và bằng chứng đáp ứng quy định:
+
+- Vendor ID.
+- Tên quán.
+- Loại hình.
+- Danh mục món ăn.
+- Giá và đơn vị.
+- Địa chỉ.
+- Tọa độ nếu có.
+- Location Precision.
+- Mốc nhận diện.
+- Lịch bán.
+- Nguồn xác minh.
+- Người xác minh.
+- Ngày xác minh.
+- Hình ảnh đủ quyền sử dụng.
+- Đồng thuận công bố theo chính sách.
+
+Không cần xác minh toàn bộ 127 hồ sơ để chạy Pilot giới hạn nếu các điều kiện Pilot chính thức cho phép sử dụng một tập nhỏ.
+
+Không tự tạo bằng chứng khảo sát thực địa.
+
+Không chuyển dữ liệu demo thành hồ sơ thật.
+
+---
+
+## 43. KÍCH HOẠT REAL PILOT MODE
+
+Chỉ thực hiện sau khi Product Owner phê duyệt.
+
+Kiểm tra:
+
+- Điều kiện trong PILOT_GATE.md.
+- Dữ liệu đã được xác minh.
+- Hồ sơ được phép công bố.
+- Quyền riêng tư.
+- Bảo mật.
+- Quy trình xử lý sự cố.
+- Khả năng tạm dừng Pilot.
+- Khả năng gỡ công bố.
+- Phương án hỗ trợ người dùng.
+- Các kiểm tra bảo mật và ghi nhận sự kiện tối thiểu cần thiết trước Pilot.
+
+Không trì hoãn các yêu cầu bảo mật bắt buộc đến Phase 6.
+
+Phase 6 có thể phát triển Analytics và kiểm định bảo mật nâng cao, nhưng Real Pilot phải đáp ứng điều kiện bảo mật ngay từ thời điểm kích hoạt.
+
+Chỉ bật ENABLE_REAL_PILOT=true khi được phê duyệt.
+
+Cấu hình APP_DATA_MODE tương ứng theo đặc tả hiện hành.
+
+Không trộn dữ liệu Demo với dữ liệu thật.
+
+---
+
+## 44. MỞ KHÓA CHỨC NĂNG CHỈ ĐƯỜNG GOOGLE MAPS
+
+Đây là hạng mục nghiệm thu bắt buộc có điều kiện của Phase 5F.
+
+Hiện tại nút Chỉ đường Google Maps bị khóa theo D14.
+
+Không xóa hoặc vô hiệu hóa Business Rule D14 chỉ để mở nút.
+
+Thay vào đó, triển khai cơ chế xác định đủ điều kiện chỉ đường.
+
+Nút chỉ đường chỉ hoạt động khi:
+
+1. Hệ thống đang ở chế độ Pilot hoặc chế độ thật được phép.
+2. Người bán đủ điều kiện công bố.
+3. Điểm bán có precision_level phù hợp với D14, hiện là verified_point.
+4. Tọa độ hợp lệ.
+5. Tọa độ không phải fixture hoặc placeholder.
+6. Bằng chứng xác minh đáp ứng chính sách.
+7. Hồ sơ và điểm bán không bị tạm ngừng hoặc hết hiệu lực theo quy định.
+
+Nếu các điều kiện không được đáp ứng, nút phải ở trạng thái phù hợp và giải thích lý do cho người dùng.
+
+Không hiển thị mã nội bộ D14 như một thông báo chính trên website công khai.
+
+Thay bằng nội dung dễ hiểu, chẳng hạn:
+
+- Vị trí đang được xác minh.
+- Chưa có tọa độ chính xác để chỉ đường.
+- Điểm bán cần cập nhật thông tin.
+- Chức năng chỉ đường chưa khả dụng trong bản demo.
+
+### Google Maps URLs
+
+Ưu tiên mở ứng dụng Google Maps thông qua liên kết chỉ đường hợp lệ thay vì tích hợp Routing API trả phí nếu không cần thiết.
+
+Tham chiếu tài liệu chính thức:
+
+https://developers.google.com/maps/documentation/urls/get-started
+
+Cấu trúc tham chiếu:
+
+https://www.google.com/maps/dir/?api=1&destination=LATITUDE,LONGITUDE
+
+Mã hóa tham số đúng cách.
+
+Kiểm tra URL và dữ liệu trước khi mở.
+
+Không đưa tọa độ chính xác của người dùng vào URL chia sẻ.
+
+Có thể để Google Maps xác định điểm xuất phát theo quyền vị trí của ứng dụng đó.
+
+Không tự phát sinh dịch vụ trả phí.
+
+---
+
+## 45. CHỈ ĐƯỜNG DÀNH CHO HÀNG RONG
+
+Đối với người bán có nhiều điểm bán theo lịch:
+
+- Chọn đúng Location ID.
+- Kiểm tra khung giờ người dùng quan tâm.
+- Hiển thị điểm bán dự kiến.
+- Giải thích giới hạn thông tin.
+- Chỉ mở chỉ đường đến điểm bán đủ điều kiện theo D14.
+
+Không dẫn đường tới tất cả các điểm bán như thể người bán đang có mặt ở mọi nơi.
+
+Đối với expected_area hoặc khu vực chưa có tọa độ điểm xác minh:
+
+- Hiển thị mô tả khu vực.
+- Hiển thị mốc nhận diện nếu có.
+- Không mở chỉ đường tới pin chính xác giả tạo.
+
+Không tuyên bố theo dõi GPS hàng rong theo thời gian thực.
+
+---
+
+## 46. PILOT SMOKE TEST
+
+Sau khi được phê duyệt kích hoạt Pilot, kiểm tra:
+
+### Hành trình 1
+
+Người dùng mở website, tìm món, nhận đề xuất thật và mở Vendor Profile.
+
+### Hành trình 2
+
+Người dùng mở Explore Map, chọn marker thật và bấm chỉ đường Google Maps.
+
+### Hành trình 3
+
+Người dùng khám phá người bán có nhiều điểm bán theo lịch.
+
+### Hành trình 4
+
+Người dùng báo cáo một thông tin sai, báo cáo được lưu vào hàng đợi kiểm duyệt thật.
+
+### Hành trình 5
+
+Người quản trị xem và xử lý báo cáo.
+
+### Hành trình 6
+
+Người quản trị cập nhật giá, lịch bán hoặc vị trí theo quy trình xác minh.
+
+### Hành trình 7
+
+Người quản trị gỡ công bố một hồ sơ và kiểm tra hồ sơ không còn xuất hiện trên API và các chức năng công khai.
+
+### Hành trình 8
+
+Tắt Pilot bằng cơ chế được phê duyệt và xác minh hệ thống không tiếp tục cung cấp dữ liệu ngoài phạm vi cho phép.
+
+Không tạo báo cáo hoặc hành động thử nghiệm ảnh hưởng người bán thật khi chưa được phép.
+
+Không coi smoke test là thay thế cho toàn bộ kiểm thử thực địa Phase 7.
+
+---
+
+## 47. XỬ LÝ KHI CHƯA CÓ DỮ LIỆU THỰC ĐỊA
+
+Nếu Phase 5A–5E đã hoàn thành nhưng team chưa khảo sát:
+
+- Không bịa tọa độ.
+- Không tạo đồng thuận giả.
+- Không tự đánh dấu Verified.
+- Không công bố 127 hồ sơ ứng viên.
+- Không mở chỉ đường cho quán chưa đủ điều kiện.
+- Không kích hoạt Real Pilot.
+
+Vẫn phải hoàn thành:
+
+- Backend.
+- Database.
+- Admin.
+- Verification Workflow.
+- Publication Gate.
+- Điều kiện bật chỉ đường.
+- Các bài kiểm thử bằng fixtures.
+- Cơ chế kích hoạt và tạm dừng Pilot.
+
+Kết luận:
+
+BACKEND READY — PILOT BLOCKED BY FIELD VERIFICATION.
+
+Cho phép Product Owner nghiệm thu riêng phần backend đã hoàn thành.
+
+Không tự tuyên bố Real Pilot đã hoạt động.
+
+---
+
+# PHẦN IX. KIỂM THỬ VÀ NGHIỆM THU
+
+## 48. KIỂM THỬ BẮT BUỘC
+
+### Database Tests
+
+- Migration.
+- Constraints.
+- Foreign Keys.
+- Duplicate Prevention.
+- Import Idempotency.
+- Data Integrity.
+- Spatial Data.
+- Schedule Data.
+
+### Security Tests
+
+- Authentication.
+- RBAC.
+- RLS.
+- Direct API Access.
+- Storage Policies.
+- Secret Scanning.
+- Candidate Isolation.
+- Unauthorized Publication.
+- Unauthorized Role Modification.
+
+### Business Logic Tests
+
+- Food Session.
+- Hard Constraints.
+- Relevance.
+- Fair Discovery.
+- Exposure.
+- Surprise Me.
+- Reroll.
+- Vendor Eligibility.
+- Publication Rules.
+
+### Map Tests
+
+- Verified Marker.
+- Missing Coordinates.
+- Placeholder Coordinates.
+- Location Precision.
+- Multiple Locations.
+- Schedule Filtering.
+- Map/List Synchronization.
+- Google Maps URL.
+- D14 Navigation Guard.
+- Fallback.
+
+### Admin Tests
+
+- Import.
+- Edit.
+- Verification.
+- Publication.
+- Unpublication.
+- Moderation.
+- Audit Logging.
+- Permission Denied.
+
+### Regression Tests
+
+Chạy toàn bộ 56 bài test cũ nếu vẫn tồn tại trong repository, cùng tất cả bài test mới.
+
+Kiểm tra Homepage, thiết kế, Food Session, Fair Discovery, Surprise Me, Explore Map và Vendor Profile.
+
+Không xóa hoặc làm yếu bài test để đạt PASS.
+
+Không tự tạo expected output từ chính hàm đang được kiểm thử.
+
+---
+
+## 49. ACCEPTANCE CRITERIA
+
+| ID | Tiêu chí |
+|---|---|
+| P5-01 | Schema và migration có thể kiểm chứng |
+| P5-02 | Supabase được kết nối trong môi trường được phép |
+| P5-03 | Secret không bị công bố |
+| P5-04 | Candidate Database được cô lập |
+| P5-05 | Import không tạo trùng lặp ngoài ý muốn |
+| P5-06 | Dữ liệu gốc được bảo toàn |
+| P5-07 | Không tự xác minh hồ sơ ứng viên |
+| P5-08 | Food Session tích hợp đúng nguồn dữ liệu |
+| P5-09 | Fair Discovery bảo toàn công thức đã duyệt |
+| P5-10 | Exposure không bị ghi nhận trùng trái đặc tả |
+| P5-11 | Surprise Me bảo toàn giới hạn reroll |
+| P5-12 | Explore Map không sử dụng tọa độ thiếu căn cứ |
+| P5-13 | Admin Authentication hoạt động |
+| P5-14 | RBAC hoạt động đúng |
+| P5-15 | RLS được kiểm thử thực tế |
+| P5-16 | Verification Workflow hoạt động |
+| P5-17 | Publication Gate được thực thi ở backend |
+| P5-18 | Community Report Moderation hoạt động |
+| P5-19 | Audit Logs ghi nhận thao tác quan trọng |
+| P5-20 | Không lộ dữ liệu nội bộ qua API |
+| P5-21 | Không lộ Candidate Database qua public bundle |
+| P5-22 | Có phương án backup và phục hồi |
+| P5-23 | Có cơ chế kiểm soát quota và chi phí |
+| P5-24 | Có cơ chế chỉ đường Google Maps đúng D14 |
+| P5-25 | Chỉ kích hoạt chỉ đường cho hồ sơ đủ điều kiện |
+| P5-26 | Có cơ chế kích hoạt và tạm dừng Pilot |
+| P5-27 | Pilot thật chỉ hoạt động sau phê duyệt |
+| P5-28 | Final Design Lock được bảo toàn |
+| P5-29 | Không làm suy giảm Phase 2–4 |
+| P5-30 | Có bằng chứng kiểm thử và không còn lỗi P0/P1 |
+
+Trạng thái:
+
+- PASS.
+- PARTIAL.
+- FAIL.
+- NOT VERIFIED.
+- BLOCKED.
+- DEFERRED nếu có căn cứ.
+
+Không đánh dấu PASS đối với chức năng mới chỉ hoạt động bằng mock.
+
+Phân biệt nghiệm thu khả năng kỹ thuật mở chỉ đường với việc chỉ đường đã được kích hoạt cho người bán thật.
+
+---
+
+## 50. RUBRIC KIỂM ĐỊNH
+
+| Tiêu chí | Trọng số |
+|---|---:|
+| Database Architecture & Data Integrity | 15 |
+| Data Cleaning & Migration | 10 |
+| Backend Integration | 15 |
+| Authentication, RBAC & RLS | 20 |
+| Admin & Verification Workflow | 15 |
+| Map & Real Pilot Readiness | 10 |
+| Regression & Technical QA | 10 |
+| Documentation & Maintainability | 5 |
+| Tổng | 100 |
+
+Mục tiêu đề xuất: tối thiểu 90/100.
+
+Không dùng điểm cao ở các tiêu chí khác để bù trừ lỗi bảo mật, rò rỉ dữ liệu, truy cập trái quyền hoặc công bố hồ sơ chưa xác minh.
+
+Không tự phê duyệt điểm nghiệm thu cuối cùng.
+
+---
+
+## 51. TÀI LIỆU BÀN GIAO
+
+Ưu tiên cập nhật tài liệu hiện có.
+
+Các nội dung cần được tài liệu hóa:
+
+- SUPABASE_SETUP.md
+- DATABASE_SCHEMA.md
+- DATABASE_MIGRATION_GUIDE.md
+- DATA_IMPORT_SPEC.md
+- DATA_IMPORT_REPORT.md
+- API_CONTRACT.md
+- AUTHENTICATION_SPEC.md
+- ROLE_PERMISSION_MATRIX.md
+- RLS_POLICY_MATRIX.md
+- ADMIN_USER_GUIDE.md
+- VERIFICATION_WORKFLOW.md
+- PUBLICATION_POLICY.md
+- REPORT_MODERATION_WORKFLOW.md
+- BACKUP_RECOVERY_PLAN.md
+- SECURITY_TEST_REPORT.md
+- REAL_PILOT_ACTIVATION_GUIDE.md
+- MAP_NAVIGATION_POLICY.md
+- PHASE_5_HANDOFF.md
+- DECISIONS.md
+- CHANGELOG.md
+
+Không tạo file trùng lặp chỉ vì tên được liệt kê.
+
+Tài liệu phải phản ánh implementation thực tế.
+
+Không ghi password, secret hoặc connection string nhạy cảm vào tài liệu.
+
+---
+
+## 52. BÁO CÁO KẾT QUẢ BẮT BUỘC
+
+Trả lời bằng tiếng Việt.
+
+Báo cáo theo cấu trúc:
+
+### A. Điều kiện đầu vào
+
+Tài liệu thực sự đã đọc, trạng thái phê duyệt và blocker.
+
+### B. Database Architecture
+
+Schema, bảng, quan hệ, constraints, index và migration.
+
+### C. Supabase Setup
+
+Môi trường đã kết nối, giới hạn, cấu hình cần Product Owner thực hiện.
+
+### D. Data Migration
+
+Số lượng dữ liệu nguồn, ứng viên đã import, lỗi và dữ liệu cần xác minh.
+
+### E. Backend Integration
+
+Food Session, Fair Discovery, Surprise Me, Vendor Profile và Explore Map.
+
+### F. Admin Dashboard
+
+Các chức năng có thể thực hiện bằng dữ liệu thật hoặc môi trường staging.
+
+### G. Verification Workflow
+
+Quy trình xác minh, cập nhật, công bố và gỡ công bố.
+
+### H. Security
+
+Authentication, RBAC, RLS, Storage, API và kết quả kiểm thử truy cập trái quyền.
+
+### I. Map Navigation
+
+Cách mở chỉ đường Google Maps, điều kiện D14 và trạng thái kích hoạt.
+
+### J. Pilot Readiness
+
+Số hồ sơ đủ điều kiện, số điểm bán xác minh và những điều kiện còn thiếu.
+
+### K. Technical QA
+
+Build, lint, type check, unit test, integration test và browser test.
+
+### L. Remaining Issues
+
+Lỗi, blocker, chi phí, giới hạn và dependency.
+
+### M. Product Owner Handoff
+
+Hướng dẫn sử dụng Admin Dashboard, xác minh người bán, nhập tọa độ và công bố hồ sơ.
+
+Không bịa đặt dữ liệu hoặc kết quả kiểm thử.
+
+---
+
+## 53. GATE 5.2 — PHASE 5 APPROVAL
+
+Phân biệt ba trường hợp:
+
+### Trường hợp A
+
+NOT READY FOR PHASE 6.
+
+Sử dụng khi còn blocker backend, bảo mật hoặc nghiệp vụ nghiêm trọng.
+
+### Trường hợp B
+
+BACKEND READY — PILOT NOT ACTIVATED.
+
+Sử dụng khi backend, database và quản trị đã sẵn sàng nhưng chưa đủ dữ liệu hoặc chưa được phê duyệt Pilot.
+
+Product Owner có thể quyết định tiếp tục phát triển Analytics bằng dữ liệu kiểm thử trong Phase 6 mà không cần kích hoạt Pilot.
+
+### Trường hợp C
+
+READY FOR PHASE 6 — CONTROLLED PILOT ACTIVE.
+
+Chỉ sử dụng khi Real Pilot đã được phê duyệt và kích hoạt thực tế, các điều kiện dữ liệu và bảo mật đều được đáp ứng.
+
+Không mặc định mọi chức năng production đã được triển khai công khai chỉ vì Controlled Pilot hoạt động.
+
+Không tự chuyển sang Phase 6.
+
+---
+
+## 54. LỆNH THỰC THI CUỐI CÙNG
+
+BẮT ĐẦU PHASE 5.
+
+Tiếp tục phát triển GÓC ĂN NGON từ kết quả đã được nghiệm thu ở Gate 4.2.
+
+Trong lượt thực thi hiện tại:
+
+1. Kiểm tra điều kiện đầu vào.
+2. Đọc tài liệu và source code.
+3. Xử lý các tồn đọng từ Gate 4.2.
+4. Thiết kế và triển khai Database Schema.
+5. Thiết lập Supabase trong phạm vi được cấp phép.
+6. Xây dựng Data Migration.
+7. Cô lập Candidate Database.
+8. Tích hợp backend.
+9. Hoàn thiện Admin Dashboard.
+10. Xây dựng Verification Workflow.
+11. Hoàn thiện Authentication, RBAC và RLS.
+12. Kiểm thử toàn bộ hệ thống.
+13. Chuẩn bị cơ chế Real Pilot Activation.
+14. Dừng tại Gate 5.1 để Product Owner nghiệm thu.
+
+Nếu thiếu thông tin kết nối hoặc quyền truy cập Supabase, hãy triển khai các phần local không phụ thuộc, cung cấp hướng dẫn cấu hình và báo cáo rõ blocker.
+
+Không dừng toàn bộ công việc chỉ để yêu cầu thông tin có thể bổ sung sau.
+
+Không tự kích hoạt Real Pilot.
+
+Không tự công bố dữ liệu người bán.
+
+Không tự mở chỉ đường cho vị trí chưa xác minh.
+
+Sau khi Gate 5.1 và các điều kiện Pilot được phê duyệt, tiếp tục Phase 5F theo đặc tả trên.
+
+Mục tiêu cuối cùng:
+
+**Dữ liệu thật có kiểm soát.**
+
+**Nghiệp vụ chính xác.**
+
+**Người bán được xác minh.**
+
+**Quản trị có thể vận hành.**
+
+**Bản đồ có thể sử dụng thực tế.**
+
+**Quyền riêng tư được bảo vệ.**
+
+Bảo toàn ba giá trị:
+
+SMART CHOICE.
+
+FAIR DISCOVERY.
+
+LOCAL IMPACT.
+
+GÓC ĂN NGON — Hỏi đâu cho xa, quán ngon sát "nhà".
+
+Thực hiện mã nguồn thực tế, migration, tích hợp, kiểm thử, sửa lỗi và bàn giao bằng chứng.
+
+Trả lời bằng tiếng Việt.

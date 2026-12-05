@@ -1,0 +1,7 @@
+﻿Legal and safety reference index (not legal advice)
+* Luật An toàn thực phẩm: https://vanban.chinhphu.vn/?docid=96032&pageid=27160 — review applicable provisions incl. Điều 31–33 on street food.
+* Nghị định 15/2018/NĐ-CP, Điều 12: reference in V2.1; food street vending exemption from certificate is not exemption from conditions. Verify text and applicability with competent authority.
+* Government update, April 2026: https://baochinhphu.vn/tiep-tuc-ap-dung-nghi-dinh-15-2018-nd-cp-ve-an-toan-thuc-pham-cho-den-khi-co-quy-dinh-moi-102260408123934123.htm — checked search 25/11/2026, reports temporary suspension of new framework and continued application of Decree 15 pending replacement. Recheck official effective instruments before G2; do not assume unchanged or classify vendor automatically.
+* WHO Five Keys to Safer Food: https://www.who.int/publications/i/item/9789241594639 — checked search 25/11/2026; cleanliness, separation, cooking, safe temperature, water/materials. Guidance only, no student certification.
+* Personal data: check Luật Bảo vệ dữ liệu cá nhân 91/2025/QH15 and applicable implementing instruments at https://vanban.chinhphu.vn/ before pilot. Reference to investigate, not a legal conclusion. Minimize and protect data, consent and withdrawal workflow.
+* Local business/site requirements: confirm with relevant local authority and health/food safety unit; record advice and date. No blanket permission to promote sidewalk vending. No real pilot if unresolved.

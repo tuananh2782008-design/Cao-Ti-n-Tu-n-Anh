@@ -1,0 +1,1268 @@
+# GÓC ĂN NGON — DEMO REAL-WORLD MAP ACTIVATION V4.0
+
+## REAL-WORLD LOCATION DISCOVERY, GEOCODING, MAP ENRICHMENT & GOOGLE MAPS NAVIGATION FOR 127 VENDOR RECORDS
+
+---
+
+# PHẦN I. QUYẾT ĐỊNH PRODUCT OWNER
+
+## 01. ĐIỀU CHỈNH PHẠM VI DỰ ÁN
+
+Product Owner chính thức xác định GÓC ĂN NGON trong giai đoạn hiện tại là Functional MVP Demo phục vụ môn học Vibe Coding, trình diễn sản phẩm và kiểm thử trải nghiệm người dùng.
+
+Không yêu cầu vận hành Production hoặc kích hoạt Real Pilot.
+
+Product Owner quyết định:
+
+- Tạm hoãn Remote Supabase Integration.
+- Tạm hoãn Live PostgreSQL, RLS và Storage Validation.
+- Tiếp tục sử dụng SQLite Local Backend.
+- Bảo toàn toàn bộ 127 hồ sơ Candidate Database.
+- Bảo toàn Internal Preview Mode theo D34.
+- Cho phép triển khai chức năng tra cứu địa điểm thực tế trong phạm vi Demo nội bộ.
+- Cho phép bổ sung dữ liệu địa lý từ những nguồn hợp pháp, có thể kiểm chứng và được phép tái sử dụng.
+- Cho phép mở Google Maps để tìm kiếm địa điểm và chỉ đường trong Internal Preview khi có đủ thông tin điểm đến.
+- Không yêu cầu xác minh thực địa toàn bộ 127 hồ sơ để trình diễn chức năng bản đồ.
+
+Đây là quyết định điều chỉnh phạm vi nghiệp vụ, không phải quyết định công bố chính thức 127 người bán.
+
+Không tự kích hoạt Real Pilot.
+
+Không giả mạo bằng chứng khảo sát hoặc đồng thuận của người bán.
+
+---
+
+## 02. VAI TRÒ VÀ MỤC TIÊU
+
+Bạn đóng vai trò một đội ngũ phát triển sản phẩm chuyên nghiệp, bao gồm:
+
+- Product Manager.
+- GIS Engineer.
+- Geospatial Data Specialist.
+- Local Search Engineer.
+- Data Quality Analyst.
+- Backend Developer.
+- Frontend Developer.
+- MapLibre Specialist.
+- UX Designer.
+- Security Engineer.
+- Quality Assurance Engineer.
+
+Mục tiêu của lượt triển khai:
+
+1. Rà soát toàn bộ 127 hồ sơ hàng quán.
+2. Tra cứu thông tin vị trí ngoài đời thực.
+3. Đối chiếu địa chỉ và danh tính từng địa điểm.
+4. Bổ sung tọa độ có căn cứ từ nguồn được phép sử dụng.
+5. Hiển thị các vị trí đủ điều kiện trên Explore Map.
+6. Hoàn thiện tìm kiếm địa điểm thực tế.
+7. Hoàn thiện Google Maps Navigation.
+8. Cung cấp phương án tra cứu phù hợp cho toàn bộ 127 hồ sơ.
+9. Bảo toàn Final Design Lock.
+10. Hoàn thiện trải nghiệm bản đồ mà không phụ thuộc Supabase.
+
+Không chỉ mở khóa nút chỉ đường một cách hình thức.
+
+Phải triển khai mã nguồn thực tế và kiểm thử hành vi thực tế.
+
+---
+
+## 03. BASELINE BẮT BUỘC
+
+Kế thừa báo cáo Gate 5.1 V3.6 Resume:
+
+- 75/75 automated tests PASS.
+- Build PASS.
+- TypeScript PASS.
+- 127 Candidate Database.
+- 126 candidate.
+- 1 duplicate_review.
+- 18 Synthetic Demo Places.
+- 16 Map Demo Fixtures.
+- 0 Published Vendors.
+- 0 verified_point thực địa.
+- Internal Preview D34.
+- SQLite Local Backend.
+- Supabase migrations 0001–0006 đã chuẩn bị.
+- MapLibre GL JS + OpenFreeMap.
+- MapEngineAdapter.
+- D14 Navigation Guard.
+- D30 và D31 Candidate Database Isolation.
+- Final Design Lock.
+- CHANGELOG Rev 17 theo báo cáo.
+
+Kiểm tra lại trạng thái repository thực tế.
+
+Không giả định toàn bộ số liệu vẫn đúng nếu đã có thay đổi hợp lệ.
+
+Tạo checkpoint trước khi triển khai.
+
+Sao lưu SQLite và bảo toàn dữ liệu nguồn.
+
+---
+
+## 04. TÀI LIỆU VÀ MÃ NGUỒN
+
+Đọc các tài liệu hiện có tương ứng với:
+
+- PROJECT_SPEC.md.
+- IMPLEMENTATION_PLAN.md.
+- ACCEPTANCE_CRITERIA.md.
+- DATABASE_SCHEMA.md.
+- DECISIONS.md.
+- CHANGELOG.md.
+- PHASE_4B_MAP_RESEARCH_AND_BLUEPRINT.md.
+- PHASE_4C_4F_MAP_DELIVERY.md.
+- GATE_4_2_FINAL_ACCEPTANCE_AUDIT.md.
+- PHASE_5_COMPLETION_REPORT.md.
+- PHASE_5_BACKEND_AND_SUPABASE.md.
+- SUPABASE_AND_OPERATIONS_GUIDE.md.
+- Các tài liệu liên quan D14, D30, D31, D34–D37.
+
+Kiểm tra:
+
+- data/demo/binh_thanh_places.json.
+- SQLite Candidate Database.
+- src/lib/map-data-policy.ts.
+- src/lib/map-engine-adapter.ts.
+- src/components/InteractiveMapLibreView.tsx.
+- src/components/BinhThanhMap.tsx.
+- src/pages/ExplorePage.tsx.
+- Vendor Profile.
+- Vendor Quick Preview.
+- Public Catalog Provider.
+- Internal Preview Provider.
+- Admin Dashboard.
+- server/api-routes.ts.
+- server/db-store.ts.
+
+Sử dụng cấu trúc file thực tế.
+
+Không tạo tài liệu giả hoặc tự suy diễn nội dung chưa tìm thấy.
+
+---
+
+# PHẦN II. REAL-WORLD LOCATION RESEARCH
+
+## 05. KIỂM KÊ 127 HỒ SƠ
+
+Rà soát toàn bộ 127 hồ sơ nguồn.
+
+Với từng Vendor ID, kiểm tra:
+
+- Tên quán.
+- Tên thay thế.
+- Chi nhánh nếu có.
+- Danh mục.
+- Món đặc trưng.
+- Địa chỉ nguồn.
+- Tên đường.
+- Số nhà.
+- Hẻm.
+- Phường hoặc khu vực.
+- Mốc nhận diện.
+- Loại hình điểm bán.
+- Lịch hoạt động nếu có.
+- Tình trạng dữ liệu trùng.
+- Độ đầy đủ của địa chỉ.
+
+Phân biệt:
+
+- Quán cố định.
+- Quán trong hẻm.
+- Quán có nhiều chi nhánh.
+- Xe đẩy.
+- Hàng rong.
+- Điểm bán theo khung giờ.
+- Khu vực bán dự kiến.
+
+Không gộp hai chi nhánh khác nhau chỉ vì trùng tên.
+
+Không xóa hồ sơ duplicate_review.
+
+Không chỉnh sửa hoặc ghi đè JSON nguồn.
+
+---
+
+## 06. NGHIÊN CỨU NGUỒN DỮ LIỆU ĐỊA LÝ
+
+Nghiên cứu tài liệu chính thức hiện hành:
+
+- https://www.openstreetmap.org/copyright
+- https://operations.osmfoundation.org/policies/nominatim/
+- https://openfreemap.org/
+- https://maplibre.org/
+- https://developers.google.com/maps/documentation/urls/get-started
+- https://developers.google.com/maps/documentation/places/web-service/policies
+- https://cloud.google.com/maps-platform/terms/maps-service-terms
+
+Xem xét những nguồn phù hợp:
+
+1. OpenStreetMap.
+2. Dữ liệu địa lý mở có giấy phép phù hợp.
+3. Website chính thức của người bán.
+4. Thông tin vị trí do người bán hoặc team cung cấp.
+5. Nguồn tra cứu trực tuyến có thể kiểm chứng và được phép tái sử dụng.
+6. Geocoding Provider phù hợp với ngân sách và điều khoản sử dụng.
+
+Phân biệt nguồn dùng để đối chiếu danh tính với nguồn được phép lưu trữ tọa độ và hiển thị trên MapLibre.
+
+Không mặc định rằng mọi thông tin công khai đều được phép sao chép hoặc tái phân phối.
+
+Không sử dụng Google Maps Geocoding hoặc Places Content trên MapLibre nếu điều khoản dịch vụ không cho phép.
+
+Không scrape Google Maps.
+
+Không tải hàng loạt dữ liệu địa điểm Google Maps trái điều khoản.
+
+Không tự kích hoạt dịch vụ trả phí.
+
+Không tự tạo Google Cloud Billing Account.
+
+---
+
+## 07. ĐỐI CHIẾU ĐỊA ĐIỂM NGOÀI ĐỜI THỰC
+
+Thực hiện nghiên cứu thực tế cho từng hồ sơ trong phạm vi công cụ và quyền truy cập hiện có.
+
+Quy trình:
+
+Vendor Source → Address Normalization → Location Search → Candidate Matching → Evidence Review → Location Classification → Approved Enrichment.
+
+Đối với mỗi địa điểm, đối chiếu:
+
+- Tên quán.
+- Tên chi nhánh.
+- Địa chỉ.
+- Số nhà.
+- Tên đường cũ/mới.
+- Món ăn hoặc loại hình.
+- Mốc nhận diện.
+- Khu vực hoạt động.
+- Thông tin từ nguồn độc lập nếu có.
+
+Không chỉ dựa vào sự trùng khớp tên.
+
+Không chọn kết quả đầu tiên của Geocoding Provider một cách tự động.
+
+Không chọn quán cùng tên ở quận hoặc khu vực khác.
+
+Nếu phát hiện xung đột giữa các nguồn, chuyển hồ sơ sang review_required.
+
+Nếu công cụ không có quyền truy cập internet hoặc không thể tra cứu nguồn thực tế, báo cáo rõ giới hạn.
+
+Không bịa kết quả nghiên cứu.
+
+Không tuyên bố đã tra cứu đủ 127 hồ sơ nếu chỉ mới tạo URL tìm kiếm cho 127 hồ sơ.
+
+---
+
+## 08. CHUẨN HÓA ĐỊA CHỈ THÔNG MINH
+
+Bảo toàn Smart Local Search đã phát triển.
+
+Kiểm tra các alias có căn cứ:
+
+- D1 ↔ Nguyễn Văn Thương.
+- D2 ↔ Nguyễn Gia Trí.
+- D3 ↔ Võ Oanh.
+- XVNT.
+- UVK.
+- ĐBP.
+- Các tên đường cũ/mới khác nếu có nguồn xác thực.
+
+Không coi D5 và FTU CSII là hai tên của cùng một tuyến đường.
+
+Phân biệt:
+
+- Tên đường.
+- Tên viết tắt.
+- Tên đường cũ.
+- Tên đường mới.
+- Hẻm.
+- Mốc nhận diện.
+- Tên khu vực hành chính.
+
+Sử dụng dữ liệu địa chỉ lịch sử và địa chỉ hiện hành phù hợp với từng hồ sơ.
+
+Không tự thay đổi toàn bộ địa chỉ theo đơn vị hành chính mới nếu chưa kiểm chứng.
+
+Giữ nguyên địa chỉ nguồn và tạo trường địa chỉ chuẩn hóa riêng.
+
+---
+
+# PHẦN III. LOCATION CONFIDENCE MODEL
+
+## 09. PHÂN LOẠI VỊ TRÍ
+
+Không sử dụng verified_point cho vị trí chỉ được tra cứu trực tuyến.
+
+Bổ sung mô hình phân loại dành riêng cho Demo Location Enrichment.
+
+### LEVEL A — ONLINE MATCHED VENUE
+
+Điều kiện:
+
+- Xác định được danh tính hàng quán.
+- Tên và địa chỉ phù hợp.
+- Có nguồn vị trí đáng tin cậy.
+- Tọa độ có căn cứ nếu được lưu và hiển thị.
+- Nguồn cho phép sử dụng tọa độ trên MapLibre.
+
+Hiển thị:
+
+"Vị trí đối chiếu trực tuyến".
+
+Cho phép:
+
+- Marker vị trí thực tế tham khảo.
+- Vendor Quick Preview.
+- Mở Google Maps để chỉ đường đến địa điểm đã đối chiếu.
+
+Không hiển thị nhãn đã xác minh thực địa.
+
+### LEVEL B — ADDRESS MATCHED
+
+Điều kiện:
+
+- Xác định được địa chỉ hoặc số nhà.
+- Chưa đủ căn cứ xác nhận đúng vị trí hàng quán.
+- Có thể có tọa độ địa chỉ được phép sử dụng.
+
+Hiển thị:
+
+"Vị trí địa chỉ tham khảo".
+
+Cho phép:
+
+- Marker địa chỉ có kiểu hiển thị riêng nếu có tọa độ hợp lệ.
+- Mở chỉ đường đến địa chỉ.
+
+Không tuyên bố đây là cửa quán chính xác.
+
+### LEVEL C — LANDMARK OR AREA MATCHED
+
+Điều kiện:
+
+- Chỉ xác định được khu vực hoặc mốc nhận diện có căn cứ.
+- Phù hợp với hàng rong, xe đẩy và điểm bán không cố định.
+
+Hiển thị:
+
+"Khu vực bán tham khảo".
+
+Cho phép:
+
+- Hiển thị mốc nhận diện.
+- Hiển thị vùng nếu có dữ liệu hình học phù hợp.
+- Chỉ đường đến mốc nhận diện xác định được.
+
+Không tạo pin chính xác giả cho người bán.
+
+Không tự vẽ polygon thiếu căn cứ.
+
+### LEVEL D — UNRESOLVED OR REVIEW REQUIRED
+
+Điều kiện:
+
+- Không tìm thấy địa điểm đáng tin cậy.
+- Thông tin mâu thuẫn.
+- Địa chỉ quá chung.
+- Hồ sơ nghi trùng.
+- Không đủ bằng chứng xác định vị trí.
+
+Hiển thị:
+
+"Chưa xác định vị trí chính xác".
+
+Cho phép:
+
+- Tìm kiếm trên Google Maps bằng tên quán và thông tin địa chỉ nguồn nếu có đủ dữ liệu nhận diện.
+- Xem thông tin gốc.
+- Gửi yêu cầu cập nhật vị trí.
+
+Không mở chỉ đường tới điểm đến suy đoán.
+
+---
+
+## 10. TÁCH BIỆT LOCATION PRECISION VÀ VERIFICATION
+
+Không thay đổi ý nghĩa các trạng thái hiện có:
+
+- verified_point.
+- verified_area.
+- estimated_address.
+- expected_area.
+- unverified_missing.
+- synthetic_demo.
+
+Bổ sung thông tin đối chiếu trực tuyến bằng trường hoặc bảng mở rộng phù hợp với schema.
+
+Không dùng trạng thái trực tuyến để vượt qua Publication Gate.
+
+Phân biệt rõ:
+
+- Online Location Match.
+- Address Geocoding.
+- Field Verification.
+- Publication Eligibility.
+- Demo Navigation Eligibility.
+
+Một hồ sơ được đối chiếu trực tuyến không đồng nghĩa:
+
+- Đã khảo sát thực địa.
+- Đang hoạt động.
+- Đã đồng thuận công bố.
+- Đã được chứng nhận an toàn thực phẩm.
+- Được phép kích hoạt Real Pilot.
+
+---
+
+# PHẦN IV. GEOCODING PIPELINE
+
+## 11. TRIỂN KHAI PIPELINE BỔ SUNG TỌA ĐỘ
+
+Tạo hoặc mở rộng Location Enrichment Pipeline theo kiến trúc hiện có.
+
+Hỗ trợ:
+
+- Address Normalization.
+- Source Tracking.
+- Provider Adapter.
+- Geocoding.
+- Candidate Matching.
+- Manual Review.
+- Duplicate Detection.
+- Import Validation.
+- Checkpoint.
+- Resume.
+- Idempotency.
+- Error Handling.
+- Rate Limiting.
+
+Không gọi Geocoding API mỗi khi người dùng mở Explore Map.
+
+Không gọi API cho toàn bộ 127 hồ sơ từ frontend mỗi lần refresh.
+
+Ưu tiên nghiên cứu một lần, đối chiếu và lưu kết quả nếu giấy phép nguồn cho phép.
+
+Nếu sử dụng public Nominatim, phải tuân thủ đầy đủ chính sách hiện hành, bao gồm các hạn chế về bulk geocoding, autocomplete, cache, nhận diện ứng dụng và tốc độ truy vấn.
+
+Không sử dụng public Nominatim làm dịch vụ autocomplete.
+
+Không mặc định rằng việc giới hạn tốc độ truy vấn là đủ để được phép thực hiện bulk geocoding.
+
+Ưu tiên nguồn dữ liệu mở có thể tải và xử lý cục bộ hoặc provider cho phép rõ ràng khối lượng công việc dự kiến.
+
+Nếu không có provider phù hợp, tiếp tục triển khai chức năng Google Maps Search URLs và báo cáo những hồ sơ chưa thể bổ sung tọa độ.
+
+---
+
+## 12. LOCATION ENRICHMENT DATA MODEL
+
+Tái sử dụng schema hiện tại nếu phù hợp.
+
+Các trường tham chiếu:
+
+- vendor_id.
+- original_address.
+- normalized_address.
+- latitude.
+- longitude.
+- location_match_level.
+- geocoding_provider.
+- location_source_type.
+- location_source_url hoặc source_reference.
+- source_license.
+- matched_at.
+- last_checked_at.
+- review_status.
+- review_notes.
+- field_verified.
+- map_display_allowed.
+- navigation_target_type.
+- navigation_target.
+- google_place_id nếu được phép lưu và có căn cứ.
+- external_search_query.
+
+Thiết kế tên trường theo convention hiện tại.
+
+Không lưu dữ liệu mà điều khoản nhà cung cấp không cho phép lưu.
+
+Không tự tạo confidence score phần trăm nếu chưa có phương pháp và căn cứ đánh giá phù hợp.
+
+Ưu tiên mức phân loại có tiêu chí rõ ràng.
+
+Không ghi đè dữ liệu gốc.
+
+---
+
+## 13. COORDINATE VALIDATION
+
+Kiểm tra mọi tọa độ:
+
+- Latitude và longitude hợp lệ.
+- Không phải null đối với marker điểm.
+- Không phải (0,0).
+- Không đảo latitude và longitude.
+- Nằm trong khu vực hợp lý so với địa chỉ nguồn.
+- Không sử dụng tọa độ mặc định của FTU cho các quán chưa xác định.
+- Không dùng tâm quận hoặc tâm phường làm vị trí quán.
+- Không tự phân bổ ngẫu nhiên marker dọc theo tuyến đường.
+
+Đánh dấu và rà soát các trường hợp:
+
+- Nhiều quán có tọa độ giống nhau bất thường.
+- Tọa độ ở ngoài khu vực dự kiến.
+- Sai chi nhánh.
+- Tọa độ thiếu nguồn.
+- Nguồn không cho phép hiển thị trên MapLibre.
+
+Chỉ đưa vị trí vào lớp MapLibre khi đáp ứng điều kiện dữ liệu và quyền sử dụng.
+
+---
+
+# PHẦN V. ADVANCED REAL-WORLD EXPLORE MAP
+
+## 14. GIỮ NGUYÊN MAP ENGINE
+
+Tiếp tục sử dụng:
+
+- MapLibre GL JS.
+- OpenFreeMap.
+- MapEngineAdapter.
+- InteractiveMapLibreView.
+- Existing Map/List Architecture.
+- Contemporary Saigon Map Palette.
+
+Không chuyển sang Google Maps JavaScript API nếu chưa được Product Owner phê duyệt.
+
+Không thiết kế lại toàn bộ Explore Map.
+
+Không thay đổi Final Design Lock.
+
+Bảo toàn attribution và thông tin giấy phép bắt buộc.
+
+---
+
+## 15. REAL-WORLD MARKER LAYER
+
+Bổ sung lớp dữ liệu vị trí thực tế tham khảo dành cho Internal Preview.
+
+Tách rõ:
+
+- Online Matched Venue.
+- Matched Address.
+- Landmark.
+- Expected Area.
+- Field Verified Point nếu có dữ liệu thật trong tương lai.
+- Synthetic Demo Marker.
+
+Mỗi nhóm có cách biểu diễn trực quan phù hợp với Design System.
+
+Không biến marker mô phỏng thành marker quán thật.
+
+Không chồng lớp 16 điểm mô phỏng với lớp địa điểm thật mà không có phân biệt rõ ràng.
+
+Ưu tiên chế độ mặc định trong Internal Preview hiển thị lớp vị trí tham khảo của 127 hồ sơ.
+
+Các hồ sơ chưa có tọa độ vẫn xuất hiện trong danh sách.
+
+Map Legend phải giải thích đúng mức độ chính xác.
+
+Không hiển thị nhãn chứng nhận hoặc dấu xác minh gây hiểu nhầm.
+
+---
+
+## 16. MAP LIST SYNCHRONIZATION
+
+Bảo toàn danh sách 127 hồ sơ.
+
+Kiểm tra:
+
+- Chọn quán trong danh sách.
+- Highlight marker nếu có.
+- Fit Bounds.
+- Quick Preview.
+- Tìm kiếm.
+- Smart Filtering.
+- Search This Area.
+- Clustering.
+- Map State Preservation.
+- Mobile Bottom Sheet.
+
+Nếu quán chưa có marker:
+
+- Vẫn hiển thị đầy đủ thông tin.
+- Không tự pan đến một vị trí suy đoán.
+- Cung cấp nút tra cứu Google Maps phù hợp.
+- Giải thích lý do chưa có vị trí trên bản đồ.
+
+Phân biệt bộ lọc toàn danh sách và bộ lọc theo viewport.
+
+Không tự loại quán thiếu GPS khỏi toàn bộ danh sách.
+
+Không áp dụng giới hạn 5 quán của Food Session lên Explore Map.
+
+---
+
+## 17. VENDOR QUICK PREVIEW
+
+Khi người dùng chọn địa điểm, hiển thị các thông tin có căn cứ:
+
+- Tên quán.
+- Danh mục.
+- Giá tham khảo.
+- Món đặc trưng.
+- Địa chỉ nguồn hoặc địa chỉ đã chuẩn hóa.
+- Mốc nhận diện.
+- Mức độ đối chiếu vị trí.
+- Khoảng cách nếu có tọa độ phù hợp.
+- Nút xem hồ sơ.
+- Nút tìm trên Google Maps hoặc chỉ đường.
+
+Nếu khoảng cách là đường chim bay, ghi rõ.
+
+Không trình bày khoảng cách đường chim bay như quãng đường di chuyển.
+
+Không tạo thời gian di chuyển giả.
+
+Không khẳng định quán đang mở cửa nếu chỉ có lịch dự kiến.
+
+---
+
+## 18. REAL-WORLD LOCAL SEARCH
+
+Hoàn thiện tìm kiếm theo:
+
+- Tên quán.
+- Tên không dấu.
+- Tên có dấu.
+- Tên món ăn.
+- Danh mục.
+- Địa chỉ.
+- Số nhà.
+- Tên hẻm.
+- Tên đường cũ.
+- Tên đường mới.
+- Tên viết tắt.
+- Mốc nhận diện.
+- Khu vực.
+
+Tìm kiếm trên toàn bộ 127 hồ sơ trong Internal Preview.
+
+Đối với truy vấn không tìm thấy trong database, có thể cung cấp hành động:
+
+"Tìm địa điểm này trên Google Maps".
+
+Không tự nhập kết quả bên ngoài vào database.
+
+Không tự biến mọi kết quả Google Maps thành hàng quán thuộc GÓC ĂN NGON.
+
+Không gửi dữ liệu vị trí cá nhân chính xác của người dùng đến dịch vụ ngoài khi chưa có hành động hoặc quyền phù hợp.
+
+---
+
+# PHẦN VI. GOOGLE MAPS NAVIGATION
+
+## 19. QUYẾT ĐỊNH ĐIỀU CHỈNH D14
+
+Giữ nguyên D14 gốc đối với Real Pilot và Production.
+
+Bổ sung quyết định nghiệp vụ mới cho phép External Maps Search và Demo Navigation trong Internal Preview.
+
+Không tự sửa lịch sử D14.
+
+Không vô hiệu hóa Publication Gate.
+
+Tách biệt:
+
+- canSearchExternalMap.
+- canNavigateInInternalDemo.
+- canNavigateInRealPilot.
+
+Không dùng một boolean chung để mở mọi chức năng bản đồ.
+
+### Internal Preview
+
+Cho phép tìm kiếm và chỉ đường theo mức độ đối chiếu A–D.
+
+### Public Demo
+
+Tiếp tục sử dụng 18 hồ sơ mô phỏng theo chính sách hiện tại.
+
+Không mở chỉ đường thực tế đến quán giả.
+
+Không đưa 127 Candidate Records trở lại public frontend bundle.
+
+### Real Pilot
+
+Giữ nguyên điều kiện verified_point và các yêu cầu D14 chính thức.
+
+---
+
+## 20. GOOGLE MAPS URL BUILDER
+
+Triển khai một module xây dựng URL tập trung.
+
+Không tạo URL thủ công rải rác trong nhiều UI component.
+
+Tham chiếu:
+
+https://developers.google.com/maps/documentation/urls/get-started
+
+### A. Tìm kiếm địa điểm
+
+https://www.google.com/maps/search/?api=1&query=ENCODED_QUERY
+
+Sử dụng tên quán và địa chỉ nguồn có căn cứ.
+
+### B. Chỉ đường đến địa chỉ
+
+https://www.google.com/maps/dir/?api=1&destination=ENCODED_ADDRESS
+
+Chỉ sử dụng khi địa chỉ đủ rõ ràng.
+
+### C. Chỉ đường đến tọa độ
+
+https://www.google.com/maps/dir/?api=1&destination=LATITUDE,LONGITUDE
+
+Chỉ sử dụng tọa độ hợp lệ, đúng mục đích và được phép sử dụng.
+
+### D. Chỉ đường bằng Google Place ID
+
+https://www.google.com/maps/dir/?api=1&destination=ENCODED_DESTINATION&destination_place_id=PLACE_ID
+
+Chỉ sử dụng Place ID có thật, đúng chi nhánh, được thu thập bằng phương thức được phép.
+
+Không tự tạo Place ID.
+
+### E. Chỉ đường đến mốc nhận diện
+
+Sử dụng địa chỉ hoặc tọa độ mốc nhận diện có căn cứ.
+
+Phải ghi rõ đây là mốc nhận diện chứ không phải vị trí chính xác của người bán.
+
+Sử dụng URLSearchParams hoặc cơ chế encoding phù hợp.
+
+Không đưa tọa độ người dùng vào origin mặc định.
+
+Cho phép Google Maps xác định vị trí xuất phát theo quyền vị trí của ứng dụng đó.
+
+Chỉ sử dụng HTTPS và domain Google Maps cố định được cho phép.
+
+Không tạo open redirect.
+
+---
+
+## 21. NAVIGATION UX
+
+Thiết kế nút bấm theo mức độ vị trí.
+
+| Location Level | Nút chính |
+|---|---|
+| A | Chỉ đường Google Maps |
+| B | Chỉ đường đến địa chỉ |
+| C | Chỉ đường đến mốc nhận diện, nếu đủ dữ liệu |
+| D | Tìm quán trên Google Maps, nếu có đủ thông tin tìm kiếm |
+
+Nếu không có đủ dữ liệu để xây dựng cả truy vấn tìm kiếm có ý nghĩa, hiển thị trạng thái chưa đủ thông tin.
+
+Không dùng nhãn "Tắt theo D14" làm thông báo chính cho người dùng.
+
+Ưu tiên microcopy:
+
+- Vị trí tham khảo từ nguồn trực tuyến.
+- Chưa được khảo sát thực địa.
+- Điểm đến là địa chỉ tham khảo.
+- Đây là mốc nhận diện, không phải vị trí chính xác của quán.
+- Vui lòng kiểm tra kết quả địa điểm trên Google Maps.
+
+Không tạo cảnh báo quá dài gây cản trở trải nghiệm.
+
+Giữ đúng phong cách Contemporary Saigon.
+
+---
+
+## 22. TÍCH HỢP CHỈ ĐƯỜNG TOÀN WEBSITE
+
+Tích hợp đúng khả năng tra cứu/chỉ đường tại:
+
+- Explore Map.
+- Vendor Quick Preview.
+- Vendor Profile.
+- Food Session Results.
+- Surprise Me Results.
+- Các Vendor Card có hành động vị trí phù hợp.
+
+Tất cả sử dụng chung Location Policy và Navigation URL Builder.
+
+Không tạo nhiều logic chỉ đường mâu thuẫn nhau.
+
+Kiểm tra chính xác Vendor ID và Location ID khi bấm.
+
+Không mở nhầm quán cùng tên.
+
+---
+
+## 23. MOBILE NAVIGATION
+
+Kiểm tra trên thiết bị di động hoặc trình duyệt mô phỏng.
+
+Khi bấm chỉ đường:
+
+- Mở ứng dụng Google Maps hoặc trình duyệt tùy môi trường.
+- Giữ đúng điểm đến.
+- Không làm mất trạng thái website ngoài những thay đổi cần thiết.
+- Không yêu cầu cài đặt ứng dụng riêng.
+- Không mở nhiều tab ngoài ý muốn.
+
+Hỗ trợ lựa chọn phương thức di chuyển phù hợp nếu cần.
+
+Chỉ sử dụng các tham số travelmode được tài liệu Maps URLs chính thức hỗ trợ.
+
+Không tự tính toán thời gian di chuyển nếu không có Routing Provider hợp lệ.
+
+---
+
+# PHẦN VII. STREET VENDOR REAL-WORLD MAPPING
+
+## 24. XE ĐẨY VÀ HÀNG RONG
+
+Đối với hàng rong và người bán di động:
+
+- Phân biệt địa điểm cố định và khu vực hoạt động.
+- Kiểm tra các khung giờ bán từ nguồn có căn cứ.
+- Không tuyên bố vị trí theo thời gian thực.
+- Không tạo lịch bán giả.
+- Không tạo tọa độ di chuyển giả.
+- Không tạo nhiều marker như thể người bán có mặt đồng thời ở tất cả vị trí.
+
+Nếu chỉ có mốc nhận diện, cho phép chỉ đường đến mốc đó.
+
+Nếu chỉ có khu vực chung, cung cấp mô tả và tìm kiếm khu vực phù hợp.
+
+Nếu không có dữ liệu xác định, giữ trạng thái chưa xác định vị trí.
+
+Bảo toàn khả năng báo cáo không tìm thấy quán và thông tin quán dời chỗ.
+
+---
+
+# PHẦN VIII. ADMIN LOCATION WORKSPACE
+
+## 25. QUẢN TRỊ DỮ LIỆU VỊ TRÍ
+
+Tái sử dụng Mobile Field Verification Workspace và Admin Dashboard hiện có.
+
+Bổ sung khu vực quản lý Location Enrichment nếu cần.
+
+Cho phép:
+
+- Duyệt 127 hồ sơ.
+- Xem địa chỉ nguồn.
+- Xem địa chỉ chuẩn hóa.
+- Xem nguồn tọa độ.
+- Xem kết quả đối chiếu trực tuyến.
+- Xem mức A/B/C/D.
+- Lọc hồ sơ chưa tìm thấy.
+- Lọc hồ sơ cần review.
+- Chỉnh sửa dữ liệu theo quyền.
+- Xác nhận kết quả đối chiếu trực tuyến.
+- Thu hồi tọa độ sai.
+- Kiểm tra URL chỉ đường.
+- Kiểm tra lịch sử thay đổi.
+
+Không tự chuyển online_matched thành verified_point.
+
+Chỉ người được cấp quyền mới chỉnh sửa dữ liệu.
+
+Giữ nguyên dữ liệu khảo sát thực địa và hồ sơ đồng thuận đã được thiết kế trước đó.
+
+---
+
+## 26. LOCATION COVERAGE REPORT
+
+Xây dựng báo cáo tổng hợp quản trị:
+
+- Tổng 127 hồ sơ.
+- Số hồ sơ đã tra cứu nguồn thực tế.
+- Số hồ sơ chưa tra cứu.
+- Số Level A.
+- Số Level B.
+- Số Level C.
+- Số Level D.
+- Số marker thực tế tham khảo.
+- Số địa chỉ có thể chỉ đường.
+- Số mốc có thể chỉ đường.
+- Số hồ sơ chỉ có thể mở tìm kiếm.
+- Số hồ sơ chưa đủ thông tin.
+- Số hồ sơ cần duplicate review.
+- Số tọa độ bị từ chối.
+
+Tổng số hồ sơ được phân loại phải đối soát đủ 127 Vendor ID.
+
+Không gộp số lượng URL tìm kiếm với số lượng vị trí đã đối chiếu thành một chỉ tiêu.
+
+Không tuyên bố 127/127 quán có vị trí chính xác nếu chưa có bằng chứng.
+
+---
+
+# PHẦN IX. PRIVACY, SECURITY & DEMO SCOPE
+
+## 27. BẢO TOÀN BA CHẾ ĐỘ
+
+Giữ nguyên:
+
+Public Demo:
+
+- 18 địa điểm mô phỏng.
+- Không rò rỉ Candidate Database.
+
+Internal Preview:
+
+- 127 hồ sơ theo quyền.
+- Được phép sử dụng các vị trí đối chiếu trực tuyến và chức năng tra cứu/chỉ đường theo quyết định mới.
+- Có cảnh báo rõ thông tin chưa xác minh thực địa.
+
+Real Pilot:
+
+- Tiếp tục khóa.
+
+APP_DATA_MODE=demo.
+
+ENABLE_REAL_PILOT=false.
+
+Không tự công bố 127 hồ sơ ra môi trường công khai.
+
+Không gửi toàn bộ Candidate Database cho bên thứ ba nếu không có căn cứ và quyền phù hợp.
+
+Không gửi tài liệu khảo sát, đồng thuận hoặc thông tin cá nhân đến Geocoding Provider.
+
+---
+
+## 28. BẢO TOÀN SUPABASE READINESS
+
+Không yêu cầu Supabase để triển khai lượt này.
+
+Không xóa:
+
+- SupabasePhase5DataProvider.
+- Supabase Adapter.
+- Migration 0001–0006.
+- Import Scripts.
+- RLS Scripts.
+- Publication Gate.
+- Real Pilot Controls.
+
+Nếu cần mở rộng schema cho Location Enrichment, quản lý migration SQLite phù hợp.
+
+Chuẩn bị khả năng tương thích PostgreSQL trong tương lai nếu cần, nhưng không thực hiện remote migration.
+
+Giữ trạng thái Gate 5.1 gốc chưa hoàn thành.
+
+Không báo cáo Supabase đã được tích hợp thành công.
+
+---
+
+# PHẦN X. KIỂM THỬ VÀ NGHIỆM THU
+
+## 29. LOCATION QUALITY TESTING
+
+Kiểm tra tối thiểu:
+
+- Sai chi nhánh.
+- Trùng tên quán.
+- Địa chỉ mơ hồ.
+- Địa chỉ trong hẻm.
+- Tên đường cũ/mới.
+- Quán chưa có GPS.
+- Hàng rong.
+- Tọa độ null.
+- Tọa độ (0,0).
+- Tọa độ ngoài khu vực.
+- Tọa độ thiếu nguồn.
+- Tọa độ không được phép hiển thị.
+- Nguồn thông tin mâu thuẫn.
+- Provider Timeout.
+- Provider Rate Limit.
+- Mất kết nối internet.
+
+Không ép một hồ sơ unresolved thành Level A để đạt tỷ lệ thành công cao.
+
+---
+
+## 30. NAVIGATION TESTING
+
+Kiểm tra:
+
+- Search URL.
+- Address Directions URL.
+- Coordinate Directions URL.
+- Place ID Directions URL.
+- Landmark Directions URL.
+- URL Encoding.
+- Tên tiếng Việt có dấu.
+- Ký tự đặc biệt.
+- Sai chi nhánh.
+- Invalid Coordinates.
+- Invalid Destination.
+- Unauthorized Internal Preview.
+- Public Demo.
+- Pilot Disabled.
+- Real Pilot D14 Guard.
+
+Kiểm tra tự động URL của toàn bộ hồ sơ có đủ dữ liệu tạo URL.
+
+Thực hiện kiểm tra trình duyệt thực tế trên tập hồ sơ đại diện đủ các danh mục và mức A/B/C/D.
+
+Phân biệt:
+
+- URL đúng cú pháp.
+- Google Maps mở thành công.
+- Google Maps tìm được địa điểm.
+- Điểm đến được đối chiếu đúng hàng quán.
+
+Không đánh đồng bốn kết quả trên.
+
+---
+
+## 31. FULL REGRESSION
+
+Chạy toàn bộ 75 bài kiểm thử hiện có nếu vẫn tồn tại.
+
+Bổ sung bài kiểm thử cho các chức năng mới.
+
+Kiểm tra:
+
+- Homepage.
+- Food Session.
+- Smart Filtering.
+- Fair Discovery.
+- Surprise Me.
+- Explore Map.
+- Vendor Profile.
+- Admin Dashboard.
+- Internal Preview.
+- Public Demo.
+- Candidate Isolation.
+- Publication Gate.
+- Pilot Kill Switch.
+
+Không thay đổi công thức Fair Discovery.
+
+Không sử dụng việc có tọa độ làm lợi thế xếp hạng ngoài Business Rules đã được phê duyệt.
+
+Không trộn Map Click hoặc Direction Click thành Fair Discovery Impression.
+
+Không xóa hoặc làm yếu bài kiểm thử để đạt PASS.
+
+---
+
+## 32. VISUAL & PERFORMANCE QA
+
+Kiểm tra các viewport:
+
+- 1440px.
+- 1280px.
+- 1024px.
+- 768px.
+- 390px.
+- 360px.
+
+Kiểm tra:
+
+- Map Ready.
+- Marker Rendering.
+- Clustering.
+- Map/List Synchronization.
+- Quick Preview.
+- Mobile Bottom Sheet.
+- Map Legend.
+- Navigation Buttons.
+- Smart Local Search.
+- Offline Fallback.
+- WebGL Fallback.
+- Error State.
+
+Không tải đồng thời hàng loạt request geocoding từ trình duyệt.
+
+Không làm chậm Homepage.
+
+Không thay đổi typography, màu sắc, concept hoặc motion đã được nghiệm thu.
+
+---
+
+## 33. ACCEPTANCE CRITERIA
+
+| ID | Tiêu chí |
+|---|---|
+| DM-01 | Bảo toàn 127 hồ sơ nguồn |
+| DM-02 | Đối soát đầy đủ 127 Vendor ID |
+| DM-03 | Có trạng thái nghiên cứu và vị trí cho từng hồ sơ |
+| DM-04 | Tọa độ sử dụng có nguồn và quyền sử dụng phù hợp |
+| DM-05 | Không tạo GPS giả |
+| DM-06 | Không giả mạo xác minh thực địa |
+| DM-07 | MapLibre hiển thị đúng các vị trí đủ điều kiện |
+| DM-08 | Quán thiếu tọa độ vẫn xuất hiện trong danh sách |
+| DM-09 | Smart Local Search hoạt động trên 127 hồ sơ |
+| DM-10 | Google Maps Search hoạt động với truy vấn hợp lệ |
+| DM-11 | Google Maps Directions hoạt động theo mức vị trí |
+| DM-12 | Không chỉ đường nhầm chi nhánh đã biết |
+| DM-13 | Hàng rong được biểu diễn đúng độ chính xác |
+| DM-14 | Demo Navigation không vô hiệu hóa D14 gốc |
+| DM-15 | Candidate Database không rò rỉ công khai |
+| DM-16 | Không phụ thuộc Supabase |
+| DM-17 | Không tự kích hoạt Real Pilot |
+| DM-18 | Final Design Lock được bảo toàn |
+| DM-19 | Không suy giảm Phase 2–5 |
+| DM-20 | Có báo cáo nguồn dữ liệu và giới hạn |
+| DM-21 | Có bằng chứng kiểm thử Desktop và Mobile |
+| DM-22 | Không phát sinh chi phí ngoài phê duyệt |
+| DM-23 | Không còn P0/P1 trong phạm vi Demo |
+
+Mỗi tiêu chí phải có:
+
+- Expected Result.
+- Actual Result.
+- Evidence.
+- Status.
+
+Không đánh dấu PASS khi chưa kiểm chứng.
+
+---
+
+# PHẦN XI. BÀN GIAO
+
+## 34. TÀI LIỆU BẮT BUỘC
+
+Tạo hoặc cập nhật:
+
+- DEMO_REAL_WORLD_MAP_POLICY.md.
+- LOCATION_ENRICHMENT_SPEC.md.
+- LOCATION_SOURCE_REGISTER.md.
+- LOCATION_MATCH_REPORT.md.
+- MAP_NAVIGATION_POLICY.md.
+- DEMO_MAP_ACTIVATION_REPORT.md.
+- DATABASE_SCHEMA.md.
+- DECISIONS.md.
+- CHANGELOG.md.
+- IMPLEMENTATION_PLAN.md.
+- ACCEPTANCE_CRITERIA.md.
+
+Ưu tiên cập nhật tài liệu hiện có, không tạo file trùng lặp.
+
+Ghi nhận quyết định điều chỉnh D14 dành riêng cho Internal Demo bằng Decision ID tiếp theo thực tế.
+
+Không sửa lịch sử phê duyệt cũ.
+
+---
+
+## 35. BÁO CÁO KẾT QUẢ
+
+Báo cáo bằng tiếng Việt:
+
+### A. Baseline và phạm vi
+
+### B. Nguồn nghiên cứu địa điểm thực tế
+
+### C. Kết quả đối soát 127 hồ sơ
+
+### D. Phân loại Level A/B/C/D
+
+### E. Geocoding Pipeline
+
+### F. MapLibre Integration
+
+### G. Google Maps Navigation
+
+### H. Street Vendor Mapping
+
+### I. Admin Location Workspace
+
+### J. Security và Privacy
+
+### K. Build và Tests
+
+### L. Acceptance Criteria
+
+### M. Danh sách hồ sơ chưa xác định vị trí
+
+### N. Hướng dẫn Product Owner sử dụng
+
+Cung cấp bảng 127 hồ sơ với các cột:
+
+Vendor ID | Tên quán | Địa chỉ nguồn | Nguồn đối chiếu | Latitude | Longitude | Location Level | Marker Available | Navigation Type | Review Status.
+
+Không điền tọa độ nếu thiếu bằng chứng.
+
+Không đưa thông tin nhạy cảm vào báo cáo.
+
+---
+
+## 36. DEMO MAP ACCEPTANCE GATE
+
+Kết luận bằng một trong các trạng thái:
+
+### DEMO MAP NOT READY
+
+Nếu chức năng bản đồ hoặc chỉ đường chưa hoạt động đúng, có lỗi nghiêm trọng hoặc rò rỉ dữ liệu.
+
+### DEMO MAP FUNCTIONAL — LOCATION ENRICHMENT PARTIAL
+
+Nếu bản đồ và tra cứu/chỉ đường hoạt động, nhưng một phần hồ sơ chưa xác định được vị trí.
+
+### DEMO MAP READY FOR PRODUCT OWNER APPROVAL
+
+Nếu đã hoàn thành các yêu cầu bắt buộc, mọi hồ sơ được phân loại trung thực, các chức năng tra cứu/chỉ đường hoạt động đúng điều kiện và không còn lỗi P0/P1 trong phạm vi Demo.
+
+Không yêu cầu 127 marker chính xác làm điều kiện nghiệm thu nếu dữ liệu thực tế không hỗ trợ.
+
+Không tự phê duyệt kết quả.
+
+---
+
+## 37. LỆNH THỰC THI CUỐI CÙNG
+
+BẮT ĐẦU DEMO REAL-WORLD MAP ACTIVATION V4.0.
+
+Không chạy lại Phase 5.
+
+Không tiếp tục vòng lặp Supabase Audit.
+
+Không xây dựng lại website.
+
+Không thay đổi Final Design Lock.
+
+Tập trung vào toàn bộ 127 hồ sơ hàng quán.
+
+Thực hiện tra cứu địa điểm thực tế trong phạm vi công cụ và nguồn được phép.
+
+Bổ sung dữ liệu vị trí có căn cứ.
+
+Hoàn thiện MapLibre và Google Maps Navigation.
+
+Không tạo GPS giả.
+
+Không giả mạo khảo sát thực địa.
+
+Không mở chỉ đường tới vị trí suy đoán.
+
+Không scrape hoặc vi phạm điều khoản nhà cung cấp bản đồ.
+
+Không tự công bố 127 hồ sơ.
+
+Không kích hoạt Real Pilot.
+
+Không phát sinh chi phí ngoài phê duyệt.
+
+Nếu không thể hoàn thành nghiên cứu trong một lượt, lưu checkpoint và danh sách hồ sơ đã xử lý để tiếp tục đúng vị trí.
+
+Mục tiêu cuối cùng là mang đến trải nghiệm tìm kiếm hàng quán thật và tra cứu vị trí có ý nghĩa cho 127 hồ sơ trong phạm vi Functional MVP Demo.
+
+Dừng tại Demo Map Acceptance Gate để Product Owner nghiệm thu trước khi chuyển sang Phase 6.
+
+GÓC ĂN NGON — Hỏi đâu cho xa, quán ngon sát "nhà".
+
+SMART CHOICE — FAIR DISCOVERY — LOCAL IMPACT.
+
+Trả lời bằng tiếng Việt.

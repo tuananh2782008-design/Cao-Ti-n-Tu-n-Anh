@@ -1,0 +1,1 @@
+﻿Demo SVGs in demo/ are original placeholders. Live mode must use vendor-approved authentic photographs, with rights and consent documented; do not use random food photos as vendor evidence.

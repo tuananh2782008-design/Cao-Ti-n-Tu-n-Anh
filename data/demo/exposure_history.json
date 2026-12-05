@@ -1,0 +1,142 @@
+[
+  {
+    "vendor_id": "v01",
+    "mode": "food",
+    "eligible_sessions": 100,
+    "displayed_sessions": 80,
+    "is_demo": true
+  },
+  {
+    "vendor_id": "v01",
+    "mode": "surprise",
+    "eligible_sessions": 100,
+    "displayed_sessions": 80,
+    "is_demo": true
+  },
+  {
+    "vendor_id": "v02",
+    "mode": "food",
+    "eligible_sessions": 100,
+    "displayed_sessions": 70,
+    "is_demo": true
+  },
+  {
+    "vendor_id": "v02",
+    "mode": "surprise",
+    "eligible_sessions": 100,
+    "displayed_sessions": 70,
+    "is_demo": true
+  },
+  {
+    "vendor_id": "v03",
+    "mode": "food",
+    "eligible_sessions": 100,
+    "displayed_sessions": 50,
+    "is_demo": true
+  },
+  {
+    "vendor_id": "v03",
+    "mode": "surprise",
+    "eligible_sessions": 100,
+    "displayed_sessions": 50,
+    "is_demo": true
+  },
+  {
+    "vendor_id": "v04",
+    "mode": "food",
+    "eligible_sessions": 100,
+    "displayed_sessions": 25,
+    "is_demo": true
+  },
+  {
+    "vendor_id": "v04",
+    "mode": "surprise",
+    "eligible_sessions": 100,
+    "displayed_sessions": 25,
+    "is_demo": true
+  },
+  {
+    "vendor_id": "v05",
+    "mode": "food",
+    "eligible_sessions": 100,
+    "displayed_sessions": 10,
+    "is_demo": true
+  },
+  {
+    "vendor_id": "v05",
+    "mode": "surprise",
+    "eligible_sessions": 100,
+    "displayed_sessions": 10,
+    "is_demo": true
+  },
+  {
+    "vendor_id": "v06",
+    "mode": "food",
+    "eligible_sessions": 0,
+    "displayed_sessions": 0,
+    "is_demo": true
+  },
+  {
+    "vendor_id": "v06",
+    "mode": "surprise",
+    "eligible_sessions": 0,
+    "displayed_sessions": 0,
+    "is_demo": true
+  },
+  {
+    "vendor_id": "v07",
+    "mode": "food",
+    "eligible_sessions": 100,
+    "displayed_sessions": 5,
+    "is_demo": true
+  },
+  {
+    "vendor_id": "v07",
+    "mode": "surprise",
+    "eligible_sessions": 100,
+    "displayed_sessions": 5,
+    "is_demo": true
+  },
+  {
+    "vendor_id": "v08",
+    "mode": "food",
+    "eligible_sessions": 100,
+    "displayed_sessions": 10,
+    "is_demo": true
+  },
+  {
+    "vendor_id": "v08",
+    "mode": "surprise",
+    "eligible_sessions": 100,
+    "displayed_sessions": 10,
+    "is_demo": true
+  },
+  {
+    "vendor_id": "v09",
+    "mode": "food",
+    "eligible_sessions": 100,
+    "displayed_sessions": 0,
+    "is_demo": true
+  },
+  {
+    "vendor_id": "v09",
+    "mode": "surprise",
+    "eligible_sessions": 100,
+    "displayed_sessions": 0,
+    "is_demo": true
+  },
+  {
+    "vendor_id": "v10",
+    "mode": "food",
+    "eligible_sessions": 100,
+    "displayed_sessions": 0,
+    "is_demo": true
+  },
+  {
+    "vendor_id": "v10",
+    "mode": "surprise",
+    "eligible_sessions": 100,
+    "displayed_sessions": 0,
+    "is_demo": true
+  }
+]

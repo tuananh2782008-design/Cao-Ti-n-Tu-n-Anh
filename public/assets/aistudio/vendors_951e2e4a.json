@@ -1,0 +1,212 @@
+[
+  {
+    "id": "v01",
+    "slug": "demo-v01",
+    "name": "Xôi mẫu A",
+    "vendor_type": "street_cart",
+    "description": "Hồ sơ hư cấu để kiểm thử.",
+    "story": "Câu chuyện mẫu, không phải lời kể thật.",
+    "story_approved": true,
+    "status": "published",
+    "is_demo": true,
+    "screening_status": "clear",
+    "blocking_flag": false,
+    "verified_at": "2026-11-24T12:00:00+07:00",
+    "expires_at": "2026-12-01T12:00:00+07:00",
+    "service_minutes": 5,
+    "takeaway": true,
+    "dine_in": false,
+    "approved_photo_keys": [
+      "/images/demo/v01.svg"
+    ]
+  },
+  {
+    "id": "v02",
+    "slug": "demo-v02",
+    "name": "Bánh mì mẫu B",
+    "vendor_type": "small_stall",
+    "description": "Hồ sơ hư cấu để kiểm thử.",
+    "story": "Câu chuyện mẫu, không phải lời kể thật.",
+    "story_approved": true,
+    "status": "published",
+    "is_demo": true,
+    "screening_status": "clear",
+    "blocking_flag": false,
+    "verified_at": "2026-11-24T12:00:00+07:00",
+    "expires_at": "2026-12-01T12:00:00+07:00",
+    "service_minutes": 4,
+    "takeaway": true,
+    "dine_in": false,
+    "approved_photo_keys": [
+      "/images/demo/v02.svg"
+    ]
+  },
+  {
+    "id": "v03",
+    "slug": "demo-v03",
+    "name": "Cơm mẫu C",
+    "vendor_type": "street_cart",
+    "description": "Hồ sơ hư cấu để kiểm thử.",
+    "story": "Câu chuyện mẫu, không phải lời kể thật.",
+    "story_approved": true,
+    "status": "published",
+    "is_demo": true,
+    "screening_status": "clear",
+    "blocking_flag": false,
+    "verified_at": "2026-11-24T12:00:00+07:00",
+    "expires_at": "2026-12-01T12:00:00+07:00",
+    "service_minutes": 7,
+    "takeaway": true,
+    "dine_in": true,
+    "approved_photo_keys": [
+      "/images/demo/v03.svg"
+    ]
+  },
+  {
+    "id": "v04",
+    "slug": "demo-v04",
+    "name": "Bún mẫu D",
+    "vendor_type": "small_stall",
+    "description": "Hồ sơ hư cấu để kiểm thử.",
+    "story": "Câu chuyện mẫu, không phải lời kể thật.",
+    "story_approved": true,
+    "status": "published",
+    "is_demo": true,
+    "screening_status": "clear",
+    "blocking_flag": false,
+    "verified_at": "2026-11-24T12:00:00+07:00",
+    "expires_at": "2026-12-01T12:00:00+07:00",
+    "service_minutes": 8,
+    "takeaway": false,
+    "dine_in": true,
+    "approved_photo_keys": [
+      "/images/demo/v04.svg"
+    ]
+  },
+  {
+    "id": "v05",
+    "slug": "demo-v05",
+    "name": "Bánh cuốn mẫu E",
+    "vendor_type": "street_cart",
+    "description": "Hồ sơ hư cấu để kiểm thử.",
+    "story": "Câu chuyện mẫu, không phải lời kể thật.",
+    "story_approved": true,
+    "status": "published",
+    "is_demo": true,
+    "screening_status": "clear",
+    "blocking_flag": false,
+    "verified_at": "2026-11-24T12:00:00+07:00",
+    "expires_at": "2026-12-01T12:00:00+07:00",
+    "service_minutes": 6,
+    "takeaway": true,
+    "dine_in": false,
+    "approved_photo_keys": [
+      "/images/demo/v05.svg"
+    ]
+  },
+  {
+    "id": "v06",
+    "slug": "demo-v06",
+    "name": "Cơm mẫu F",
+    "vendor_type": "small_stall",
+    "description": "Hồ sơ hư cấu để kiểm thử.",
+    "story": "Câu chuyện mẫu, không phải lời kể thật.",
+    "story_approved": true,
+    "status": "published",
+    "is_demo": true,
+    "screening_status": "clear",
+    "blocking_flag": false,
+    "verified_at": "2026-11-24T12:00:00+07:00",
+    "expires_at": "2026-12-01T12:00:00+07:00",
+    "service_minutes": 6,
+    "takeaway": true,
+    "dine_in": true,
+    "approved_photo_keys": [
+      "/images/demo/v06.svg"
+    ]
+  },
+  {
+    "id": "v07",
+    "slug": "demo-v07",
+    "name": "Chè mẫu G",
+    "vendor_type": "street_cart",
+    "description": "Hồ sơ hư cấu để kiểm thử.",
+    "story": "Câu chuyện mẫu, không phải lời kể thật.",
+    "story_approved": true,
+    "status": "published",
+    "is_demo": true,
+    "screening_status": "clear",
+    "blocking_flag": false,
+    "verified_at": "2026-11-24T12:00:00+07:00",
+    "expires_at": "2026-12-01T12:00:00+07:00",
+    "service_minutes": 4,
+    "takeaway": true,
+    "dine_in": false,
+    "approved_photo_keys": [
+      "/images/demo/v07.svg"
+    ]
+  },
+  {
+    "id": "v08",
+    "slug": "demo-v08",
+    "name": "Phở mẫu H",
+    "vendor_type": "small_stall",
+    "description": "Hồ sơ hư cấu để kiểm thử.",
+    "story": "Câu chuyện mẫu, không phải lời kể thật.",
+    "story_approved": true,
+    "status": "published",
+    "is_demo": true,
+    "screening_status": "clear",
+    "blocking_flag": false,
+    "verified_at": "2026-11-24T12:00:00+07:00",
+    "expires_at": "2026-12-01T12:00:00+07:00",
+    "service_minutes": 8,
+    "takeaway": false,
+    "dine_in": true,
+    "approved_photo_keys": [
+      "/images/demo/v08.svg"
+    ]
+  },
+  {
+    "id": "v09",
+    "slug": "demo-v09",
+    "name": "Quán mẫu I",
+    "vendor_type": "street_cart",
+    "description": "Hồ sơ hư cấu để kiểm thử.",
+    "story": "Câu chuyện mẫu, không phải lời kể thật.",
+    "story_approved": true,
+    "status": "paused",
+    "is_demo": true,
+    "screening_status": "clear",
+    "blocking_flag": true,
+    "verified_at": "2026-11-24T12:00:00+07:00",
+    "expires_at": "2026-12-01T12:00:00+07:00",
+    "service_minutes": 5,
+    "takeaway": true,
+    "dine_in": true,
+    "approved_photo_keys": [
+      "/images/demo/v09.svg"
+    ]
+  },
+  {
+    "id": "v10",
+    "slug": "demo-v10",
+    "name": "Quán mẫu J",
+    "vendor_type": "small_stall",
+    "description": "Hồ sơ hư cấu để kiểm thử.",
+    "story": "Câu chuyện mẫu, không phải lời kể thật.",
+    "story_approved": true,
+    "status": "published",
+    "is_demo": true,
+    "screening_status": "clear",
+    "blocking_flag": false,
+    "verified_at": "2026-11-24T12:00:00+07:00",
+    "expires_at": "2026-12-01T12:00:00+07:00",
+    "service_minutes": 4,
+    "takeaway": true,
+    "dine_in": false,
+    "approved_photo_keys": [
+      "/images/demo/v10.svg"
+    ]
+  }
+]

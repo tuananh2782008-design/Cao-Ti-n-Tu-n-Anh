@@ -1,0 +1,216 @@
+[
+  {
+    "id": "TC01",
+    "rules": "BR01/04/05",
+    "description": "default",
+    "filter_overrides": {},
+    "expected_eligible_ids": [
+      "v01",
+      "v02",
+      "v03",
+      "v04",
+      "v05",
+      "v06"
+    ],
+    "expected_selected_ids": [
+      "v02",
+      "v03",
+      "v04",
+      "v05",
+      "v06"
+    ]
+  },
+  {
+    "id": "TC02",
+    "rules": "BR02/04",
+    "description": "price cap 20000",
+    "filter_overrides": {
+      "maxPriceVnd": 20000
+    },
+    "expected_eligible_ids": [
+      "v01",
+      "v02"
+    ],
+    "expected_selected_ids": [
+      "v01",
+      "v02"
+    ]
+  },
+  {
+    "id": "TC03",
+    "rules": "BR03",
+    "description": "no matches",
+    "filter_overrides": {
+      "maxPriceVnd": 10000
+    },
+    "expected_eligible_ids": [],
+    "expected_selected_ids": []
+  },
+  {
+    "id": "TC04",
+    "rules": "BR16",
+    "description": "distance cap 260",
+    "filter_overrides": {
+      "maxDistanceM": 260
+    },
+    "expected_eligible_ids": [
+      "v01",
+      "v02"
+    ],
+    "expected_selected_ids": [
+      "v01",
+      "v02"
+    ]
+  },
+  {
+    "id": "TC05",
+    "rules": "BR10",
+    "description": "exclusive end",
+    "filter_overrides": {
+      "intendedAt": "2026-11-25T21:00:00+07:00"
+    },
+    "expected_eligible_ids": [],
+    "expected_selected_ids": []
+  },
+  {
+    "id": "TC06",
+    "rules": "BR13",
+    "description": "exclude egg",
+    "filter_overrides": {
+      "excludedIngredients": [
+        "egg"
+      ],
+      "allergyRelated": true
+    },
+    "expected_eligible_ids": [
+      "v03",
+      "v05",
+      "v06"
+    ],
+    "expected_selected_ids": [
+      "v03",
+      "v05",
+      "v06"
+    ]
+  },
+  {
+    "id": "TC07",
+    "rules": "BR17/07",
+    "description": "crispy preferred",
+    "filter_overrides": {
+      "tastePreferences": [
+        "crispy"
+      ]
+    },
+    "expected_eligible_ids": [
+      "v01",
+      "v02",
+      "v03",
+      "v04",
+      "v05",
+      "v06"
+    ],
+    "expected_selected_ids": [
+      "v02",
+      "v03",
+      "v04",
+      "v05",
+      "v06"
+    ]
+  },
+  {
+    "id": "TC08",
+    "rules": "BR02",
+    "description": "vegetarian",
+    "filter_overrides": {
+      "vegetarianRequired": true
+    },
+    "expected_eligible_ids": [
+      "v06"
+    ],
+    "expected_selected_ids": [
+      "v06"
+    ]
+  },
+  {
+    "id": "TC09",
+    "rules": "BR16",
+    "description": "time cap 10",
+    "filter_overrides": {
+      "maxMinutes": 10
+    },
+    "expected_eligible_ids": [
+      "v01",
+      "v02"
+    ],
+    "expected_selected_ids": [
+      "v01",
+      "v02"
+    ]
+  },
+  {
+    "id": "TC10",
+    "rules": "BR02",
+    "description": "snack",
+    "filter_overrides": {
+      "category": "snack"
+    },
+    "expected_eligible_ids": [
+      "v07"
+    ],
+    "expected_selected_ids": [
+      "v07"
+    ]
+  },
+  {
+    "id": "TC11",
+    "rules": "BR10",
+    "description": "UTC time equivalent",
+    "filter_overrides": {
+      "intendedAt": "2026-11-25T05:00:00+00:00"
+    },
+    "expected_eligible_ids": [
+      "v01",
+      "v02",
+      "v03",
+      "v04",
+      "v05",
+      "v06"
+    ],
+    "expected_selected_ids": [
+      "v02",
+      "v03",
+      "v04",
+      "v05",
+      "v06"
+    ]
+  },
+  {
+    "id": "TC12",
+    "rules": "BR04/18",
+    "description": "price high, crispy best item",
+    "filter_overrides": {
+      "maxPriceVnd": 45000,
+      "tastePreferences": [
+        "crispy"
+      ]
+    },
+    "expected_eligible_ids": [
+      "v01",
+      "v02",
+      "v03",
+      "v04",
+      "v05",
+      "v06",
+      "v08"
+    ],
+    "expected_selected_ids": [
+      "v01",
+      "v02",
+      "v04",
+      "v05",
+      "v08"
+    ],
+    "rationale": "v01 and v02 have relevance 100; the remaining three slots go to v05, v08 and v04 (smoothed E 12/104, 12/104, 27/104), all below new v06 prior 0.5. v01 matches m01b at 45000."
+  }
+]

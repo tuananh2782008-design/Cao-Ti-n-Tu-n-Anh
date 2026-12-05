@@ -1,0 +1,102 @@
+[
+  {
+    "id": "p01",
+    "vendor_id": "v01",
+    "label": "Điểm bán mô phỏng 1",
+    "lat": 0,
+    "lng": 0.0017986432125582247,
+    "is_public_approved": true,
+    "location_reviewed": true,
+    "is_demo": true
+  },
+  {
+    "id": "p02",
+    "vendor_id": "v02",
+    "label": "Điểm bán mô phỏng 2",
+    "lat": 0,
+    "lng": 0.0022483040156977808,
+    "is_public_approved": true,
+    "location_reviewed": true,
+    "is_demo": true
+  },
+  {
+    "id": "p03",
+    "vendor_id": "v03",
+    "label": "Điểm bán mô phỏng 3",
+    "lat": 0,
+    "lng": 0.0035972864251164493,
+    "is_public_approved": true,
+    "location_reviewed": true,
+    "is_demo": true
+  },
+  {
+    "id": "p04",
+    "vendor_id": "v04",
+    "label": "Điểm bán mô phỏng 4",
+    "lat": 0,
+    "lng": 0.003147625621976893,
+    "is_public_approved": true,
+    "location_reviewed": true,
+    "is_demo": true
+  },
+  {
+    "id": "p05",
+    "vendor_id": "v05",
+    "label": "Điểm bán mô phỏng 5",
+    "lat": 0,
+    "lng": 0.002697964818837337,
+    "is_public_approved": true,
+    "location_reviewed": true,
+    "is_demo": true
+  },
+  {
+    "id": "p06",
+    "vendor_id": "v06",
+    "label": "Điểm bán mô phỏng 6",
+    "lat": 0,
+    "lng": 0.004046947228256006,
+    "is_public_approved": true,
+    "location_reviewed": true,
+    "is_demo": true
+  },
+  {
+    "id": "p07",
+    "vendor_id": "v07",
+    "label": "Điểm bán mô phỏng 7",
+    "lat": 0,
+    "lng": 0.0013489824094186685,
+    "is_public_approved": true,
+    "location_reviewed": true,
+    "is_demo": true
+  },
+  {
+    "id": "p08",
+    "vendor_id": "v08",
+    "label": "Điểm bán mô phỏng 8",
+    "lat": 0,
+    "lng": 0.0022483040156977808,
+    "is_public_approved": true,
+    "location_reviewed": true,
+    "is_demo": true
+  },
+  {
+    "id": "p09",
+    "vendor_id": "v09",
+    "label": "Điểm bán mô phỏng 9",
+    "lat": 0,
+    "lng": 0.0017986432125582247,
+    "is_public_approved": true,
+    "location_reviewed": true,
+    "is_demo": true
+  },
+  {
+    "id": "p10",
+    "vendor_id": "v10",
+    "label": "Điểm bán mô phỏng 10",
+    "lat": 0,
+    "lng": 0.0016187788913024023,
+    "is_public_approved": true,
+    "location_reviewed": true,
+    "is_demo": true
+  }
+]

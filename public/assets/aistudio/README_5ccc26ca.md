@@ -1,0 +1,1 @@
+﻿Brand source: docs/DESIGN_SYSTEM.md and references/design/01-original-website.png. No final logo approved. Keep typographic wordmark until team approves one.

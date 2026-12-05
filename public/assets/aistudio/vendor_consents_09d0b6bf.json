@@ -1,0 +1,142 @@
+[
+  {
+    "id": "cv01",
+    "vendor_id": "v01",
+    "scope": {
+      "profile": true,
+      "point": true,
+      "photos": true,
+      "story": true
+    },
+    "granted_at": "2026-11-24T10:00:00+07:00",
+    "expires_at": null,
+    "revoked_at": null,
+    "is_demo": true
+  },
+  {
+    "id": "cv02",
+    "vendor_id": "v02",
+    "scope": {
+      "profile": true,
+      "point": true,
+      "photos": true,
+      "story": true
+    },
+    "granted_at": "2026-11-24T10:00:00+07:00",
+    "expires_at": null,
+    "revoked_at": null,
+    "is_demo": true
+  },
+  {
+    "id": "cv03",
+    "vendor_id": "v03",
+    "scope": {
+      "profile": true,
+      "point": true,
+      "photos": true,
+      "story": true
+    },
+    "granted_at": "2026-11-24T10:00:00+07:00",
+    "expires_at": null,
+    "revoked_at": null,
+    "is_demo": true
+  },
+  {
+    "id": "cv04",
+    "vendor_id": "v04",
+    "scope": {
+      "profile": true,
+      "point": true,
+      "photos": true,
+      "story": true
+    },
+    "granted_at": "2026-11-24T10:00:00+07:00",
+    "expires_at": null,
+    "revoked_at": null,
+    "is_demo": true
+  },
+  {
+    "id": "cv05",
+    "vendor_id": "v05",
+    "scope": {
+      "profile": true,
+      "point": true,
+      "photos": true,
+      "story": true
+    },
+    "granted_at": "2026-11-24T10:00:00+07:00",
+    "expires_at": null,
+    "revoked_at": null,
+    "is_demo": true
+  },
+  {
+    "id": "cv06",
+    "vendor_id": "v06",
+    "scope": {
+      "profile": true,
+      "point": true,
+      "photos": true,
+      "story": true
+    },
+    "granted_at": "2026-11-24T10:00:00+07:00",
+    "expires_at": null,
+    "revoked_at": null,
+    "is_demo": true
+  },
+  {
+    "id": "cv07",
+    "vendor_id": "v07",
+    "scope": {
+      "profile": true,
+      "point": true,
+      "photos": true,
+      "story": true
+    },
+    "granted_at": "2026-11-24T10:00:00+07:00",
+    "expires_at": null,
+    "revoked_at": null,
+    "is_demo": true
+  },
+  {
+    "id": "cv08",
+    "vendor_id": "v08",
+    "scope": {
+      "profile": true,
+      "point": true,
+      "photos": true,
+      "story": true
+    },
+    "granted_at": "2026-11-24T10:00:00+07:00",
+    "expires_at": null,
+    "revoked_at": null,
+    "is_demo": true
+  },
+  {
+    "id": "cv09",
+    "vendor_id": "v09",
+    "scope": {
+      "profile": true,
+      "point": true,
+      "photos": true,
+      "story": true
+    },
+    "granted_at": "2026-11-24T10:00:00+07:00",
+    "expires_at": null,
+    "revoked_at": null,
+    "is_demo": true
+  },
+  {
+    "id": "cv10",
+    "vendor_id": "v10",
+    "scope": {
+      "profile": true,
+      "point": true,
+      "photos": true,
+      "story": true
+    },
+    "granted_at": "2026-11-24T10:00:00+07:00",
+    "expires_at": null,
+    "revoked_at": "2026-11-24T11:00:00+07:00",
+    "is_demo": true
+  }
+]

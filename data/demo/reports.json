@@ -1,0 +1,11 @@
+[
+  {
+    "id": "rep-demo-1",
+    "vendor_id": "v09",
+    "category": "hygiene",
+    "severity": "high",
+    "state": "reviewing",
+    "summary": "Tình huống kiểm thử, không phải cáo buộc thật.",
+    "is_demo": true
+  }
+]
